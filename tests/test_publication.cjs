@@ -4,6 +4,7 @@ const fs=require('fs'),path=require('path'),assert=require('assert');
 const {spawn,spawnSync}=require('child_process');const {pathToFileURL}=require('url');
 const ROOT=path.resolve(__dirname,'..'),OUT=path.join(ROOT,'.test-artifacts','publication-2.4');fs.mkdirSync(OUT,{recursive:true});
 const locales=['en-US','id-ID'],catalogs=Object.fromEntries(locales.map(l=>[l,JSON.parse(fs.readFileSync(path.join(ROOT,'site/locales',l+'.json'),'utf8'))]));
+const pubConfig=JSON.parse(fs.readFileSync(path.join(ROOT,'site/publication.json'),'utf8'));const basePath=new URL(pubConfig.base_url).pathname.replace(/\/$/,'')+'/';
 const t=(locale,key,params={})=>catalogs[locale].messages[key].replace(/\{(\w+)\}/g,(whole,key)=>Object.hasOwn(params,key)?params[key]:whole);
 const checks=[],errors=[],requests=[],viewports=[];let BASE='';
 function check(name,value){assert(value,name);checks.push(name);if(process.env.SBS_TEST_PROGRESS)console.error('PASS',name);}
