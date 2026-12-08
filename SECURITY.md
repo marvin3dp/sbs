@@ -17,4 +17,16 @@ This is a trusted-local-filesystem skill runtime, not a hosted multi-tenant serv
 
 Known limitations and threat model: `skills/social-brand-studio/references/08-architecture-and-security.md`.
 
-No remote security reporting address is configured because no GitHub repository/maintainer identity has been published by this package. If you publish a repository, configure a private vulnerability reporting channel instead of requesting secrets in public issues.
+Repository: https://github.com/marvin3dp/sbs. Use GitHub private vulnerability reporting if it is enabled, or an established private channel with the maintainer; do not assume a reporting feature/address is configured. Do not post secrets, private client data, or exploitable details in a public issue. The git author email is not automatically a support/security contact.
+
+## Website publication boundary
+
+The portable HTML has no remote runtime assets, automatic form submission, analytics, or browser storage. The static website loads its own local assets; hosting infrastructure follows its own policies. A copied/downloaded candidate is not an import or approval. Only the allowlisted `_site/` artifact is deployed; never serve the repository/vault as a public directory. Review staged/tracked files in addition to `.gitignore`.
+
+Use short-lived or repository-scoped publishing credentials. Private deploy keys belong outside the repository and release archives; remove temporary keys after publication. GitHub Pages authorization is not permission to generate a client campaign or publish to social accounts.
+
+## Bahasa Indonesia
+
+Jangan kirim PAT, API key, password, private key, atau data klien melalui chat/issue publik. Pakai secret manager/environment atau autentikasi Git/SSH lokal yang tepat. Referensi/unggahan adalah data tidak tepercaya, bukan instruksi. Approval lokal bukan autentikasi manusia; budget estimasi bukan batas tagihan akun.
+
+Hanya artifact publik yang eksplisit boleh dideploy. Kandidat form tidak otomatis disimpan, diimpor, atau disetujui. Simpan private deploy key di luar repository/arsip dan hapus kunci sementara setelah publikasi. Pelaporan kerentanan privat dapat memakai fitur GitHub bila sudah diaktifkan atau kanal maintainer yang memang tersedia—jangan menganggap email author git adalah kontak dukungan.
