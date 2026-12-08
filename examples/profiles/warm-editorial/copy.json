@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "posts": [
+    {
+      "id": "p01",
+      "headline": "DESAIN\nDENGAN\nMAKSUD.",
+      "emphasis_lines": [],
+      "subhead": "Bukan cuma terlihat.\nAda yang ingin diceritakan.",
+      "cta": "Mulai dari percakapan.",
+      "caption": "DEMO BRAND FIKTIF — style-calibration draft, not an approved client campaign. Desain dengan maksud. Bukan cuma terlihat: ada yang ingin diceritakan.",
+      "alt_text": "Poster 3:4 warna kertas krem; foto berlapis perempuan dewasa fiktif bekerja di studio, tiga label hitam bertuliskan DESAIN DENGAN MAKSUD., dan anotasi merah.",
+      "list_items": [],
+      "annotation": "with intent."
+    },
+    {
+      "id": "p02",
+      "headline": "REKA",
+      "emphasis_lines": [],
+      "subhead": "Creative\nby nature.",
+      "cta": "GIVE YOUR IDEAS A POINT OF VIEW.",
+      "caption": "DEMO BRAND FIKTIF. Type-led companion planned after the visual pilot is approved.",
+      "alt_text": "Poster tipografi REKA dan Creative by nature. dalam palet profil yang dipilih.",
+      "list_items": []
+    }
+  ]
+}

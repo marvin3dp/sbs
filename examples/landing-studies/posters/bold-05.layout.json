@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "bold-05",
+  "title": "Stay curious.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#D8FF3E",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/bold-05.jpg",
+  "photo_sha256": "b3046ca8d99e7770562b3f9f1c9b8dfe0ffdd484137384cfbc91a69729dbfa38",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1010
+      ],
+      "source_crop": [
+        0.0,
+        9.9556,
+        1024.0,
+        957.6296
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 27,
+      "box": [
+        64,
+        52,
+        66.5,
+        19.0
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 33,
+      "sampled_contrast_p05": 10.159
+    },
+    {
+      "text": "LOOK A LITTLE CLOSER",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        414,
+        57,
+        207.0,
+        14.5
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 47,
+      "sampled_contrast_p05": 16.535
+    },
+    {
+      "text": "2026",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        942,
+        57,
+        43.0,
+        14.5
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 10,
+      "sampled_contrast_p05": 17.362
+    },
+    {
+      "text": "STAY",
+      "role": "headline",
+      "font": "Anton-Regular.ttf",
+      "font_size": 216,
+      "box": [
+        64,
+        1052,
+        378.5,
+        189.5
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 3475,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "curious.",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 202,
+      "box": [
+        417,
+        1228,
+        597.5,
+        146.0
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 1505,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "CURIOSITY IS A CREATIVE PRACTICE.",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        64,
+        966,
+        338.0,
+        15.0
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 123,
+      "sampled_contrast_p05": 16.829
+    },
+    {
+      "text": "BN-05 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        832,
+        966,
+        117.5,
+        13.0
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 35,
+      "sampled_contrast_p05": 16.829
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

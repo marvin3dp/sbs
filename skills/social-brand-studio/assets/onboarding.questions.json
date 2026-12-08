@@ -1,0 +1,432 @@
+{
+  "schema_version": "1.0",
+  "language": "id",
+  "rules": [
+    "Tanyakan maksimal 3–4 pertanyaan per putaran.",
+    "Lewati jawaban yang sudah tersedia dan masih disetujui.",
+    "Gunakan jawaban natural; jangan memaksa pilihan tertutup.",
+    "Jangan jadikan usulan sebagai persetujuan.",
+    "Warna hasil ekstraksi logo hanya kandidat sampai dikonfirmasi.",
+    "Jika menolak memory, gunakan workspace sementara dengan izin, lalu hapus.",
+    "Perubahan job tidak mengubah brand tanpa persetujuan eksplisit.",
+    "Jika diminta dua gaya, kalibrasi tiap profil terpisah; jangan campurkan paletnya.",
+    "Jumlah tes teknis yang lulus bukan persetujuan desain. Batch baru setelah pilot aktual disetujui manusia."
+  ],
+  "questions": [
+    {
+      "id": "b01",
+      "stage": "brand-core",
+      "scope": "brand",
+      "question": "Brand baru atau gunakan brand yang sudah tersimpan?",
+      "field": "brand_id",
+      "options": [
+        "Pilih brand tersimpan",
+        "Buat brand baru"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "b02",
+      "stage": "brand-core",
+      "scope": "brand",
+      "question": "Boleh simpan profil ini untuk digunakan lagi?",
+      "field": "memory.consent",
+      "options": [
+        "Ya, simpan lokal di brand-vault",
+        "Hanya sesi ini; jangan simpan permanen"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "b03",
+      "stage": "brand-core",
+      "scope": "brand",
+      "question": "Apa nama brand, bidang, produk/jasa utama, dan pembeda utamanya?",
+      "field": "name,industry,offering,positioning",
+      "options": [
+        "Saya isi sendiri",
+        "Bantu rumuskan dari informasi saya"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "b04",
+      "stage": "brand-core",
+      "scope": "brand",
+      "question": "Siapa audiens utama dan kebutuhan mereka?",
+      "field": "audience",
+      "options": [
+        "B2B profesional",
+        "Konsumen umum",
+        "Komunitas/niche",
+        "Saya jelaskan"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "b05",
+      "stage": "brand-visual",
+      "scope": "brand",
+      "question": "Apa primary color brand Anda? Masukkan HEX jika ada.",
+      "field": "visual.palette.primary",
+      "options": [
+        "Saya punya kode HEX",
+        "Ambil kandidat dari logo saya",
+        "Tawarkan 2 palet untuk dipilih"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "b06",
+      "stage": "brand-visual",
+      "scope": "brand",
+      "question": "Apa warna secondary, accent, background, dan teks? Ada warna yang dilarang?",
+      "field": "visual.palette,visual.layout_donts",
+      "options": [
+        "Gunakan brand guide saya",
+        "Beri 2 usulan kombinasi kontras",
+        "Saya tentukan sendiri"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "b07",
+      "stage": "brand-visual",
+      "scope": "brand",
+      "question": "Bagian referensi mana yang Anda sukai, dan mana yang tidak?",
+      "field": "visual.route,visual.photo_mood,visual.layout_donts",
+      "options": [
+        "Bold editorial seperti referensi pertama",
+        "Warm editorial seperti referensi kedua",
+        "Keduanya sebagai profil terpisah",
+        "Arah lain"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "b08",
+      "stage": "brand-visual",
+      "scope": "brand",
+      "question": "Font/logo mana yang wajib dipakai? Apakah hak pakainya sudah jelas?",
+      "field": "visual.typography,visual.logo_asset",
+      "options": [
+        "Saya unggah aset dan lisensinya",
+        "Pakai font OFL bawaan setelah saya setuju",
+        "Tanpa logo; pakai wordmark teks"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "b09",
+      "stage": "brand-visual",
+      "scope": "brand",
+      "question": "Gaya foto dan elemen khas apa yang diinginkan?",
+      "field": "visual.photo_mood,visual.signature",
+      "options": [
+        "Dramatis + loop",
+        "Hangat + underline",
+        "Bersih tanpa ornamen",
+        "Custom"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "b10",
+      "stage": "brand-voice",
+      "scope": "brand",
+      "question": "Bahasa, karakter suara, gaya caption, CTA, dan kata yang dihindari?",
+      "field": "language,voice",
+      "options": [
+        "Indonesia santai-profesional",
+        "Indonesia formal",
+        "English",
+        "Custom/bilingual"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "b11",
+      "stage": "brand-voice",
+      "scope": "brand",
+      "question": "Apa 3–5 pilar konten dan batasan brand?",
+      "field": "content_pillars,constraints",
+      "options": [
+        "Bantu usulkan berdasarkan bisnis",
+        "Saya sudah punya daftar"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "b12",
+      "stage": "brand-voice",
+      "scope": "brand",
+      "question": "Boleh menampilkan wajah/orang yang dikenali? Bagaimana persetujuan dan aturan klaim?",
+      "field": "constraints.people_policy,constraints.claims_policy",
+      "options": [
+        "Tanpa orang yang bisa dikenali",
+        "Hanya dengan consent dan hak yang jelas"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "j01",
+      "stage": "job-brief",
+      "scope": "job",
+      "question": "Apa tujuan, satu pesan utama, dan CTA untuk posting kali ini?",
+      "field": "objective,message,cta",
+      "options": [
+        "Awareness",
+        "Edukasi",
+        "Leads/penjualan",
+        "Community/engagement"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "j02",
+      "stage": "job-brief",
+      "scope": "job",
+      "question": "Output apa dan berapa jumlahnya?",
+      "field": "deliverable,count",
+      "options": [
+        "Satu post",
+        "Feed series 3/6/9/12",
+        "Carousel",
+        "Story statis"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "j03",
+      "stage": "job-brief",
+      "scope": "job",
+      "question": "Platform, rasio, dan cara upload apa yang digunakan?",
+      "field": "platform,format,publish_method",
+      "options": [
+        "Instagram feed 4:5",
+        "Instagram 3:4 manual, cek dukungan terbaru",
+        "Square 1:1",
+        "Story 9:16"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "j04",
+      "stage": "job-brief",
+      "scope": "job",
+      "question": "Apa yang harus dipertahankan dari aset asli?",
+      "field": "asset_mode,locked_elements",
+      "options": [
+        "Produk/kemasan harus persis",
+        "Orang/identitas harus dipertahankan dengan consent",
+        "Hanya gaya visual, bukan objek yang sama",
+        "Tipografi saja"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "j05",
+      "stage": "job-brief",
+      "scope": "job",
+      "question": "Aset foto/logo apa yang tersedia dan bagaimana hak pakainya?",
+      "field": "assets",
+      "options": [
+        "Aset milik sendiri",
+        "Stock berlisensi",
+        "Buat foto AI",
+        "Campuran"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "j06",
+      "stage": "job-brief",
+      "scope": "job",
+      "question": "Seberapa jauh agent boleh berimprovisasi?",
+      "field": "improvisation",
+      "options": [
+        "Strict: ikuti panduan",
+        "Balanced: variasi dalam brand",
+        "Exploratory: tawarkan arah baru, tetap minta persetujuan"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "j07",
+      "stage": "job-brief",
+      "scope": "job",
+      "question": "Berapa batas percobaan gambar dan estimasi biaya yang Anda setujui?",
+      "field": "budget",
+      "options": [
+        "Tanpa panggilan berbayar",
+        "Maksimal 2 percobaan; tentukan USD",
+        "Custom"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "j08",
+      "stage": "job-brief",
+      "scope": "job",
+      "question": "Ada harga, promo, tanggal, testimoni, statistik, atau klaim yang wajib dimasukkan? Sumbernya?",
+      "field": "verified_facts",
+      "options": [
+        "Tidak ada",
+        "Ada; saya berikan fakta dan sumbernya"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "j09",
+      "stage": "job-brief",
+      "scope": "job",
+      "question": "Ada jadwal publikasi atau deadline? Apa timezone-nya?",
+      "field": "schedule",
+      "options": [
+        "Tidak ada jadwal",
+        "Saya isi tanggal dan timezone"
+      ],
+      "blocking": false,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "r01",
+      "stage": "approval",
+      "scope": "approval",
+      "question": "Ringkasan brand dan brief ini sudah benar? Pilihan mana khusus campaign, mana yang boleh menjadi aturan brand?",
+      "field": "approvals.brief",
+      "options": [
+        "Setujui",
+        "Revisi dulu"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "r02",
+      "stage": "approval",
+      "scope": "approval",
+      "question": "Arah visual A atau B yang dipilih?",
+      "field": "approvals.direction",
+      "options": [
+        "A",
+        "B",
+        "Dua profil terpisah, jangan dicampur",
+        "Revisi dulu"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "r03",
+      "stage": "approval",
+      "scope": "approval",
+      "question": "Headline, ejaan, fakta, CTA, caption, dan alt text ini sudah disetujui?",
+      "field": "approvals.copy",
+      "options": [
+        "Setujui",
+        "Revisi dulu"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "r04",
+      "stage": "style-calibration",
+      "scope": "approval",
+      "question": "Setelah melihat satu pilot aktual per profil: apakah bobot dan skala tipografi, crop, densitas, motif, dan ritmenya sesuai referensi? Boleh lanjut batch untuk profil ini?",
+      "field": "approvals.style",
+      "options": [
+        "Setujui pilot ini untuk arah batch",
+        "Revisi pilot; jangan lanjut batch"
+      ],
+      "blocking": true,
+      "condition": "multi-post job after actual pilot render; mandatory for reference-led style calibration",
+      "allow_custom": true,
+      "requires_confirmation": true
+    },
+    {
+      "id": "r05",
+      "stage": "approval",
+      "scope": "approval",
+      "question": "Hasil visual aktual dan preview feed ini sudah sesuai?",
+      "field": "approvals.final",
+      "options": [
+        "Setujui untuk diekspor",
+        "Revisi spesifik"
+      ],
+      "blocking": true,
+      "condition": "always",
+      "allow_custom": true,
+      "requires_confirmation": true
+    }
+  ]
+}

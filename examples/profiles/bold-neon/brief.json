@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "objective": "Mengkalibrasi satu contoh visual aktual sebelum feed. Bukan campaign brand pengguna.",
+  "audience": "Pemilik usaha kreatif dan tim brand yang membutuhkan komunikasi visual konsisten.",
+  "message": "REKA mendekati desain dengan arah, karakter, dan maksud.",
+  "cta": "Mulai percakapan",
+  "language": "id",
+  "platform": "instagram",
+  "format": "portrait-3x4",
+  "publish_method": "manual",
+  "deliverable": "feed-series",
+  "count": 2,
+  "asset_mode": "provided",
+  "improvisation": "balanced",
+  "locked_elements": [
+    "Warna brand",
+    "Ejaan nama brand",
+    "Fakta yang disetujui"
+  ],
+  "verified_facts": [],
+  "budget": {
+    "max_generation_calls": 0,
+    "max_estimated_usd": 0
+  },
+  "notes": "DEMO FIKTIF. Dua post direncanakan, hanya p01 boleh dirender sebagai style probe sampai manusia menyetujui gambar aktual. Foto menampilkan orang dewasa fiktif buatan AI; bukan portofolio/klien nyata.",
+  "schedule": {
+    "publish_at": null,
+    "timezone": null
+  },
+  "palette_override": null,
+  "style_profile": "bold-neon",
+  "is_demo": true
+}

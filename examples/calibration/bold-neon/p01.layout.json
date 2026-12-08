@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0",
+  "post_id": "p01",
+  "size": [
+    1080,
+    1440
+  ],
+  "layout": "editorial-bold-photo",
+  "variant": "dark",
+  "asset": {
+    "id": "asset-fd32a078ff0b",
+    "kind": "photo",
+    "rights": "ai-generated",
+    "source_note": "AI-generated fictional adult, no intended real-person identity. Created 2026-12-08 as an original photographic layer; reference image used for mood only. Original uploaded feed images are not distributed.",
+    "identifiable_people": false,
+    "identity_consent": false,
+    "origin": {
+      "mode": "native-image-tool",
+      "model": "host-selected; not exposed by tool",
+      "generated_at": "2026-12-08",
+      "fictional_people": true
+    },
+    "file": "assets/asset-fd32a078ff0b.jpg",
+    "sha256": "781c249a6510a4dddf9f15f70fb187c5dc5732196448ff5cc32ff392dea0e11f",
+    "bytes": 224863,
+    "created_at": "2026-12-08T05:32:07+00:00"
+  },
+  "text_layers": [
+    {
+      "text": "REKA",
+      "source": "brand_name",
+      "font_token": "bundled:ui",
+      "size": 28,
+      "color": "#F3F2E7",
+      "baseline": [
+        60,
+        78
+      ],
+      "bbox": [
+        60,
+        58,
+        133,
+        78
+      ],
+      "essential": true,
+      "contrast_p10": 18.442,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "CREATIVE STUDIO",
+      "source": "brand_category",
+      "font_token": "bundled:ui",
+      "size": 24,
+      "color": "#F3F2E7",
+      "baseline": [
+        430,
+        79
+      ],
+      "bbox": [
+        430,
+        62,
+        631,
+        79
+      ],
+      "essential": true,
+      "contrast_p10": 18.332,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "2026",
+      "source": "edition",
+      "font_token": "bundled:ui",
+      "size": 24,
+      "color": "#F3F2E7",
+      "baseline": [
+        938,
+        79
+      ],
+      "bbox": [
+        938,
+        62,
+        998,
+        79
+      ],
+      "essential": true,
+      "contrast_p10": 4.756,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "IDE",
+      "source": "headline",
+      "font_token": "bundled:impact",
+      "size": 192,
+      "color": "#F3F2E7",
+      "baseline": [
+        60,
+        341
+      ],
+      "bbox": [
+        60,
+        176,
+        277,
+        341
+      ],
+      "essential": true,
+      "contrast_p10": 18.332,
+      "contrast_target": 3.0
+    },
+    {
+      "text": "BERANI.",
+      "source": "headline",
+      "font_token": "bundled:impact",
+      "size": 192,
+      "color": "#F3F2E7",
+      "baseline": [
+        60,
+        519
+      ],
+      "bbox": [
+        60,
+        354,
+        599,
+        519
+      ],
+      "essential": true,
+      "contrast_p10": 18.223,
+      "contrast_target": 3.0
+    },
+    {
+      "text": "ARAH",
+      "source": "headline",
+      "font_token": "bundled:impact",
+      "size": 192,
+      "color": "#D8FF3E",
+      "baseline": [
+        60,
+        697
+      ],
+      "bbox": [
+        60,
+        532,
+        434,
+        697
+      ],
+      "essential": true,
+      "contrast_p10": 17.86,
+      "contrast_target": 3.0
+    },
+    {
+      "text": "BARU.",
+      "source": "headline",
+      "font_token": "bundled:impact",
+      "size": 192,
+      "color": "#F3F2E7",
+      "baseline": [
+        60,
+        875
+      ],
+      "bbox": [
+        60,
+        710,
+        471,
+        876
+      ],
+      "essential": true,
+      "contrast_p10": 13.853,
+      "contrast_target": 3.0
+    },
+    {
+      "text": "LET’S CREATE",
+      "source": "cta",
+      "font_token": "bundled:ui",
+      "size": 28,
+      "color": "#F3F2E7",
+      "baseline": [
+        60,
+        1305
+      ],
+      "bbox": [
+        60,
+        1285,
+        241,
+        1305
+      ],
+      "essential": true,
+      "contrast_p10": 18.442,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "SOMETHING THAT MATTERS.",
+      "source": "cta",
+      "font_token": "bundled:ui",
+      "size": 28,
+      "color": "#F3F2E7",
+      "baseline": [
+        60,
+        1335
+      ],
+      "bbox": [
+        60,
+        1315,
+        430,
+        1335
+      ],
+      "essential": true,
+      "contrast_p10": 18.442,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "STYLE STUDY",
+      "source": "study_label",
+      "font_token": "bundled:ui",
+      "size": 22,
+      "color": "#F3F2E7",
+      "baseline": [
+        725,
+        1338
+      ],
+      "bbox": [
+        725,
+        1322,
+        862,
+        1338
+      ],
+      "essential": true,
+      "contrast_p10": 5.934,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "NOT A CLIENT CAMPAIGN",
+      "source": "study_label",
+      "font_token": "bundled:ui",
+      "size": 22,
+      "color": "#F3F2E7",
+      "baseline": [
+        725,
+        1361
+      ],
+      "bbox": [
+        725,
+        1345,
+        985,
+        1361
+      ],
+      "essential": true,
+      "contrast_p10": 6.804,
+      "contrast_target": 4.5
+    }
+  ],
+  "operations": [
+    {
+      "op": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "note": "Embedded in SVG; source asset ID is in manifest."
+    },
+    {
+      "op": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "note": "Embedded in SVG; source asset ID is in manifest."
+    },
+    {
+      "op": "gesture",
+      "path": "M -75 1159.2 C 150 879.2 670 899.2 480 1169.2 C 365 1379.2 680 1214.2 860 1064.2 C 1000 934.2 1120 929.2 1190 894.2",
+      "color": "#D8FF3E",
+      "width": 34
+    }
+  ],
+  "fonts": {
+    "bundled:ui": {
+      "family": "sbs-73894e0448",
+      "sha256": "73894e0448cae90a92b6c2f8732b7bb9acb7b94c418bff559dad4a18e1de9659"
+    },
+    "bundled:impact": {
+      "family": "sbs-a4ba3a9235",
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab"
+    },
+    "bundled:serif": {
+      "family": "sbs-08939b8bdf",
+      "sha256": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385"
+    }
+  },
+  "note": "Editable source + embedded-font SVG. Some editors need the bundled/licensed fonts installed locally."
+}

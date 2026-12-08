@@ -1,0 +1,189 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "bold-02",
+  "title": "Bukan main aman.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#10110F",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/bold-02.jpg",
+  "photo_sha256": "a66794e04e8db248fc496ba35932f5ad27aad859c68a2d4d84c157927a81a01e",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        148.48,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 27,
+      "box": [
+        64,
+        52,
+        66.5,
+        19.0
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 33,
+      "sampled_contrast_p05": 17.934
+    },
+    {
+      "text": "CREATIVE PRACTICE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        414,
+        57,
+        181.0,
+        14.5
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 59,
+      "sampled_contrast_p05": 13.508
+    },
+    {
+      "text": "2026",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        942,
+        57,
+        43.0,
+        14.5
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 10,
+      "sampled_contrast_p05": 16.678
+    },
+    {
+      "text": "BUKAN",
+      "role": "headline",
+      "font": "Anton-Regular.ttf",
+      "font_size": 200,
+      "box": [
+        64,
+        181,
+        481.5,
+        174.0
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 4847,
+      "sampled_contrast_p05": 15.861
+    },
+    {
+      "text": "MAIN",
+      "role": "headline",
+      "font": "Anton-Regular.ttf",
+      "font_size": 200,
+      "box": [
+        64,
+        397,
+        391.0,
+        172.0
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 3977,
+      "sampled_contrast_p05": 17.949
+    },
+    {
+      "text": "AMAN.",
+      "role": "headline",
+      "font": "Anton-Regular.ttf",
+      "font_size": 200,
+      "box": [
+        64,
+        613,
+        488.5,
+        172.0
+      ],
+      "fill": "#D8FF3E",
+      "contrast_samples": 4486,
+      "sampled_contrast_p05": 15.169
+    },
+    {
+      "text": "SOME IDEAS NEED",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 23,
+      "box": [
+        68,
+        925,
+        185.0,
+        16.5
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 54,
+      "sampled_contrast_p05": 16.028
+    },
+    {
+      "text": "A LITTLE MORE NERVE.",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 23,
+      "box": [
+        68,
+        958,
+        235.0,
+        16.5
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 84,
+      "sampled_contrast_p05": 15.913
+    },
+    {
+      "text": "IDEAS / PEOPLE / PURPOSE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        1370,
+        241.5,
+        14.5
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 69,
+      "sampled_contrast_p05": 17.756
+    },
+    {
+      "text": "BN-02 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        832,
+        1370,
+        118.0,
+        13.0
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 28,
+      "sampled_contrast_p05": 2.549
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

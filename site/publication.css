@@ -1,0 +1,29 @@
+/* SBS / two readable editions, one working brand file. */
+.language-switch{--lang-ink:#10110F;--lang-paper:#F4F3EC;display:flex;flex:0 0 auto;border:1px solid currentColor;color:var(--lang-ink);align-items:stretch}
+.language-switch a{display:grid;place-items:center;min-width:43px;min-height:42px;padding:0 9px;font-size:10px;font-weight:650;line-height:1;text-decoration:none;letter-spacing:.03em;color:inherit;background:transparent}
+.language-switch a+a{border-left:1px solid currentColor}
+.language-switch a[aria-current="page"]{color:var(--lang-paper);background:var(--lang-ink)}
+.language-switch a:focus-visible{outline:2px solid currentColor;outline-offset:4px;position:relative;z-index:2}
+.studio-header-actions{gap:16px}
+.studio-index .language-switch{--lang-ink:#F4F3EC;--lang-paper:#10110F;color:#F4F3EC}
+.index-close-group .language-switch{font-family:var(--ui)}
+.footer-bottom>span a{color:inherit;text-underline-offset:3px}
+@media(min-width:1101px) and (max-width:1280px){.studio-bar{gap:18px}.studio-navigation{gap:0}.studio-nav-cta{padding-inline:15px}.studio-header-actions{gap:12px}}
+@media(max-width:1100px){.studio-header-actions{gap:12px}}
+@media(max-width:760px){.index-close-group>span{display:none}.index-close-group{gap:16px}.footer-bottom>span{max-width:100%;overflow-wrap:anywhere}}
+@media(max-width:420px){.index-wordmark>span{display:none}.index-close-group{gap:12px}.studio-bar{gap:12px}.language-switch a{min-width:40px;padding-inline:8px}.studio-index-button>span:first-child{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.language-switch *{transition:none}}
+
+@media(max-width:420px){.studio-mark-name{display:none}.studio-mark{min-width:0}}
+
+/* A locale can be changed from inside native modality; no forced close/reopen. */
+.study-room .language-switch{--lang-ink:var(--dialog-fg);--lang-paper:var(--dialog-bg);color:var(--dialog-fg)}
+.study-room .dialog-top{grid-template-columns:minmax(0,1fr) auto auto 48px;gap:18px}
+@media(max-width:760px){.study-room .dialog-top{grid-template-columns:minmax(0,1fr) auto 44px;gap:14px}.study-room .dialog-family-switch{grid-column:1/-1;grid-row:2}.study-room .dialog-language{grid-column:2;grid-row:1}.study-room #closeDialog{grid-column:3;grid-row:1}}
+@media(max-width:420px){.study-room .dialog-top h2{font-size:22px}}
+
+/* Publication copy must fit the 03 desk without a min-content grid blowout. */
+@media(max-width:760px){.desk-heading{grid-template-columns:minmax(0,1fr)}.desk-heading-copy{min-width:0}}
+@media(max-width:420px){#brief-title{font-size:clamp(48px,15vw,63px)}}
+
+.footer-offline{display:inline-block;white-space:nowrap;margin-inline-start:14px;line-height:1.8}

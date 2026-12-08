@@ -1,0 +1,4 @@
+# Maintainer-only asset generation; not a skill or HTML runtime dependency.
+Pillow>=12.0,<13
+fonttools[woff]>=4.60,<5
+brotli>=1.1,<2

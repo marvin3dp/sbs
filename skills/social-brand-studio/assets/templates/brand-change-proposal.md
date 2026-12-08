@@ -1,0 +1,16 @@
+# Proposal perubahan brand — belum diterapkan
+
+- Brand ID / current revision: ...
+- Permintaan pengguna: ...
+- Alasan: ...
+
+| Field | Sekarang | Usulan | Dampak |
+|---|---|---|---|
+| visual.palette.primary | ... | ... | ... |
+
+- Berlaku: satu job / permanen mulai revisi berikutnya?
+- Job aktif tetap memakai snapshot lama kecuali dibuat job baru secara eksplisit.
+- Apakah warna, font, voice, atau lisensi baru perlu diverifikasi? ...
+- Persetujuan aktual pengguna: ...
+
+Setelah persetujuan scope permanen: `brand update` membuat draft revisi baru; `brand approve` hanya setelah keseluruhan profil revisi tersebut dikonfirmasi. Jangan mengedit `brand.json` langsung.

@@ -1,0 +1,1356 @@
+{
+  "version": 1,
+  "locales": [
+    "en-US",
+    "id-ID"
+  ],
+  "messages": {
+    "page.001": {
+      "format": "html"
+    },
+    "page.002": {
+      "format": "html"
+    },
+    "page.003": {
+      "format": "html"
+    },
+    "page.004": {
+      "format": "html"
+    },
+    "page.005": {
+      "format": "html"
+    },
+    "page.006": {
+      "format": "html"
+    },
+    "page.007": {
+      "format": "html"
+    },
+    "page.008": {
+      "format": "html"
+    },
+    "page.009": {
+      "format": "html"
+    },
+    "page.010": {
+      "format": "html"
+    },
+    "page.011": {
+      "format": "html"
+    },
+    "page.012": {
+      "format": "html"
+    },
+    "page.013": {
+      "format": "html"
+    },
+    "page.014": {
+      "format": "html"
+    },
+    "page.015": {
+      "format": "html"
+    },
+    "page.016": {
+      "format": "html"
+    },
+    "page.017": {
+      "format": "html"
+    },
+    "page.018": {
+      "format": "html"
+    },
+    "page.019": {
+      "format": "html"
+    },
+    "page.020": {
+      "format": "html"
+    },
+    "page.021": {
+      "format": "html"
+    },
+    "page.022": {
+      "format": "html"
+    },
+    "page.023": {
+      "format": "html"
+    },
+    "page.024": {
+      "format": "html"
+    },
+    "page.025": {
+      "format": "html"
+    },
+    "page.026": {
+      "format": "html"
+    },
+    "page.027": {
+      "format": "html"
+    },
+    "page.028": {
+      "format": "html"
+    },
+    "page.029": {
+      "format": "html"
+    },
+    "page.030": {
+      "format": "html"
+    },
+    "page.031": {
+      "format": "html"
+    },
+    "page.032": {
+      "format": "html"
+    },
+    "page.033": {
+      "format": "html"
+    },
+    "page.034": {
+      "format": "html"
+    },
+    "page.035": {
+      "format": "html"
+    },
+    "page.036": {
+      "format": "html"
+    },
+    "page.037": {
+      "format": "html"
+    },
+    "page.038": {
+      "format": "html"
+    },
+    "page.039": {
+      "format": "html"
+    },
+    "page.040": {
+      "format": "html"
+    },
+    "page.041": {
+      "format": "html"
+    },
+    "page.042": {
+      "format": "html"
+    },
+    "page.043": {
+      "format": "html"
+    },
+    "page.044": {
+      "format": "html"
+    },
+    "page.045": {
+      "format": "html"
+    },
+    "page.046": {
+      "format": "html"
+    },
+    "page.047": {
+      "format": "html"
+    },
+    "page.048": {
+      "format": "html"
+    },
+    "page.049": {
+      "format": "html"
+    },
+    "page.050": {
+      "format": "html"
+    },
+    "page.051": {
+      "format": "html"
+    },
+    "page.052": {
+      "format": "html"
+    },
+    "page.053": {
+      "format": "html"
+    },
+    "page.054": {
+      "format": "html"
+    },
+    "page.055": {
+      "format": "html"
+    },
+    "page.056": {
+      "format": "html"
+    },
+    "page.057": {
+      "format": "html"
+    },
+    "page.058": {
+      "format": "html"
+    },
+    "page.059": {
+      "format": "html"
+    },
+    "page.060": {
+      "format": "html"
+    },
+    "page.061": {
+      "format": "html"
+    },
+    "page.062": {
+      "format": "html"
+    },
+    "page.063": {
+      "format": "html"
+    },
+    "page.064": {
+      "format": "html"
+    },
+    "page.065": {
+      "format": "html"
+    },
+    "page.066": {
+      "format": "html"
+    },
+    "page.067": {
+      "format": "html"
+    },
+    "page.068": {
+      "format": "html"
+    },
+    "page.069": {
+      "format": "html"
+    },
+    "page.070": {
+      "format": "html"
+    },
+    "page.071": {
+      "format": "html"
+    },
+    "page.072": {
+      "format": "html"
+    },
+    "page.073": {
+      "format": "html"
+    },
+    "page.074": {
+      "format": "html"
+    },
+    "page.075": {
+      "format": "html"
+    },
+    "page.076": {
+      "format": "html"
+    },
+    "page.077": {
+      "format": "html"
+    },
+    "page.078": {
+      "format": "html"
+    },
+    "page.079": {
+      "format": "html"
+    },
+    "page.080": {
+      "format": "html"
+    },
+    "page.081": {
+      "format": "html"
+    },
+    "page.082": {
+      "format": "html"
+    },
+    "page.083": {
+      "format": "html"
+    },
+    "page.084": {
+      "format": "html"
+    },
+    "page.085": {
+      "format": "html"
+    },
+    "page.086": {
+      "format": "html"
+    },
+    "page.087": {
+      "format": "html"
+    },
+    "page.088": {
+      "format": "html"
+    },
+    "page.089": {
+      "format": "html"
+    },
+    "page.090": {
+      "format": "html"
+    },
+    "page.091": {
+      "format": "html"
+    },
+    "page.092": {
+      "format": "html"
+    },
+    "page.093": {
+      "format": "html"
+    },
+    "page.094": {
+      "format": "html"
+    },
+    "page.095": {
+      "format": "html"
+    },
+    "page.096": {
+      "format": "html"
+    },
+    "page.097": {
+      "format": "html"
+    },
+    "page.098": {
+      "format": "html"
+    },
+    "page.099": {
+      "format": "html"
+    },
+    "page.100": {
+      "format": "html"
+    },
+    "page.101": {
+      "format": "html"
+    },
+    "page.102": {
+      "format": "html"
+    },
+    "page.103": {
+      "format": "html"
+    },
+    "page.104": {
+      "format": "html"
+    },
+    "page.105": {
+      "format": "html"
+    },
+    "page.106": {
+      "format": "html"
+    },
+    "page.107": {
+      "format": "html"
+    },
+    "page.108": {
+      "format": "html"
+    },
+    "page.109": {
+      "format": "html"
+    },
+    "page.110": {
+      "format": "html"
+    },
+    "page.111": {
+      "format": "html"
+    },
+    "page.112": {
+      "format": "html"
+    },
+    "page.113": {
+      "format": "html"
+    },
+    "page.114": {
+      "format": "html"
+    },
+    "page.115": {
+      "format": "html"
+    },
+    "page.116": {
+      "format": "html"
+    },
+    "page.117": {
+      "format": "html"
+    },
+    "page.118": {
+      "format": "html"
+    },
+    "page.119": {
+      "format": "html"
+    },
+    "page.120": {
+      "format": "html"
+    },
+    "page.121": {
+      "format": "html"
+    },
+    "page.122": {
+      "format": "attr"
+    },
+    "page.123": {
+      "format": "attr"
+    },
+    "page.124": {
+      "format": "attr"
+    },
+    "page.125": {
+      "format": "attr"
+    },
+    "page.126": {
+      "format": "attr"
+    },
+    "page.127": {
+      "format": "attr"
+    },
+    "page.128": {
+      "format": "attr"
+    },
+    "page.129": {
+      "format": "attr"
+    },
+    "page.130": {
+      "format": "attr"
+    },
+    "page.131": {
+      "format": "attr"
+    },
+    "page.132": {
+      "format": "attr"
+    },
+    "nav.001": {
+      "format": "html"
+    },
+    "nav.002": {
+      "format": "html"
+    },
+    "nav.003": {
+      "format": "html"
+    },
+    "nav.004": {
+      "format": "html"
+    },
+    "nav.005": {
+      "format": "html"
+    },
+    "nav.006": {
+      "format": "html"
+    },
+    "nav.007": {
+      "format": "html"
+    },
+    "nav.008": {
+      "format": "html"
+    },
+    "nav.009": {
+      "format": "html"
+    },
+    "nav.010": {
+      "format": "html"
+    },
+    "nav.011": {
+      "format": "html"
+    },
+    "nav.012": {
+      "format": "html"
+    },
+    "nav.013": {
+      "format": "html"
+    },
+    "nav.014": {
+      "format": "html"
+    },
+    "nav.015": {
+      "format": "html"
+    },
+    "nav.016": {
+      "format": "html"
+    },
+    "nav.017": {
+      "format": "html"
+    },
+    "nav.018": {
+      "format": "html"
+    },
+    "nav.019": {
+      "format": "html"
+    },
+    "nav.020": {
+      "format": "html"
+    },
+    "nav.021": {
+      "format": "attr"
+    },
+    "nav.022": {
+      "format": "attr"
+    },
+    "nav.023": {
+      "format": "attr"
+    },
+    "nav.024": {
+      "format": "attr"
+    },
+    "nav.025": {
+      "format": "attr"
+    },
+    "nav.026": {
+      "format": "attr"
+    },
+    "nav.027": {
+      "format": "attr"
+    },
+    "hero.001": {
+      "format": "html"
+    },
+    "hero.002": {
+      "format": "html"
+    },
+    "hero.003": {
+      "format": "html"
+    },
+    "hero.004": {
+      "format": "html"
+    },
+    "hero.005": {
+      "format": "html"
+    },
+    "hero.006": {
+      "format": "html"
+    },
+    "hero.007": {
+      "format": "html"
+    },
+    "hero.008": {
+      "format": "html"
+    },
+    "hero.009": {
+      "format": "attr"
+    },
+    "hero.010": {
+      "format": "attr"
+    },
+    "hero.011": {
+      "format": "attr"
+    },
+    "hero.012": {
+      "format": "attr"
+    },
+    "hero.013": {
+      "format": "attr"
+    },
+    "hero.014": {
+      "format": "attr"
+    },
+    "hero.015": {
+      "format": "attr"
+    },
+    "room.001": {
+      "format": "html"
+    },
+    "room.002": {
+      "format": "html"
+    },
+    "room.003": {
+      "format": "html"
+    },
+    "room.004": {
+      "format": "html"
+    },
+    "room.005": {
+      "format": "html"
+    },
+    "room.006": {
+      "format": "html"
+    },
+    "room.007": {
+      "format": "html"
+    },
+    "room.008": {
+      "format": "html"
+    },
+    "room.009": {
+      "format": "html"
+    },
+    "room.010": {
+      "format": "html"
+    },
+    "room.011": {
+      "format": "html"
+    },
+    "room.012": {
+      "format": "html"
+    },
+    "room.013": {
+      "format": "html"
+    },
+    "room.014": {
+      "format": "html"
+    },
+    "room.015": {
+      "format": "html"
+    },
+    "room.016": {
+      "format": "html"
+    },
+    "room.017": {
+      "format": "attr"
+    },
+    "room.018": {
+      "format": "attr"
+    },
+    "room.019": {
+      "format": "attr"
+    },
+    "room.020": {
+      "format": "attr"
+    },
+    "room.021": {
+      "format": "attr"
+    },
+    "form.001": {
+      "format": "html"
+    },
+    "form.002": {
+      "format": "html"
+    },
+    "form.003": {
+      "format": "html"
+    },
+    "form.004": {
+      "format": "html"
+    },
+    "form.005": {
+      "format": "html"
+    },
+    "form.006": {
+      "format": "html"
+    },
+    "form.007": {
+      "format": "html"
+    },
+    "form.008": {
+      "format": "html"
+    },
+    "form.009": {
+      "format": "html"
+    },
+    "form.010": {
+      "format": "html"
+    },
+    "form.011": {
+      "format": "html"
+    },
+    "form.012": {
+      "format": "html"
+    },
+    "form.013": {
+      "format": "html"
+    },
+    "form.014": {
+      "format": "html"
+    },
+    "form.015": {
+      "format": "html"
+    },
+    "form.016": {
+      "format": "html"
+    },
+    "form.017": {
+      "format": "html"
+    },
+    "form.018": {
+      "format": "html"
+    },
+    "form.019": {
+      "format": "html"
+    },
+    "form.020": {
+      "format": "html"
+    },
+    "form.021": {
+      "format": "html"
+    },
+    "form.022": {
+      "format": "html"
+    },
+    "form.023": {
+      "format": "html"
+    },
+    "form.024": {
+      "format": "html"
+    },
+    "form.025": {
+      "format": "html"
+    },
+    "form.026": {
+      "format": "html"
+    },
+    "form.027": {
+      "format": "html"
+    },
+    "form.028": {
+      "format": "html"
+    },
+    "form.029": {
+      "format": "html"
+    },
+    "form.030": {
+      "format": "html"
+    },
+    "form.031": {
+      "format": "html"
+    },
+    "form.032": {
+      "format": "html"
+    },
+    "form.033": {
+      "format": "html"
+    },
+    "form.034": {
+      "format": "html"
+    },
+    "form.035": {
+      "format": "html"
+    },
+    "form.036": {
+      "format": "html"
+    },
+    "form.037": {
+      "format": "html"
+    },
+    "form.038": {
+      "format": "html"
+    },
+    "form.039": {
+      "format": "html"
+    },
+    "form.040": {
+      "format": "html"
+    },
+    "form.041": {
+      "format": "html"
+    },
+    "form.042": {
+      "format": "html"
+    },
+    "form.043": {
+      "format": "html"
+    },
+    "form.044": {
+      "format": "html"
+    },
+    "form.045": {
+      "format": "html"
+    },
+    "form.046": {
+      "format": "html"
+    },
+    "form.047": {
+      "format": "html"
+    },
+    "form.048": {
+      "format": "html"
+    },
+    "form.049": {
+      "format": "html"
+    },
+    "form.050": {
+      "format": "html"
+    },
+    "form.051": {
+      "format": "html"
+    },
+    "form.052": {
+      "format": "html"
+    },
+    "form.053": {
+      "format": "html"
+    },
+    "form.054": {
+      "format": "html"
+    },
+    "form.055": {
+      "format": "html"
+    },
+    "form.056": {
+      "format": "html"
+    },
+    "form.057": {
+      "format": "html"
+    },
+    "form.058": {
+      "format": "html"
+    },
+    "form.059": {
+      "format": "html"
+    },
+    "form.060": {
+      "format": "html"
+    },
+    "form.061": {
+      "format": "html"
+    },
+    "form.062": {
+      "format": "html"
+    },
+    "form.063": {
+      "format": "html"
+    },
+    "form.064": {
+      "format": "html"
+    },
+    "form.065": {
+      "format": "html"
+    },
+    "form.066": {
+      "format": "html"
+    },
+    "form.067": {
+      "format": "html"
+    },
+    "form.068": {
+      "format": "html"
+    },
+    "form.069": {
+      "format": "html"
+    },
+    "form.070": {
+      "format": "html"
+    },
+    "form.071": {
+      "format": "html"
+    },
+    "form.072": {
+      "format": "html"
+    },
+    "form.073": {
+      "format": "html"
+    },
+    "form.074": {
+      "format": "html"
+    },
+    "form.075": {
+      "format": "html"
+    },
+    "form.076": {
+      "format": "html"
+    },
+    "form.077": {
+      "format": "html"
+    },
+    "form.078": {
+      "format": "html"
+    },
+    "form.079": {
+      "format": "html"
+    },
+    "form.080": {
+      "format": "html"
+    },
+    "form.081": {
+      "format": "html"
+    },
+    "form.082": {
+      "format": "html"
+    },
+    "form.083": {
+      "format": "html"
+    },
+    "form.084": {
+      "format": "html"
+    },
+    "form.085": {
+      "format": "html"
+    },
+    "form.086": {
+      "format": "html"
+    },
+    "form.087": {
+      "format": "html"
+    },
+    "form.088": {
+      "format": "html"
+    },
+    "form.089": {
+      "format": "html"
+    },
+    "form.090": {
+      "format": "html"
+    },
+    "form.091": {
+      "format": "html"
+    },
+    "form.092": {
+      "format": "html"
+    },
+    "form.093": {
+      "format": "html"
+    },
+    "form.094": {
+      "format": "html"
+    },
+    "form.095": {
+      "format": "html"
+    },
+    "form.096": {
+      "format": "attr"
+    },
+    "form.097": {
+      "format": "attr"
+    },
+    "form.098": {
+      "format": "attr"
+    },
+    "form.099": {
+      "format": "attr"
+    },
+    "form.100": {
+      "format": "attr"
+    },
+    "form.101": {
+      "format": "attr"
+    },
+    "form.102": {
+      "format": "attr"
+    },
+    "form.103": {
+      "format": "attr"
+    },
+    "form.104": {
+      "format": "attr"
+    },
+    "form.105": {
+      "format": "attr"
+    },
+    "form.106": {
+      "format": "attr"
+    },
+    "form.107": {
+      "format": "attr"
+    },
+    "form.108": {
+      "format": "attr"
+    },
+    "form.109": {
+      "format": "attr"
+    },
+    "form.110": {
+      "format": "attr"
+    },
+    "form.111": {
+      "format": "attr"
+    },
+    "form.112": {
+      "format": "attr"
+    },
+    "form.113": {
+      "format": "attr"
+    },
+    "form.114": {
+      "format": "attr"
+    },
+    "form.115": {
+      "format": "attr"
+    },
+    "form.116": {
+      "format": "attr"
+    },
+    "form.117": {
+      "format": "attr"
+    },
+    "form.118": {
+      "format": "attr"
+    },
+    "form.119": {
+      "format": "attr"
+    },
+    "form.120": {
+      "format": "attr"
+    },
+    "form.121": {
+      "format": "attr"
+    },
+    "form.122": {
+      "format": "attr"
+    },
+    "form.123": {
+      "format": "attr"
+    },
+    "form.124": {
+      "format": "attr"
+    },
+    "form.125": {
+      "format": "attr"
+    },
+    "form.126": {
+      "format": "attr"
+    },
+    "form.127": {
+      "format": "attr"
+    },
+    "form.128": {
+      "format": "attr"
+    },
+    "form.129": {
+      "format": "attr"
+    },
+    "form.next.voice": {
+      "format": "text"
+    },
+    "form.page.visual": {
+      "format": "text"
+    },
+    "form.page.voice": {
+      "format": "text"
+    },
+    "form.proof.name": {
+      "format": "text"
+    },
+    "form.proof.memory.yes": {
+      "format": "text"
+    },
+    "form.color.unset": {
+      "format": "text"
+    },
+    "form.palette.count": {
+      "format": "text"
+    },
+    "form.palette.confirmed": {
+      "format": "text"
+    },
+    "form.palette.pending": {
+      "format": "text"
+    },
+    "form.palette.low": {
+      "format": "text"
+    },
+    "form.handoff.ready": {
+      "format": "text"
+    },
+    "form.contrast.result": {
+      "format": "text"
+    },
+    "form.contrast.pass": {
+      "format": "text"
+    },
+    "form.contrast.low": {
+      "format": "text"
+    },
+    "form.contrast.empty": {
+      "format": "text"
+    },
+    "form.status.changed": {
+      "format": "text"
+    },
+    "form.required": {
+      "format": "text"
+    },
+    "form.hex.error": {
+      "format": "text"
+    },
+    "form.colors.error": {
+      "format": "text"
+    },
+    "form.contrast.error": {
+      "format": "text"
+    },
+    "form.font.error": {
+      "format": "text"
+    },
+    "form.memory.error": {
+      "format": "text"
+    },
+    "form.budget.empty": {
+      "format": "text"
+    },
+    "form.budget.error": {
+      "format": "text"
+    },
+    "form.list.count": {
+      "format": "text"
+    },
+    "form.list.length": {
+      "format": "text"
+    },
+    "form.status.ready": {
+      "format": "text"
+    },
+    "form.status.download": {
+      "format": "text"
+    },
+    "form.status.demo": {
+      "format": "text"
+    },
+    "form.error.unexpected": {
+      "format": "text"
+    },
+    "copy.success": {
+      "format": "text"
+    },
+    "copy.fallback": {
+      "format": "text"
+    },
+    "color.primary": {
+      "format": "text"
+    },
+    "color.secondary": {
+      "format": "text"
+    },
+    "color.accent": {
+      "format": "text"
+    },
+    "color.background": {
+      "format": "text"
+    },
+    "color.text": {
+      "format": "text"
+    },
+    "field.name": {
+      "format": "text"
+    },
+    "field.industry": {
+      "format": "text"
+    },
+    "field.offering": {
+      "format": "text"
+    },
+    "field.positioning": {
+      "format": "text"
+    },
+    "field.audience": {
+      "format": "text"
+    },
+    "field.route": {
+      "format": "text"
+    },
+    "field.mood": {
+      "format": "text"
+    },
+    "field.traits": {
+      "format": "text"
+    },
+    "field.caption": {
+      "format": "text"
+    },
+    "field.cta": {
+      "format": "text"
+    },
+    "field.pillars": {
+      "format": "text"
+    },
+    "field.words": {
+      "format": "text"
+    },
+    "field.photos": {
+      "format": "text"
+    },
+    "field.layouts": {
+      "format": "text"
+    },
+    "route.custom": {
+      "format": "text"
+    },
+    "route.selected": {
+      "format": "text"
+    },
+    "install.mode.local": {
+      "format": "text"
+    },
+    "install.title.local": {
+      "format": "text"
+    },
+    "install.label.local": {
+      "format": "text"
+    },
+    "install.help.local": {
+      "format": "text"
+    },
+    "install.mode.doctor": {
+      "format": "text"
+    },
+    "install.title.doctor": {
+      "format": "text"
+    },
+    "install.label.doctor": {
+      "format": "text"
+    },
+    "install.help.doctor": {
+      "format": "text"
+    },
+    "install.mode.chat": {
+      "format": "text"
+    },
+    "install.title.chat": {
+      "format": "text"
+    },
+    "install.label.chat": {
+      "format": "text"
+    },
+    "install.help.chat": {
+      "format": "text"
+    },
+    "install.aria.chat": {
+      "format": "text"
+    },
+    "install.aria.command": {
+      "format": "text"
+    },
+    "install.target.source": {
+      "format": "text"
+    },
+    "install.target.agents": {
+      "format": "text"
+    },
+    "install.note.doctor": {
+      "format": "text"
+    },
+    "install.note.chat": {
+      "format": "text"
+    },
+    "install.copy.chat": {
+      "format": "text"
+    },
+    "archive.slide": {
+      "format": "text"
+    },
+    "archive.enlarge": {
+      "format": "text"
+    },
+    "archive.show": {
+      "format": "text"
+    },
+    "archive.family.count": {
+      "format": "text"
+    },
+    "archive.pilot": {
+      "format": "text"
+    },
+    "archive.study": {
+      "format": "text"
+    },
+    "archive.rail": {
+      "format": "text"
+    },
+    "archive.status.pilot": {
+      "format": "text"
+    },
+    "archive.status.study": {
+      "format": "text"
+    },
+    "archive.register": {
+      "format": "text"
+    },
+    "archive.register.hint": {
+      "format": "text"
+    },
+    "archive.register.aria": {
+      "format": "text"
+    },
+    "palette.INK": {
+      "format": "text"
+    },
+    "palette.PAPER": {
+      "format": "text"
+    },
+    "palette.LIME": {
+      "format": "text"
+    },
+    "palette.VERMILION": {
+      "format": "text"
+    },
+    "questions.brand": {
+      "format": "text"
+    },
+    "questions.job": {
+      "format": "text"
+    },
+    "questions.approval": {
+      "format": "text"
+    },
+    "questions.count": {
+      "format": "text"
+    },
+    "particle.normal": {
+      "format": "text"
+    },
+    "particle.reduced": {
+      "format": "text"
+    },
+    "particle.unavailable": {
+      "format": "text"
+    },
+    "particle.static.aria": {
+      "format": "text"
+    },
+    "language.changed": {
+      "format": "text"
+    },
+    "install.chat.message": {
+      "format": "text"
+    },
+    "question.b01": {
+      "format": "text"
+    },
+    "question.b02": {
+      "format": "text"
+    },
+    "question.b03": {
+      "format": "text"
+    },
+    "question.b04": {
+      "format": "text"
+    },
+    "question.b05": {
+      "format": "text"
+    },
+    "question.b06": {
+      "format": "text"
+    },
+    "question.b07": {
+      "format": "text"
+    },
+    "question.b08": {
+      "format": "text"
+    },
+    "question.b09": {
+      "format": "text"
+    },
+    "question.b10": {
+      "format": "text"
+    },
+    "question.b11": {
+      "format": "text"
+    },
+    "question.b12": {
+      "format": "text"
+    },
+    "question.j01": {
+      "format": "text"
+    },
+    "question.j02": {
+      "format": "text"
+    },
+    "question.j03": {
+      "format": "text"
+    },
+    "question.j04": {
+      "format": "text"
+    },
+    "question.j05": {
+      "format": "text"
+    },
+    "question.j06": {
+      "format": "text"
+    },
+    "question.j07": {
+      "format": "text"
+    },
+    "question.j08": {
+      "format": "text"
+    },
+    "question.j09": {
+      "format": "text"
+    },
+    "question.r01": {
+      "format": "text"
+    },
+    "question.r02": {
+      "format": "text"
+    },
+    "question.r03": {
+      "format": "text"
+    },
+    "question.r04": {
+      "format": "text"
+    },
+    "question.r05": {
+      "format": "text"
+    },
+    "publication.download": {
+      "format": "html"
+    }
+  }
+}

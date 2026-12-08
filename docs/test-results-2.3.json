@@ -1,0 +1,170 @@
+{
+  "date_utc": "2026-12-08",
+  "version": "2.0.0",
+  "unit_tests": {
+    "count": 91,
+    "passed": 91,
+    "failed": 0,
+    "source_elapsed_seconds": 15.448,
+    "python": "3.11.18",
+    "runtime_regressions": 62,
+    "landing_build_regressions": 29,
+    "archive_artwork_regressions": 14
+  },
+  "skill_reference_validation": {
+    "package": "skills-ref",
+    "version": "0.1.1",
+    "errors": [],
+    "repeated_after_ui_rebuild": true
+  },
+  "installer": {
+    "cli": "skills",
+    "version": "1.10.1",
+    "source": "local",
+    "targets": [
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "passed": true,
+    "execution_scope": "Prior runtime 2.0.0 installation; not repeated as proprietary-agent end-to-end tests for landing 2.3."
+  },
+  "installed_runtime": {
+    "version": "2.0.0",
+    "copied_runtime": "/home/user/.sbs-v2-install-test/.agents/skills/social-brand-studio/scripts/sbs",
+    "checks": 26,
+    "automatic_passed": true,
+    "stage": "STYLE_PROBE_READY",
+    "batch_without_style_blocked": true,
+    "portable_style_previews_present": true,
+    "font_paths_within_installed_skill": true,
+    "style_approved": false,
+    "real_user_approval": false,
+    "resource_changes_since_original_v2_release": [
+      "NOTICE.md provenance wording only; code, schemas, fonts and previews unchanged"
+    ],
+    "resource_changes_since_ui2_1_release": [],
+    "resource_changes_since_ui2_2_release": []
+  },
+  "style_pilots": [
+    {
+      "family": "bold-neon",
+      "file": "examples/calibration/bold-neon/p01.jpg",
+      "format": "1080x1440",
+      "checks": 26,
+      "automatic_passed": true,
+      "stage": "STYLE_PROBE_READY",
+      "user_style_approval": false,
+      "user_final_approval": false,
+      "final_export": false
+    },
+    {
+      "family": "warm-editorial",
+      "file": "examples/calibration/warm-editorial/p01.jpg",
+      "format": "1080x1440",
+      "checks": 29,
+      "automatic_passed": true,
+      "stage": "STYLE_PROBE_READY",
+      "user_style_approval": false,
+      "user_final_approval": false,
+      "final_export": false
+    }
+  ],
+  "new_full_feed_produced": false,
+  "native_image_tool_photos_created": 10,
+  "native_tool_model_name_exposed": false,
+  "live_paid_provider_adapter_tested": false,
+  "github_remote_created": false,
+  "publishing_implemented": false,
+  "aesthetic_acceptance": "pending actual user feedback; technical results are not aesthetic approval",
+  "landing_version": "2.3.0",
+  "landing_browser": {
+    "assertion_categories": 120,
+    "viewports": [
+      2560,
+      1920,
+      1440,
+      1024,
+      768,
+      390,
+      360,
+      320
+    ],
+    "icon_geometry_sets": 19,
+    "maximum_icon_center_error_css_px": 0,
+    "particle_bitmap_changes": true,
+    "pixel_exact_reformation": true,
+    "touch_keyboard_sandbox": true,
+    "automatic_external_requests": 0,
+    "page_errors": [],
+    "report": "browser-test-results.json",
+    "brand_desk": {
+      "liveProof": true,
+      "realTabKeyboard": true,
+      "explicitConsent": true,
+      "contrastGuard": true,
+      "noAutosave": true,
+      "editLinks": true
+    },
+    "studio_dispatch": {
+      "agentTargets": 4,
+      "modes": 3,
+      "realCopyPayload": true,
+      "clipboardFallback": true,
+      "noAutomaticInstall": true
+    }
+  },
+  "pilot_jpegs_unchanged_since_v2": true,
+  "preview_server_current_html_verified": true,
+  "portable_skill_unchanged_since_ui2_1": true,
+  "landing_target_scope": [
+    "desktop navbar",
+    "mobile and tablet full-screen index",
+    "ten-work hero archive",
+    "section 01 ten-work Study Room",
+    "eight new photograph-and-poster studies"
+  ],
+  "particle_module_unchanged_since_ui2_1": true,
+  "new_landing_photographs_this_revision": 8,
+  "new_landing_complete_posters_this_revision": 8,
+  "new_landing_studies_are_user_approval": false,
+  "landing_archive": {
+    "artworks": 10,
+    "per_family": {
+      "bold": 5,
+      "warm": 5
+    },
+    "new_photographs": 8,
+    "new_complete_posters": 8,
+    "assertion_categories": 199,
+    "viewports": [
+      320,
+      360,
+      390,
+      600,
+      768,
+      850,
+      1024,
+      1100,
+      1101,
+      1280,
+      1440,
+      1920,
+      2560
+    ],
+    "real_touch_swipe": true,
+    "vertical_scroll_retained": true,
+    "next_tap_retained": true,
+    "opaque_origin_sandbox": true,
+    "automatic_external_requests": 0,
+    "page_errors": [],
+    "report": "archive-browser-test-results.json",
+    "user_approval": false,
+    "vault_writes": false
+  },
+  "portable_skill_unchanged_since_ui2_2": true,
+  "process_markup_unchanged_since_ui2_2": true,
+  "brand_form_desk_dispatch_preserved_since_ui2_2": true,
+  "composed_exports_and_manifest_byte_reproducible": true,
+  "html_bytes": 4798174
+}

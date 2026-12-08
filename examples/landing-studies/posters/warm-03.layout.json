@@ -1,0 +1,223 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "warm-03",
+  "title": "Ruang untuk ide.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#EFEADB",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/warm-03.jpg",
+  "photo_sha256": "a88c543fee9390c34be9bdb6bedaac3c6c942f1b2e571a7a4a2a3b8aa1edf351",
+  "photos": [
+    {
+      "box": [
+        326,
+        302,
+        690,
+        896
+      ],
+      "source_crop": [
+        204.8229,
+        0.0,
+        788.5714,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    },
+    {
+      "box": [
+        62,
+        1009,
+        257,
+        197
+      ],
+      "source_crop": [
+        268.1018,
+        613.8349,
+        465.4545,
+        356.7881
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 27,
+      "box": [
+        64,
+        52,
+        66.5,
+        19.0
+      ],
+      "fill": "#11110F",
+      "contrast_samples": 33,
+      "sampled_contrast_p05": 15.719
+    },
+    {
+      "text": "NOTES FROM THE STUDIO",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        414,
+        57,
+        225.5,
+        14.5
+      ],
+      "fill": "#11110F",
+      "contrast_samples": 64,
+      "sampled_contrast_p05": 15.719
+    },
+    {
+      "text": "2026",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        942,
+        57,
+        43.0,
+        14.5
+      ],
+      "fill": "#11110F",
+      "contrast_samples": 10,
+      "sampled_contrast_p05": 15.719
+    },
+    {
+      "text": "RUANG",
+      "role": "headline",
+      "font": "BarlowCondensed-Bold.ttf",
+      "font_size": 194,
+      "box": [
+        79,
+        177,
+        465.5,
+        139.5
+      ],
+      "fill": "#EFEADB",
+      "contrast_samples": 3140,
+      "sampled_contrast_p05": 15.719
+    },
+    {
+      "text": "UNTUK",
+      "role": "headline",
+      "font": "BarlowCondensed-Bold.ttf",
+      "font_size": 194,
+      "box": [
+        79,
+        370,
+        470.5,
+        138.0
+      ],
+      "fill": "#EFEADB",
+      "contrast_samples": 3003,
+      "sampled_contrast_p05": 15.719
+    },
+    {
+      "text": "IDE.",
+      "role": "headline",
+      "font": "BarlowCondensed-Bold.ttf",
+      "font_size": 194,
+      "box": [
+        79,
+        563,
+        264.5,
+        137.0
+      ],
+      "fill": "#EFEADB",
+      "contrast_samples": 1489,
+      "sampled_contrast_p05": 15.719
+    },
+    {
+      "text": "Less rush.",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 70,
+      "box": [
+        65,
+        783,
+        241.5,
+        52.5
+      ],
+      "fill": "#B92A1E",
+      "contrast_samples": 195,
+      "sampled_contrast_p05": 5.117
+    },
+    {
+      "text": "More room.",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 59,
+      "box": [
+        65,
+        865,
+        244.5,
+        43.0
+      ],
+      "fill": "#B92A1E",
+      "contrast_samples": 169,
+      "sampled_contrast_p05": 5.117
+    },
+    {
+      "text": "LIGHT / MATERIAL / POSSIBILITY",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        64,
+        1330,
+        299.0,
+        15.0
+      ],
+      "fill": "#11110F",
+      "contrast_samples": 113,
+      "sampled_contrast_p05": 15.719
+    },
+    {
+      "text": "MAKE SPACE FOR WHAT MATTERS.",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        1370,
+        304.0,
+        14.5
+      ],
+      "fill": "#11110F",
+      "contrast_samples": 91,
+      "sampled_contrast_p05": 15.719
+    },
+    {
+      "text": "WE-03 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        832,
+        1370,
+        120.5,
+        13.0
+      ],
+      "fill": "#11110F",
+      "contrast_samples": 29,
+      "sampled_contrast_p05": 15.719
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

@@ -1,0 +1,51 @@
+{
+  "landingVersion": "2.4.0",
+  "runtimeVersion": "2.0.0",
+  "date": "2026-12-08",
+  "scope": "Local publication verification; not aesthetic approval or a remote deployment claim",
+  "python": {
+    "version": "3.11.18",
+    "tests": 116,
+    "seconds": 17.947,
+    "passed": true
+  },
+  "browser": {
+    "guide": 120,
+    "archive": 199,
+    "publication": 305,
+    "total": 624,
+    "pageErrors": 0,
+    "externalHTTPRequests": 0
+  },
+  "locales": [
+    "en-US",
+    "id-ID"
+  ],
+  "messagesPerLocale": 449,
+  "questions": 26,
+  "artworks": 10,
+  "artworkApproval": false,
+  "runtimeResources": 52,
+  "runtimeResourcesUnchanged": true,
+  "publicArtifactFiles": 50,
+  "htmlBytes": {
+    "MULAI-DI-SINI.html": 4896109,
+    "_site/index.html": 342859,
+    "_site/id/index.html": 342124
+  },
+  "portableSHA256": "bc040efde137cbaee8fdfaf12cfafa33beacb4eb6f5e97327b59b2758983bd98",
+  "woff2Bytes": 155268,
+  "fictionalDemo": {
+    "boldChecks": 26,
+    "warmChecks": 29,
+    "stage": "STYLE_PROBE_READY",
+    "userStyleApproval": false,
+    "finalExport": false
+  },
+  "limitations": [
+    "No paid-provider or proprietary-agent live E2E",
+    "No human aesthetic/campaign approval",
+    "No real Safari/Firefox/iOS device test",
+    "Local checks do not prove GitHub deployment or indexing"
+  ]
+}

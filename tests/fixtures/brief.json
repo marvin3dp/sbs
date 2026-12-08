@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "objective": "Mendemonstrasikan sistem feed editorial yang konsisten, bukan campaign brand pengguna.",
+  "audience": "Pemilik usaha kreatif dan tim brand yang membutuhkan komunikasi visual konsisten.",
+  "message": "Ide yang baik membutuhkan arah, proses, dan sistem visual.",
+  "cta": "Mulai percakapan",
+  "language": "id",
+  "platform": "instagram",
+  "format": "portrait-4x5",
+  "publish_method": "manual",
+  "deliverable": "feed-series",
+  "count": 9,
+  "asset_mode": "provided",
+  "improvisation": "balanced",
+  "locked_elements": [
+    "Warna brand",
+    "Ejaan nama brand",
+    "Fakta yang disetujui"
+  ],
+  "verified_facts": [],
+  "budget": {
+    "max_generation_calls": 0,
+    "max_estimated_usd": 0
+  },
+  "notes": "DEMO FIKTIF. Foto contoh dibuat dengan AI; bukan portofolio atau klien nyata.",
+  "schedule": {
+    "publish_at": null,
+    "timezone": null
+  },
+  "palette_override": null
+}

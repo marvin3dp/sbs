@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/social-brand-studio/review.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "brand_alignment": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "brief_accuracy": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "hierarchy_legibility": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "photo_craft": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "feed_rhythm": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "rights_accuracy": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        }
+      },
+      "required": [
+        "brand_alignment",
+        "brief_accuracy",
+        "hierarchy_legibility",
+        "photo_craft",
+        "feed_rhythm",
+        "rights_accuracy"
+      ]
+    },
+    "checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "visual_artifacts": {
+          "enum": [
+            "pass",
+            "fail",
+            "not-applicable"
+          ]
+        },
+        "spelling_and_copy": {
+          "enum": [
+            "pass",
+            "fail",
+            "not-applicable"
+          ]
+        },
+        "brand_consistency": {
+          "enum": [
+            "pass",
+            "fail",
+            "not-applicable"
+          ]
+        },
+        "crop_and_focal_point": {
+          "enum": [
+            "pass",
+            "fail",
+            "not-applicable"
+          ]
+        },
+        "rights_and_consent": {
+          "enum": [
+            "pass",
+            "fail",
+            "not-applicable"
+          ]
+        },
+        "alt_text_accuracy": {
+          "enum": [
+            "pass",
+            "fail",
+            "not-applicable"
+          ]
+        },
+        "verified_claims": {
+          "enum": [
+            "pass",
+            "fail",
+            "not-applicable"
+          ]
+        },
+        "feed_coherence": {
+          "enum": [
+            "pass",
+            "fail",
+            "not-applicable"
+          ]
+        }
+      },
+      "required": [
+        "visual_artifacts",
+        "spelling_and_copy",
+        "brand_consistency",
+        "crop_and_focal_point",
+        "rights_and_consent",
+        "alt_text_accuracy",
+        "verified_claims",
+        "feed_coherence"
+      ]
+    },
+    "hard_failures": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 500
+      },
+      "minItems": 0,
+      "maxItems": 30
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 3000
+    }
+  },
+  "required": [
+    "schema_version",
+    "scores",
+    "checks",
+    "hard_failures",
+    "notes"
+  ]
+}

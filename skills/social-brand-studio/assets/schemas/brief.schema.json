@@ -1,0 +1,246 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/social-brand-studio/brief.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "audience": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "message": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "cta": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "language": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 40
+    },
+    "platform": {
+      "enum": [
+        "instagram",
+        "generic-social"
+      ]
+    },
+    "format": {
+      "enum": [
+        "portrait-4x5",
+        "portrait-3x4",
+        "square",
+        "story-9x16"
+      ]
+    },
+    "publish_method": {
+      "enum": [
+        "manual",
+        "api",
+        "scheduler"
+      ]
+    },
+    "deliverable": {
+      "enum": [
+        "single",
+        "feed-series",
+        "carousel",
+        "story"
+      ]
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20
+    },
+    "asset_mode": {
+      "enum": [
+        "provided",
+        "generated",
+        "mixed",
+        "type-only"
+      ]
+    },
+    "improvisation": {
+      "enum": [
+        "strict",
+        "balanced",
+        "exploratory"
+      ]
+    },
+    "locked_elements": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      },
+      "minItems": 0,
+      "maxItems": 20
+    },
+    "verified_facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "fact": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "fact",
+          "source"
+        ]
+      },
+      "minItems": 0,
+      "maxItems": 30
+    },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "max_generation_calls": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "max_estimated_usd": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10000
+        }
+      },
+      "required": [
+        "max_generation_calls",
+        "max_estimated_usd"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 0,
+      "maxLength": 3000
+    },
+    "schedule": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "publish_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timezone": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "publish_at",
+        "timezone"
+      ]
+    },
+    "palette_override": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "primary": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "secondary": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "accent": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "background": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "text": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            }
+          }
+        }
+      ]
+    },
+    "style_profile": {
+      "enum": [
+        "bold-neon",
+        "warm-editorial",
+        "custom",
+        null
+      ]
+    },
+    "is_demo": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "objective",
+    "audience",
+    "message",
+    "cta",
+    "language",
+    "platform",
+    "format",
+    "publish_method",
+    "deliverable",
+    "count",
+    "asset_mode",
+    "improvisation",
+    "locked_elements",
+    "verified_facts",
+    "budget",
+    "notes",
+    "schedule",
+    "palette_override"
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "schema_version": "1.0",
+  "post_id": "p01",
+  "size": [
+    1080,
+    1440
+  ],
+  "layout": "editorial-warm-collage",
+  "variant": "light",
+  "asset": {
+    "id": "asset-9760cc02a20a",
+    "kind": "photo",
+    "rights": "ai-generated",
+    "source_note": "AI-generated fictional adult, no intended real-person identity. Created 2026-12-08 as an original photographic layer; reference image used for mood only. Original uploaded feed images are not distributed.",
+    "identifiable_people": false,
+    "identity_consent": false,
+    "origin": {
+      "mode": "native-image-tool",
+      "model": "host-selected; not exposed by tool",
+      "generated_at": "2026-12-08",
+      "fictional_people": true
+    },
+    "file": "assets/asset-9760cc02a20a.jpg",
+    "sha256": "744e5a1fb5ced7628aedcfb3ca7e0ac6d02671965fce2e65d9e0d776c1f09be1",
+    "bytes": 223246,
+    "created_at": "2026-12-08T05:32:08+00:00"
+  },
+  "text_layers": [
+    {
+      "text": "REKA",
+      "source": "brand_name",
+      "font_token": "bundled:ui",
+      "size": 28,
+      "color": "#11110F",
+      "baseline": [
+        60,
+        78
+      ],
+      "bbox": [
+        60,
+        58,
+        133,
+        78
+      ],
+      "essential": true,
+      "contrast_p10": 15.434,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "CREATIVE STUDIO",
+      "source": "brand_category",
+      "font_token": "bundled:ui",
+      "size": 24,
+      "color": "#11110F",
+      "baseline": [
+        430,
+        79
+      ],
+      "bbox": [
+        430,
+        62,
+        631,
+        79
+      ],
+      "essential": true,
+      "contrast_p10": 15.434,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "2026",
+      "source": "edition",
+      "font_token": "bundled:ui",
+      "size": 24,
+      "color": "#11110F",
+      "baseline": [
+        938,
+        79
+      ],
+      "bbox": [
+        938,
+        62,
+        998,
+        79
+      ],
+      "essential": true,
+      "contrast_p10": 15.434,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "with intent.",
+      "source": "annotation",
+      "font_token": "bundled:serif",
+      "size": 58,
+      "color": "#B92A1E",
+      "baseline": [
+        730,
+        181
+      ],
+      "bbox": [
+        730,
+        138,
+        977,
+        182
+      ],
+      "essential": true,
+      "contrast_p10": 5.07,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "DESAIN",
+      "source": "headline",
+      "font_token": "bundled:impact",
+      "size": 178,
+      "color": "#EFEADB",
+      "baseline": [
+        74,
+        424
+      ],
+      "bbox": [
+        74,
+        270,
+        533,
+        425
+      ],
+      "essential": true,
+      "contrast_p10": 15.719,
+      "contrast_target": 3.0
+    },
+    {
+      "text": "DENGAN",
+      "source": "headline",
+      "font_token": "bundled:impact",
+      "size": 178,
+      "color": "#EFEADB",
+      "baseline": [
+        74,
+        605
+      ],
+      "bbox": [
+        74,
+        451,
+        585,
+        606
+      ],
+      "essential": true,
+      "contrast_p10": 15.719,
+      "contrast_target": 3.0
+    },
+    {
+      "text": "MAKSUD.",
+      "source": "headline",
+      "font_token": "bundled:impact",
+      "size": 178,
+      "color": "#EFEADB",
+      "baseline": [
+        74,
+        786
+      ],
+      "bbox": [
+        74,
+        632,
+        672,
+        787
+      ],
+      "essential": true,
+      "contrast_p10": 15.719,
+      "contrast_target": 3.0
+    },
+    {
+      "text": "Bukan cuma terlihat.",
+      "source": "subhead",
+      "font_token": "bundled:ui",
+      "size": 37,
+      "color": "#11110F",
+      "baseline": [
+        60,
+        1181
+      ],
+      "bbox": [
+        60,
+        1155,
+        407,
+        1181
+      ],
+      "essential": true,
+      "contrast_p10": 15.434,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "Ada yang ingin diceritakan.",
+      "source": "subhead",
+      "font_token": "bundled:ui",
+      "size": 37,
+      "color": "#11110F",
+      "baseline": [
+        60,
+        1220
+      ],
+      "bbox": [
+        60,
+        1194,
+        513,
+        1226
+      ],
+      "essential": true,
+      "contrast_p10": 15.434,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "Mulai dari percakapan.",
+      "source": "cta",
+      "font_token": "bundled:ui",
+      "size": 28,
+      "color": "#11110F",
+      "baseline": [
+        60,
+        1305
+      ],
+      "bbox": [
+        60,
+        1285,
+        348,
+        1309
+      ],
+      "essential": true,
+      "contrast_p10": 15.719,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "STYLE STUDY",
+      "source": "study_label",
+      "font_token": "bundled:ui",
+      "size": 22,
+      "color": "#11110F",
+      "baseline": [
+        725,
+        1338
+      ],
+      "bbox": [
+        725,
+        1322,
+        862,
+        1338
+      ],
+      "essential": true,
+      "contrast_p10": 15.719,
+      "contrast_target": 4.5
+    },
+    {
+      "text": "NOT A CLIENT CAMPAIGN",
+      "source": "study_label",
+      "font_token": "bundled:ui",
+      "size": 22,
+      "color": "#11110F",
+      "baseline": [
+        725,
+        1361
+      ],
+      "bbox": [
+        725,
+        1345,
+        985,
+        1361
+      ],
+      "essential": true,
+      "contrast_p10": 15.719,
+      "contrast_target": 4.5
+    }
+  ],
+  "operations": [
+    {
+      "op": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "note": "Embedded in SVG; source asset ID is in manifest."
+    },
+    {
+      "op": "image",
+      "box": [
+        274,
+        205,
+        868,
+        965
+      ],
+      "note": "Embedded in SVG; source asset ID is in manifest."
+    },
+    {
+      "op": "image",
+      "box": [
+        284,
+        195,
+        824,
+        921
+      ],
+      "note": "Embedded in SVG; source asset ID is in manifest."
+    },
+    {
+      "op": "image",
+      "box": [
+        788,
+        1000,
+        247,
+        263
+      ],
+      "note": "Embedded in SVG; source asset ID is in manifest."
+    },
+    {
+      "op": "rect",
+      "box": [
+        60,
+        256,
+        495,
+        185
+      ],
+      "fill": "#11110F",
+      "radius": 0
+    },
+    {
+      "op": "rect",
+      "box": [
+        60,
+        437,
+        548,
+        185
+      ],
+      "fill": "#11110F",
+      "radius": 0
+    },
+    {
+      "op": "rect",
+      "box": [
+        60,
+        618,
+        635,
+        185
+      ],
+      "fill": "#11110F",
+      "radius": 0
+    },
+    {
+      "op": "gesture",
+      "path": "M 56 833 C 220 806 505 822 708 798",
+      "color": "#B92A1E",
+      "width": 10
+    },
+    {
+      "op": "gesture",
+      "path": "M 152 1020 C 206 982 260 990 303 1008",
+      "color": "#B92A1E",
+      "width": 5
+    },
+    {
+      "op": "rect",
+      "box": [
+        0,
+        1285,
+        1080,
+        155
+      ],
+      "fill": "#EFEADB",
+      "radius": 0
+    }
+  ],
+  "fonts": {
+    "bundled:ui": {
+      "family": "sbs-73894e0448",
+      "sha256": "73894e0448cae90a92b6c2f8732b7bb9acb7b94c418bff559dad4a18e1de9659"
+    },
+    "bundled:impact": {
+      "family": "sbs-a4ba3a9235",
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab"
+    },
+    "bundled:serif": {
+      "family": "sbs-08939b8bdf",
+      "sha256": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385"
+    }
+  },
+  "note": "Editable source + embedded-font SVG. Some editors need the bundled/licensed fonts installed locally."
+}

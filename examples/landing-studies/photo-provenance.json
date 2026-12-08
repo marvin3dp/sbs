@@ -1,0 +1,146 @@
+[
+  {
+    "id": "bold-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from user supplied reference only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "d5f33d11c1f446e46af46f3e01fde8f412438988fe0490ea8a52aa25461e470e",
+    "included_photo": "examples/landing-studies/photos/bold-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "a66794e04e8db248fc496ba35932f5ad27aad859c68a2d4d84c157927a81a01e",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "bold-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from user supplied reference only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "03f574aeedf560f2e483b1a5431a55d511f226ec514f0a1198946b0f7491c4cb",
+    "included_photo": "examples/landing-studies/photos/bold-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "a6566e8187dbe7d84d18fd0a7eff19f14747c884323d4c64e011448d9548853f",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "bold-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from user supplied reference only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "e5b65c5282f98f30270ef8739550a6fd2ba4d9462abc95d9bf97a41801bf1617",
+    "included_photo": "examples/landing-studies/photos/bold-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "7a415e1829deccf0f0c8dc8883e148a14052f6a6a2dbc660afa693d8faf74172",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "bold-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from user supplied reference only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "df0015e0e6a5d30752cbd778a0875f0861a337e29152454db3c73b4d2eb4cbd4",
+    "included_photo": "examples/landing-studies/photos/bold-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "b3046ca8d99e7770562b3f9f1c9b8dfe0ffdd484137384cfbc91a69729dbfa38",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "warm-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from user supplied reference only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "e742ce274dbafdf76e8ca7e42fe0f12b7d161de935704e7f53b2847650f3f824",
+    "included_photo": "examples/landing-studies/photos/warm-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "d6d24518b9a72758d104a70cea56cc378a91014d1d9ea901b07b3c562dc8f039",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "warm-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from user supplied reference only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "f02abb808a8c58f40e6c1abf768fefbb06fc568f7985bbbf32055c3bca40de8f",
+    "included_photo": "examples/landing-studies/photos/warm-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "a88c543fee9390c34be9bdb6bedaac3c6c942f1b2e571a7a4a2a3b8aa1edf351",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "warm-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from user supplied reference only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "3636c9f39e83010e2766eb47a2a3794a0c3ce81065a33da5f92734b75e136436",
+    "included_photo": "examples/landing-studies/photos/warm-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "73c8f31ebf0e89781cb13f2ff8fdc6ef2a7515055c97be72f7bb77521ef40579",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "warm-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from user supplied reference only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "9e9521c7045c8b81a5084fc4687007f2b3e8d2a96665895b729f59457c55e2f0",
+    "included_photo": "examples/landing-studies/photos/warm-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "a401ada1179210f081c09e8e5e1d61eb26a97420dd590f4dd3d882a8958ac538",
+    "new_photo": true,
+    "approved": false
+  }
+]

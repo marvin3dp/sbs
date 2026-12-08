@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "name": "RUANG REKA / DEMO",
+  "industry": "Studio desain fiktif untuk demonstrasi",
+  "offering": "Strategi brand, identitas visual, sistem konten, dan arah kreatif.",
+  "positioning": "Membantu ide menjadi komunikasi visual yang terarah; semua klaim dalam contoh bersifat fiktif.",
+  "audience": "Pemilik usaha kreatif dan tim brand yang membutuhkan komunikasi visual konsisten.",
+  "language": "id",
+  "voice": {
+    "traits": [
+      "tegas",
+      "hangat",
+      "ringkas"
+    ],
+    "avoid": [
+      "klaim hasil bisnis tanpa bukti",
+      "hiperbola"
+    ],
+    "caption_style": "Ringkas, satu gagasan per caption.",
+    "cta_style": "Ajakan percakapan tanpa hard selling."
+  },
+  "visual": {
+    "palette": {
+      "primary": "#D6ED72",
+      "secondary": "#BAC4AC",
+      "accent": "#B53D2D",
+      "background": "#F2EDE1",
+      "text": "#171B17"
+    },
+    "route": "editorial-bold",
+    "signature": "loop",
+    "photo_mood": [
+      "editorial film hangat",
+      "bayangan dramatis",
+      "objek fisik autentik"
+    ],
+    "photo_avoid": [
+      "kulit plastik",
+      "teks acak pada objek"
+    ],
+    "typography": {
+      "display": "bundled:condensed",
+      "body": "bundled:sans",
+      "serif": "bundled:serif",
+      "license_confirmed": true
+    },
+    "logo_asset": null,
+    "layout_donts": [
+      "ornamen menutupi pesan utama",
+      "logo brand referensi"
+    ]
+  },
+  "content_pillars": [
+    "Cara berpikir kreatif",
+    "Sistem visual",
+    "Proses studio",
+    "Ajakan kolaborasi"
+  ],
+  "constraints": {
+    "people_policy": "no-identifiable-people",
+    "claims_policy": "user-verified-only",
+    "prohibited": []
+  },
+  "defaults": {
+    "format": "portrait-4x5",
+    "publish_method": "manual",
+    "budget": {
+      "max_generation_calls": 0,
+      "max_estimated_usd": 0
+    }
+  },
+  "memory": {
+    "consent": true,
+    "retention": "until-deleted",
+    "store_feedback": true
+  }
+}

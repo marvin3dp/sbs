@@ -1,0 +1,214 @@
+{
+  "schema": "sbs-landing-archive/1",
+  "version": "2.3.0",
+  "scope": "10 unapproved landing studies: two preserved runtime pilots plus eight explicitly requested photo-and-poster studies. Not an approved brand feed.",
+  "approval": false,
+  "writes_to_brand_vault": false,
+  "count": 10,
+  "families": {
+    "bold": 5,
+    "warm": 5
+  },
+  "works": [
+    {
+      "id": "bold-01",
+      "family": "bold",
+      "code": "BN—01",
+      "title": "Ide berani. Arah baru.",
+      "layout": "Cinematic type / original pilot",
+      "detail": "Headline dominan, foto fashion gelap, dan satu loop lime yang memegang arah.",
+      "alt": "Pilot asli Bold / Neon: perempuan dewasa fiktif pada foto fashion gelap, headline IDE BERANI ARAH BARU dan loop lime.",
+      "poster": "examples/calibration/bold-neon/p01.jpg",
+      "photo": "examples/assets/bold-neon.jpg",
+      "kind": "RUNTIME_STYLE_PILOT",
+      "approved": false,
+      "photo_origin": "AI-generated; fictional adults where present",
+      "canvas": [
+        1080,
+        1440
+      ],
+      "poster_sha256": "eb81377b180d4667f96ca5b46cd944ef0ad50e7b276a9e9185b1bdc47256a0bf",
+      "photo_sha256": "781c249a6510a4dddf9f15f70fb187c5dc5732196448ff5cc32ff392dea0e11f"
+    },
+    {
+      "id": "bold-02",
+      "family": "bold",
+      "code": "BN—02",
+      "title": "Bukan main aman.",
+      "layout": "Hard-flash portrait / manifesto",
+      "detail": "Potret direct-flash diberi ruang sendiri; tiga baris condensed menjadi manifesto, loop mengikat bagian bawah.",
+      "alt": "Poster hitam dan lime, perempuan dewasa fiktif berjaket hitam di pagar metal, tulisan BUKAN MAIN AMAN. dan loop lime bawah.",
+      "poster": "examples/landing-studies/posters/bold-02.jpg",
+      "photo": "examples/landing-studies/photos/bold-02.jpg",
+      "kind": "LANDING_VISUAL_STUDY",
+      "approved": false,
+      "photo_origin": "AI-generated; fictional adults where present",
+      "canvas": [
+        1080,
+        1440
+      ],
+      "poster_sha256": "490003478d022c90b0814ff9f08e557d7ba2ebd11d79b7d184b1ee0a6368871d",
+      "photo_sha256": "a66794e04e8db248fc496ba35932f5ad27aad859c68a2d4d84c157927a81a01e"
+    },
+    {
+      "id": "bold-03",
+      "family": "bold",
+      "code": "BN—03",
+      "title": "Ideas, made real.",
+      "layout": "Material study / type contrast",
+      "detail": "Bidang lime, perpaduan headline padat dan serif italic, lalu still life material cetak dalam satu jendela lebar.",
+      "alt": "Poster lime dengan tulisan IDEAS, made real. di atas foto kertas lime, gulungan kertas dan klip metal pada meja beton gelap.",
+      "poster": "examples/landing-studies/posters/bold-03.jpg",
+      "photo": "examples/landing-studies/photos/bold-03.jpg",
+      "kind": "LANDING_VISUAL_STUDY",
+      "approved": false,
+      "photo_origin": "AI-generated; fictional adults where present",
+      "canvas": [
+        1080,
+        1440
+      ],
+      "poster_sha256": "252bf0e41d1bf0f6f6d13b07fb4be2bca0f410456548dc71b24cb5058c9c51b4",
+      "photo_sha256": "a6566e8187dbe7d84d18fd0a7eff19f14747c884323d4c64e011448d9548853f"
+    },
+    {
+      "id": "bold-04",
+      "family": "bold",
+      "code": "BN—04",
+      "title": "Make your move.",
+      "layout": "Split field / architectural crop",
+      "detail": "Bidang lime vertikal melawan crop tangga beton. Tiga baris tegas, panah arah, dan loop mengikuti ritme ruang.",
+      "alt": "Poster terbagi: panel lime bertuliskan MAKE YOUR MOVE. di kiri, pria dewasa fiktif pada tangga beton di kanan dan kurva lime.",
+      "poster": "examples/landing-studies/posters/bold-04.jpg",
+      "photo": "examples/landing-studies/photos/bold-04.jpg",
+      "kind": "LANDING_VISUAL_STUDY",
+      "approved": false,
+      "photo_origin": "AI-generated; fictional adults where present",
+      "canvas": [
+        1080,
+        1440
+      ],
+      "poster_sha256": "485a454199fa97ebc2c8f9e690aa41e114d83fda0c7a6926791153e4fdabc8bf",
+      "photo_sha256": "7a415e1829deccf0f0c8dc8883e148a14052f6a6a2dbc660afa693d8faf74172"
+    },
+    {
+      "id": "bold-05",
+      "family": "bold",
+      "code": "BN—05",
+      "title": "Stay curious.",
+      "layout": "Street frame / typographic coda",
+      "detail": "Foto jalan mengambil panggung atas. Pita lime dan dialog condensed–italic menutup komposisi, bukan headline seragam.",
+      "alt": "Foto perempuan dewasa fiktif membawa kamera di jalan malam, loop lime di kiri, dan panel lime bawah bertuliskan STAY curious.",
+      "poster": "examples/landing-studies/posters/bold-05.jpg",
+      "photo": "examples/landing-studies/photos/bold-05.jpg",
+      "kind": "LANDING_VISUAL_STUDY",
+      "approved": false,
+      "photo_origin": "AI-generated; fictional adults where present",
+      "canvas": [
+        1080,
+        1440
+      ],
+      "poster_sha256": "8e59c276c434653c686d311640f4eb6066b95bdadddbb47d77d7a028e3e3eb73",
+      "photo_sha256": "b3046ca8d99e7770562b3f9f1c9b8dfe0ffdd484137384cfbc91a69729dbfa38"
+    },
+    {
+      "id": "warm-01",
+      "family": "warm",
+      "code": "WE—01",
+      "title": "Desain dengan maksud.",
+      "layout": "Paper collage / original pilot",
+      "detail": "Kertas hangat, potongan foto proses, label headline hitam dan anotasi merah yang terasa dekat.",
+      "alt": "Pilot asli Warm / Editorial: label DESAIN DENGAN MAKSUD, foto studio berlapis, kertas krem dan anotasi vermilion.",
+      "poster": "examples/calibration/warm-editorial/p01.jpg",
+      "photo": "examples/assets/warm-editorial.jpg",
+      "kind": "RUNTIME_STYLE_PILOT",
+      "approved": false,
+      "photo_origin": "AI-generated; fictional adults where present",
+      "canvas": [
+        1080,
+        1440
+      ],
+      "poster_sha256": "56d273f1b5569426854767d244b25d06ef29b90bdb4fa00ac040ede07cd64e8c",
+      "photo_sha256": "744e5a1fb5ced7628aedcfb3ca7e0ac6d02671965fce2e65d9e0d776c1f09be1"
+    },
+    {
+      "id": "warm-02",
+      "family": "warm",
+      "code": "WE—02",
+      "title": "Ide punya cerita.",
+      "layout": "Human portrait / listening note",
+      "detail": "Potret hangat di atas latar hampir hitam. Headline cream, catatan serif, serta satu gestur vermilion yang tenang.",
+      "alt": "Poster potret perempuan dewasa fiktif berkacamata di studio gelap, headline krem IDE PUNYA CERITA., label merah DENGARKAN DULU.",
+      "poster": "examples/landing-studies/posters/warm-02.jpg",
+      "photo": "examples/landing-studies/photos/warm-02.jpg",
+      "kind": "LANDING_VISUAL_STUDY",
+      "approved": false,
+      "photo_origin": "AI-generated; fictional adults where present",
+      "canvas": [
+        1080,
+        1440
+      ],
+      "poster_sha256": "7d47b369be6b58093c5a2ae938c0afeae47125fa71bb9f9da62fe0e347fbebb8",
+      "photo_sha256": "d6d24518b9a72758d104a70cea56cc378a91014d1d9ea901b07b3c562dc8f039"
+    },
+    {
+      "id": "warm-03",
+      "family": "warm",
+      "code": "WE—03",
+      "title": "Ruang untuk ide.",
+      "layout": "Field-note collage / still life",
+      "detail": "Lampu merah dan kertas menjadi catatan studio. Label bertingkat, detail crop, dan asterisk membangun hirarki editorial.",
+      "alt": "Poster kertas krem, label hitam RUANG UNTUK IDE., foto lampu merah dan buku kosong, detail crop di kiri dan asterisk merah.",
+      "poster": "examples/landing-studies/posters/warm-03.jpg",
+      "photo": "examples/landing-studies/photos/warm-03.jpg",
+      "kind": "LANDING_VISUAL_STUDY",
+      "approved": false,
+      "photo_origin": "AI-generated; fictional adults where present",
+      "canvas": [
+        1080,
+        1440
+      ],
+      "poster_sha256": "13232d17707b20d56ddd54aafad445c26f4426bc23e1da077a5515c751198e57",
+      "photo_sha256": "a88c543fee9390c34be9bdb6bedaac3c6c942f1b2e571a7a4a2a3b8aa1edf351"
+    },
+    {
+      "id": "warm-04",
+      "family": "warm",
+      "code": "WE—04",
+      "title": "Orang dulu. Baru idenya.",
+      "layout": "Conversation frame / people first",
+      "detail": "Satu bingkai percakapan yang lapang, headline di kaki halaman, lalu lingkaran merah memberi penekanan pada orang.",
+      "alt": "Poster krem dengan foto dua rekan kreatif dewasa fiktif berdiskusi di meja kayu; tulisan ORANG DULU. BARU IDENYA. dan gestur lingkaran merah.",
+      "poster": "examples/landing-studies/posters/warm-04.jpg",
+      "photo": "examples/landing-studies/photos/warm-04.jpg",
+      "kind": "LANDING_VISUAL_STUDY",
+      "approved": false,
+      "photo_origin": "AI-generated; fictional adults where present",
+      "canvas": [
+        1080,
+        1440
+      ],
+      "poster_sha256": "984eeaf910bdd131e53dc442558e16d030e8aadddb52e738ac13a81ff65ebd7a",
+      "photo_sha256": "73c8f31ebf0e89781cb13f2ff8fdc6ef2a7515055c97be72f7bb77521ef40579"
+    },
+    {
+      "id": "warm-05",
+      "family": "warm",
+      "code": "WE—05",
+      "title": "Detail punya arti.",
+      "layout": "Vermilion cover / material detail",
+      "detail": "Sampul vermilion memperbesar satu detail sehari-hari. Condensed dan serif italic berbagi ruang dengan foto kursi bertekstur.",
+      "alt": "Poster vermilion bertuliskan DETAIL punya arti., foto kursi kulit hitam dengan rangka krom di bawah cahaya sore, dan asterisk krem kecil.",
+      "poster": "examples/landing-studies/posters/warm-05.jpg",
+      "photo": "examples/landing-studies/photos/warm-05.jpg",
+      "kind": "LANDING_VISUAL_STUDY",
+      "approved": false,
+      "photo_origin": "AI-generated; fictional adults where present",
+      "canvas": [
+        1080,
+        1440
+      ],
+      "poster_sha256": "6e000272d003ed9628ff966b5ee373898dd7cb4f30c8902eb8646be6b7c023c1",
+      "photo_sha256": "a401ada1179210f081c09e8e5e1d61eb26a97420dd590f4dd3d882a8958ac538"
+    }
+  ]
+}

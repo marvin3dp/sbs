@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-08T05:32:08+00:00",
+  "brand_id": "reka-bold-neon-demo",
+  "brand_revision": 1,
+  "brand_hash": "37ec5397497f8f596d1c067d3e4ff4ada78b179ca2f4604b04036831efd51a31",
+  "job_id": "style-calibration",
+  "input_hash": "4a2b13f2296d6cbe8981938599bf6217c46725aa4d9fdb07f9649a359e276065",
+  "render_kind": "style-probe",
+  "post_id": "p01",
+  "format": "portrait-3x4",
+  "fonts": {
+    "bundled:ui": "73894e0448cae90a92b6c2f8732b7bb9acb7b94c418bff559dad4a18e1de9659",
+    "bundled:impact": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+    "bundled:serif": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385"
+  },
+  "files": [
+    {
+      "file": "contact-sheet.jpg",
+      "sha256": "7a37914036c2b7579e6992c7c7842722f9728adc59adae632790260a87728d83",
+      "bytes": 38034
+    },
+    {
+      "file": "grid-preview.jpg",
+      "sha256": "7a37914036c2b7579e6992c7c7842722f9728adc59adae632790260a87728d83",
+      "bytes": 38034
+    },
+    {
+      "file": "p01.jpg",
+      "sha256": "eb81377b180d4667f96ca5b46cd944ef0ad50e7b276a9e9185b1bdc47256a0bf",
+      "bytes": 378183
+    },
+    {
+      "file": "p01.layout.json",
+      "sha256": "8cc725ead2893ec23a0cbec547ee7724cd9013a5a797b6abd8e731b22cca69c3",
+      "bytes": 6060
+    },
+    {
+      "file": "p01.png",
+      "sha256": "e6860cfbfc8fe8b1675c7d230528eedd25cfda4370c55110c69e90890fe1fe3f",
+      "bytes": 1209038
+    },
+    {
+      "file": "p01.svg",
+      "sha256": "b211d03be5f93e7c99030d37e93c4f26e1487ff330fccf880269ccbc5bdb43b3",
+      "bytes": 820702
+    },
+    {
+      "file": "phone-preview.jpg",
+      "sha256": "427313909599446fd4dffea486f82bffafc0e78be154381fa4bd674e44ecdada",
+      "bytes": 58719
+    }
+  ],
+  "automatic_checks": [
+    {
+      "name": "p01:source-text:headline",
+      "pass": true,
+      "detail": "Source-layer comparison, not raster OCR."
+    },
+    {
+      "name": "p01:source-text:subhead",
+      "pass": true,
+      "detail": "Source-layer comparison, not raster OCR."
+    },
+    {
+      "name": "p01:source-text:cta",
+      "pass": true,
+      "detail": "Source-layer comparison, not raster OCR."
+    },
+    {
+      "name": "p01:bounds:0",
+      "pass": true,
+      "detail": "[60, 58, 133, 78]"
+    },
+    {
+      "name": "p01:contrast:0",
+      "pass": true,
+      "detail": "p10=18.442, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:1",
+      "pass": true,
+      "detail": "[430, 62, 631, 79]"
+    },
+    {
+      "name": "p01:contrast:1",
+      "pass": true,
+      "detail": "p10=18.332, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:2",
+      "pass": true,
+      "detail": "[938, 62, 998, 79]"
+    },
+    {
+      "name": "p01:contrast:2",
+      "pass": true,
+      "detail": "p10=4.756, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:3",
+      "pass": true,
+      "detail": "[60, 176, 277, 341]"
+    },
+    {
+      "name": "p01:contrast:3",
+      "pass": true,
+      "detail": "p10=18.332, internal target=3.0"
+    },
+    {
+      "name": "p01:bounds:4",
+      "pass": true,
+      "detail": "[60, 354, 599, 519]"
+    },
+    {
+      "name": "p01:contrast:4",
+      "pass": true,
+      "detail": "p10=18.223, internal target=3.0"
+    },
+    {
+      "name": "p01:bounds:5",
+      "pass": true,
+      "detail": "[60, 532, 434, 697]"
+    },
+    {
+      "name": "p01:contrast:5",
+      "pass": true,
+      "detail": "p10=17.86, internal target=3.0"
+    },
+    {
+      "name": "p01:bounds:6",
+      "pass": true,
+      "detail": "[60, 710, 471, 876]"
+    },
+    {
+      "name": "p01:contrast:6",
+      "pass": true,
+      "detail": "p10=13.853, internal target=3.0"
+    },
+    {
+      "name": "p01:bounds:7",
+      "pass": true,
+      "detail": "[60, 1285, 241, 1305]"
+    },
+    {
+      "name": "p01:contrast:7",
+      "pass": true,
+      "detail": "p10=18.442, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:8",
+      "pass": true,
+      "detail": "[60, 1315, 430, 1335]"
+    },
+    {
+      "name": "p01:contrast:8",
+      "pass": true,
+      "detail": "p10=18.442, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:9",
+      "pass": true,
+      "detail": "[725, 1322, 862, 1338]"
+    },
+    {
+      "name": "p01:contrast:9",
+      "pass": true,
+      "detail": "p10=5.934, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:10",
+      "pass": true,
+      "detail": "[725, 1345, 985, 1361]"
+    },
+    {
+      "name": "p01:contrast:10",
+      "pass": true,
+      "detail": "p10=6.804, internal target=4.5"
+    },
+    {
+      "name": "p01:dimensions",
+      "pass": true,
+      "detail": "1080x1440, RGB sRGB"
+    }
+  ],
+  "preview_note": "3-column grid is an approximation; real profile order/crops depend on account UI, pinned posts, and upload sequence. No automatic publishing."
+}

@@ -1,0 +1,444 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/social-brand-studio/brand.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "name": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "industry": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "offering": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "positioning": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "audience": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "language": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 40
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "voice": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "traits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "minItems": 0,
+          "maxItems": 6
+        },
+        "avoid": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "minItems": 0,
+          "maxItems": 20
+        },
+        "caption_style": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cta_style": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "traits",
+        "avoid",
+        "caption_style",
+        "cta_style"
+      ]
+    },
+    "visual": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "palette": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "primary": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "secondary": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "accent": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "background": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "text": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "primary",
+            "secondary",
+            "accent",
+            "background",
+            "text"
+          ]
+        },
+        "route": {
+          "anyOf": [
+            {
+              "enum": [
+                "editorial-bold",
+                "warm-editorial",
+                "custom"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "signature": {
+          "anyOf": [
+            {
+              "enum": [
+                "loop",
+                "underline",
+                "asterisk",
+                "none"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "photo_mood": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "minItems": 0,
+          "maxItems": 10
+        },
+        "photo_avoid": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 150
+          },
+          "minItems": 0,
+          "maxItems": 20
+        },
+        "typography": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "display": {
+              "type": "string",
+              "pattern": "^(bundled:(condensed|sans|serif|impact|ui)|asset:asset-[a-f0-9]{12})$"
+            },
+            "body": {
+              "type": "string",
+              "pattern": "^(bundled:(condensed|sans|serif|impact|ui)|asset:asset-[a-f0-9]{12})$"
+            },
+            "serif": {
+              "type": "string",
+              "pattern": "^(bundled:(condensed|sans|serif|impact|ui)|asset:asset-[a-f0-9]{12})$"
+            },
+            "license_confirmed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "display",
+            "body",
+            "serif",
+            "license_confirmed"
+          ]
+        },
+        "logo_asset": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^asset-[a-f0-9]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layout_donts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "minItems": 0,
+          "maxItems": 20
+        }
+      },
+      "required": [
+        "palette",
+        "route",
+        "signature",
+        "photo_mood",
+        "photo_avoid",
+        "typography",
+        "logo_asset",
+        "layout_donts"
+      ]
+    },
+    "content_pillars": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 100
+      },
+      "minItems": 0,
+      "maxItems": 10
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "people_policy": {
+          "enum": [
+            "no-identifiable-people",
+            "consent-required"
+          ]
+        },
+        "claims_policy": {
+          "const": "user-verified-only"
+        },
+        "prohibited": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "minItems": 0,
+          "maxItems": 30
+        }
+      },
+      "required": [
+        "people_policy",
+        "claims_policy",
+        "prohibited"
+      ]
+    },
+    "defaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "enum": [
+            "portrait-4x5",
+            "portrait-3x4",
+            "square",
+            "story-9x16"
+          ]
+        },
+        "publish_method": {
+          "enum": [
+            "manual",
+            "api",
+            "scheduler"
+          ]
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "max_generation_calls": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "max_estimated_usd": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10000
+            }
+          },
+          "required": [
+            "max_generation_calls",
+            "max_estimated_usd"
+          ]
+        }
+      },
+      "required": [
+        "format",
+        "publish_method",
+        "budget"
+      ]
+    },
+    "memory": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "consent": {
+          "type": "boolean"
+        },
+        "retention": {
+          "enum": [
+            "until-deleted",
+            "project-only"
+          ]
+        },
+        "store_feedback": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "consent",
+        "retention",
+        "store_feedback"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "name",
+    "industry",
+    "offering",
+    "positioning",
+    "audience",
+    "language",
+    "voice",
+    "visual",
+    "content_pillars",
+    "constraints",
+    "defaults",
+    "memory"
+  ]
+}

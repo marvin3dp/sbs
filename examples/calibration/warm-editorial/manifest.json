@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-08T05:32:10+00:00",
+  "brand_id": "reka-warm-editorial-demo",
+  "brand_revision": 1,
+  "brand_hash": "b5fce698f992e38980336ee042bbab7eb9553154323e30933fd2338a8557d20e",
+  "job_id": "style-calibration",
+  "input_hash": "b5a8132ff4a7478a83a754d7b7ee017effc06754f506e48d09b839f7859a42f9",
+  "render_kind": "style-probe",
+  "post_id": "p01",
+  "format": "portrait-3x4",
+  "fonts": {
+    "bundled:ui": "73894e0448cae90a92b6c2f8732b7bb9acb7b94c418bff559dad4a18e1de9659",
+    "bundled:impact": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+    "bundled:serif": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385"
+  },
+  "files": [
+    {
+      "file": "contact-sheet.jpg",
+      "sha256": "38b8e0fd7fcb118b838400dc3800b1d97e25cc2677dc4b1f1a790d77d023c9b7",
+      "bytes": 36061
+    },
+    {
+      "file": "grid-preview.jpg",
+      "sha256": "38b8e0fd7fcb118b838400dc3800b1d97e25cc2677dc4b1f1a790d77d023c9b7",
+      "bytes": 36061
+    },
+    {
+      "file": "p01.jpg",
+      "sha256": "56d273f1b5569426854767d244b25d06ef29b90bdb4fa00ac040ede07cd64e8c",
+      "bytes": 343352
+    },
+    {
+      "file": "p01.layout.json",
+      "sha256": "ad8818dfb04c04cdf35f4bb6589d043cf387ceeb61092eed63d894b26a7e4c72",
+      "bytes": 7471
+    },
+    {
+      "file": "p01.png",
+      "sha256": "a557fd3d7f9777f605de350999847511e4117f835a6909a83089396be96aea67",
+      "bytes": 833693
+    },
+    {
+      "file": "p01.svg",
+      "sha256": "221a567468b2a90c033e4eafa201ecae5f9bd9dfdd560afc1050e528d7d034d8",
+      "bytes": 1939042
+    },
+    {
+      "file": "phone-preview.jpg",
+      "sha256": "7a19c8eb33d5751283676887db1784b7c8ad3011d298325de84746d2daf24f7c",
+      "bytes": 55075
+    }
+  ],
+  "automatic_checks": [
+    {
+      "name": "p01:source-text:headline",
+      "pass": true,
+      "detail": "Source-layer comparison, not raster OCR."
+    },
+    {
+      "name": "p01:source-text:subhead",
+      "pass": true,
+      "detail": "Source-layer comparison, not raster OCR."
+    },
+    {
+      "name": "p01:source-text:cta",
+      "pass": true,
+      "detail": "Source-layer comparison, not raster OCR."
+    },
+    {
+      "name": "p01:source-text:annotation",
+      "pass": true,
+      "detail": "Source-layer comparison, not raster OCR."
+    },
+    {
+      "name": "p01:bounds:0",
+      "pass": true,
+      "detail": "[60, 58, 133, 78]"
+    },
+    {
+      "name": "p01:contrast:0",
+      "pass": true,
+      "detail": "p10=15.434, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:1",
+      "pass": true,
+      "detail": "[430, 62, 631, 79]"
+    },
+    {
+      "name": "p01:contrast:1",
+      "pass": true,
+      "detail": "p10=15.434, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:2",
+      "pass": true,
+      "detail": "[938, 62, 998, 79]"
+    },
+    {
+      "name": "p01:contrast:2",
+      "pass": true,
+      "detail": "p10=15.434, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:3",
+      "pass": true,
+      "detail": "[730, 138, 977, 182]"
+    },
+    {
+      "name": "p01:contrast:3",
+      "pass": true,
+      "detail": "p10=5.07, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:4",
+      "pass": true,
+      "detail": "[74, 270, 533, 425]"
+    },
+    {
+      "name": "p01:contrast:4",
+      "pass": true,
+      "detail": "p10=15.719, internal target=3.0"
+    },
+    {
+      "name": "p01:bounds:5",
+      "pass": true,
+      "detail": "[74, 451, 585, 606]"
+    },
+    {
+      "name": "p01:contrast:5",
+      "pass": true,
+      "detail": "p10=15.719, internal target=3.0"
+    },
+    {
+      "name": "p01:bounds:6",
+      "pass": true,
+      "detail": "[74, 632, 672, 787]"
+    },
+    {
+      "name": "p01:contrast:6",
+      "pass": true,
+      "detail": "p10=15.719, internal target=3.0"
+    },
+    {
+      "name": "p01:bounds:7",
+      "pass": true,
+      "detail": "[60, 1155, 407, 1181]"
+    },
+    {
+      "name": "p01:contrast:7",
+      "pass": true,
+      "detail": "p10=15.434, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:8",
+      "pass": true,
+      "detail": "[60, 1194, 513, 1226]"
+    },
+    {
+      "name": "p01:contrast:8",
+      "pass": true,
+      "detail": "p10=15.434, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:9",
+      "pass": true,
+      "detail": "[60, 1285, 348, 1309]"
+    },
+    {
+      "name": "p01:contrast:9",
+      "pass": true,
+      "detail": "p10=15.719, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:10",
+      "pass": true,
+      "detail": "[725, 1322, 862, 1338]"
+    },
+    {
+      "name": "p01:contrast:10",
+      "pass": true,
+      "detail": "p10=15.719, internal target=4.5"
+    },
+    {
+      "name": "p01:bounds:11",
+      "pass": true,
+      "detail": "[725, 1345, 985, 1361]"
+    },
+    {
+      "name": "p01:contrast:11",
+      "pass": true,
+      "detail": "p10=15.719, internal target=4.5"
+    },
+    {
+      "name": "p01:dimensions",
+      "pass": true,
+      "detail": "1080x1440, RGB sRGB"
+    }
+  ],
+  "preview_note": "3-column grid is an approximation; real profile order/crops depend on account UI, pinned posts, and upload sequence. No automatic publishing."
+}

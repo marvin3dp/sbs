@@ -1,0 +1,17 @@
+{
+  "name": "social-brand-studio-dev-tools",
+  "version": "2.4.0",
+  "private": true,
+  "description": "Optional regression tests for the bilingual SBS landing; not a skill runtime dependency.",
+  "scripts": {
+    "test:guide": "node tests/test_guide.cjs && node tests/test_archive.cjs && node tests/test_publication.cjs",
+    "test:archive": "node tests/test_archive.cjs",
+    "test:publication": "node tests/test_publication.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  },
+  "engines": {
+    "node": ">=22.20.0"
+  }
+}

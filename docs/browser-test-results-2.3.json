@@ -1,0 +1,313 @@
+{
+  "landingVersion": "2.3.0",
+  "skillRuntimeVersion": "2.0.0",
+  "engine": "Playwright Chromium",
+  "viewports": [
+    {
+      "width": 2560,
+      "height": 900,
+      "horizontalOverflow": false,
+      "headingClipping": false,
+      "centeredIcons": true
+    },
+    {
+      "width": 1920,
+      "height": 900,
+      "horizontalOverflow": false,
+      "headingClipping": false,
+      "centeredIcons": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "horizontalOverflow": false,
+      "headingClipping": false,
+      "centeredIcons": true
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "horizontalOverflow": false,
+      "headingClipping": false,
+      "centeredIcons": true
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "horizontalOverflow": false,
+      "headingClipping": false,
+      "centeredIcons": true
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "horizontalOverflow": false,
+      "headingClipping": false,
+      "centeredIcons": true
+    },
+    {
+      "width": 360,
+      "height": 900,
+      "horizontalOverflow": false,
+      "headingClipping": false,
+      "centeredIcons": true
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "horizontalOverflow": false,
+      "headingClipping": false,
+      "centeredIcons": true
+    }
+  ],
+  "iconGeometry": [
+    {
+      "viewport": "1440",
+      "count": 6,
+      "maxError": 0
+    },
+    {
+      "viewport": "1440 / warm dialog",
+      "count": 9,
+      "maxError": 0
+    },
+    {
+      "viewport": "1440 / bold dialog",
+      "count": 9,
+      "maxError": 0
+    },
+    {
+      "viewport": "2560",
+      "count": 6,
+      "maxError": 0
+    },
+    {
+      "viewport": "2560 / warm dialog",
+      "count": 9,
+      "maxError": 0
+    },
+    {
+      "viewport": "1920",
+      "count": 6,
+      "maxError": 0
+    },
+    {
+      "viewport": "1920 / warm dialog",
+      "count": 9,
+      "maxError": 0
+    },
+    {
+      "viewport": "1440",
+      "count": 6,
+      "maxError": 0
+    },
+    {
+      "viewport": "1440 / warm dialog",
+      "count": 9,
+      "maxError": 0
+    },
+    {
+      "viewport": "1024",
+      "count": 6,
+      "maxError": 0
+    },
+    {
+      "viewport": "1024 / warm dialog",
+      "count": 9,
+      "maxError": 0
+    },
+    {
+      "viewport": "768",
+      "count": 6,
+      "maxError": 0
+    },
+    {
+      "viewport": "768 / warm dialog",
+      "count": 9,
+      "maxError": 0
+    },
+    {
+      "viewport": "390",
+      "count": 6,
+      "maxError": 0
+    },
+    {
+      "viewport": "390 / warm dialog",
+      "count": 9,
+      "maxError": 0
+    },
+    {
+      "viewport": "360",
+      "count": 6,
+      "maxError": 0
+    },
+    {
+      "viewport": "360 / warm dialog",
+      "count": 9,
+      "maxError": 0
+    },
+    {
+      "viewport": "320",
+      "count": 6,
+      "maxError": 0
+    },
+    {
+      "viewport": "320 / warm dialog",
+      "count": 9,
+      "maxError": 0
+    }
+  ],
+  "brandDesk": {
+    "liveProof": true,
+    "realTabKeyboard": true,
+    "explicitConsent": true,
+    "contrastGuard": true,
+    "noAutosave": true,
+    "editLinks": true
+  },
+  "dispatch": {
+    "agentTargets": 4,
+    "modes": 3,
+    "realCopyPayload": true,
+    "clipboardFallback": true,
+    "noAutomaticInstall": true
+  },
+  "particles": {
+    "desktopCount": 5995,
+    "cap": 6200,
+    "hoverChangesActualCanvas": true,
+    "pixelExactReformation": true,
+    "touch": true,
+    "keyboard": true,
+    "reducedMotion": true,
+    "canvasFallback": true,
+    "offscreenPause": true,
+    "sandbox": true
+  },
+  "assertionCount": 120,
+  "assertions": [
+    "page title retained",
+    "26 adaptive questions",
+    "three real archive slots and ten uniquely identified artworks",
+    "hero note uses a centered asterisk, not the old arrow",
+    "03/04 legacy wizard, sidebar and Mac terminal shells removed",
+    "brand desk has three properly associated tab panels",
+    "blank proof does not choose brand colors",
+    "live proof uses literal user text, never HTML",
+    "industry updates in the live proof",
+    "vertical tabs support arrow keys and roving focus",
+    "page index follows the actual active panel",
+    "End selects the last form tab",
+    "Home returns to the identity tab",
+    "bold shows the original pilot, unfiltered",
+    "bold board uses its own exact pilot background",
+    "bold palette contains only the three used pilot tokens",
+    "bold poster is never recolored",
+    "warm shows the original pilot, unfiltered",
+    "warm board uses its own exact pilot background",
+    "warm palette contains only the three used pilot tokens",
+    "warm poster is never recolored",
+    "deck advances to the second distinct artwork",
+    "family control switches to warm",
+    "carousel family pressed state tracks active artwork",
+    "keyboard left/right controls the ten-work deck",
+    "warm preview opens",
+    "warm preview uses matching profile",
+    "warm preview repeats all three actual color tokens",
+    "warm preview closes",
+    "bold preview opens",
+    "bold preview uses matching profile",
+    "bold preview repeats all three actual color tokens",
+    "bold preview closes",
+    "modal CTA closes the modal and selects route",
+    "route does not select primary color",
+    "route does not grant memory consent",
+    "route CTA also refreshes the live proof",
+    "demo does not silently grant memoryConsent",
+    "demo does not silently grant fontConsent",
+    "demo does not silently grant colorsConfirmed",
+    "five color tokens require confirmation",
+    "memory requires explicit permission",
+    "candidate JSON is visible after explicit confirmations",
+    "dispatch truthfully reflects a ready but unimported draft",
+    "candidate uses proper font tokens and no approval",
+    "copy feedback preserves its SVG",
+    "editing invalidates stale candidate",
+    "edit also clears stale handoff state",
+    "edited name is reflected without inventing a logo",
+    "review edit link opens and focuses the actual field",
+    "color editing revokes prior token confirmation",
+    "primary paint follows the actual typed HEX",
+    "low-contrast proof is marked outside the color simulation",
+    "confirmed colors still cannot bypass contrast guard",
+    "default dispatch addresses all three supported targets",
+    "selected claude-code produces only its own install flag",
+    "selected claude-code has one pressed address",
+    "selected codex produces only its own install flag",
+    "selected codex has one pressed address",
+    "selected cursor produces only its own install flag",
+    "selected cursor has one pressed address",
+    "copy contains the selected command, not a stale preset",
+    "mode switch does not restore stale copy-button wording",
+    "conversation is explicitly not a shell command",
+    "target survives a mode change",
+    "doctor installation tab works",
+    "agent conversation tab preserves pilot gate",
+    "local install command works",
+    "installation copy preserves its SVG",
+    "SBS glyph is sampled into a bounded real particle set",
+    "hover breaks the actual SBS bitmap into particles",
+    "same glyph reforms exactly, pixel for pixel",
+    "RAF sleeps once letters reform",
+    "Enter activates particles",
+    "Space toggles particles off",
+    "Escape reforms the word",
+    "particle animation stops outside viewport",
+    "visual form panel works at 2560",
+    "tab orientation follows viewport 2560",
+    "all panels, dispatch modes and open question drawers fit 2560",
+    "visual form panel works at 1920",
+    "tab orientation follows viewport 1920",
+    "all panels, dispatch modes and open question drawers fit 1920",
+    "visual form panel works at 1440",
+    "tab orientation follows viewport 1440",
+    "all panels, dispatch modes and open question drawers fit 1440",
+    "visual form panel works at 1024",
+    "tab orientation follows viewport 1024",
+    "all panels, dispatch modes and open question drawers fit 1024",
+    "visual form panel works at 768",
+    "tab orientation follows viewport 768",
+    "all panels, dispatch modes and open question drawers fit 768",
+    "visual form panel works at 390",
+    "tab orientation follows viewport 390",
+    "all panels, dispatch modes and open question drawers fit 390",
+    "visual form panel works at 360",
+    "tab orientation follows viewport 360",
+    "all panels, dispatch modes and open question drawers fit 360",
+    "visual form panel works at 320",
+    "tab orientation follows viewport 320",
+    "all panels, dispatch modes and open question drawers fit 320",
+    "reduced motion disables particle animation",
+    "reduced motion shows the readable DOM fallback",
+    "native sticky stack has static reduced-motion fallback",
+    "poster transitions disable for reduced motion",
+    "static SBS fallback is not horizontally clipped",
+    "touch tap scatters SBS",
+    "second touch tap reforms SBS",
+    "canvas DPR is capped at 2",
+    "unavailable Canvas keeps SBS visible",
+    "unsupported font metrics keep the static SBS fallback",
+    "deck works inside allow-scripts sandbox",
+    "dialog works inside sandbox",
+    "particle footer initializes inside sandbox",
+    "brand proof works in opaque-origin sandbox",
+    "agent address changes in opaque-origin sandbox",
+    "denied clipboard selects the actual command for manual copying",
+    "failed clipboard still preserves the SVG",
+    "zero automatic external HTTP(S) requests",
+    "zero page errors"
+  ],
+  "remoteRequests": 0,
+  "pageErrors": [],
+  "notVisualApproval": true
+}

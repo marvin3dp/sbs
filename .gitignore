@@ -1,0 +1,35 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# User/client data — never commit these
+brand-vault/
+demo-vault/
+private-references/
+private-uploads/
+client-outputs/
+# Local runtime/test/install state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+.DS_Store
+*.log
+*.tmp
+*.lock
+!skills-lock.json
+# Release archives are generated outside this source repo
+*.zip
+
+# Optional guide browser-test artifacts
+.test-artifacts/
+
+# Generated Pages artifact and atomic build scratch directories
+_site/
+.sbs-site-build-*/

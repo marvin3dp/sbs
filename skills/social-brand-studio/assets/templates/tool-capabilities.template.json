@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "note": "Filled by host agent based on tools actually available. This is a discovery record, not an executable tool configuration.",
+  "filesystem": {"available": false, "tool": null, "workspace": null},
+  "reference_vision": {"available": false, "tool": null},
+  "image_generation": {"available": false, "tool": null, "provider": null, "model": null, "can_edit": false, "billing_verified": false},
+  "deterministic_render": {"available": false, "tool": null},
+  "independent_ocr": {"available": false, "tool": null},
+  "visual_review": {"available": false, "tool": null},
+  "publishing": {"implemented_by_this_package": false, "available_in_host": false, "separate_consent_required": true},
+  "fallback_mode": "brief-and-prompt-pack-only"
+}

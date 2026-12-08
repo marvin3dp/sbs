@@ -1,0 +1,189 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "bold-03",
+  "title": "Ideas, made real.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#D8FF3E",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/bold-03.jpg",
+  "photo_sha256": "a6566e8187dbe7d84d18fd0a7eff19f14747c884323d4c64e011448d9548853f",
+  "photos": [
+    {
+      "box": [
+        64,
+        710,
+        952,
+        600
+      ],
+      "source_crop": [
+        0.0,
+        329.401,
+        1024.0,
+        645.3782
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 27,
+      "box": [
+        64,
+        52,
+        66.5,
+        19.0
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 33,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "THOUGHT INTO FORM",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        414,
+        57,
+        186.0,
+        14.5
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 42,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "2026",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        942,
+        57,
+        43.0,
+        14.5
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 10,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "IDEAS,",
+      "role": "headline",
+      "font": "Anton-Regular.ttf",
+      "font_size": 251,
+      "box": [
+        64,
+        170,
+        581.0,
+        247.0
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 6497,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "made real.",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 237,
+      "box": [
+        64,
+        429,
+        910.5,
+        179.0
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 2912,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "FROM",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 23,
+      "box": [
+        807,
+        182,
+        58.0,
+        16.5
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 16,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "THOUGHT",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 23,
+      "box": [
+        807,
+        216,
+        99.0,
+        16.5
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 30,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "TO FORM.",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 23,
+      "box": [
+        807,
+        250,
+        95.0,
+        16.5
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 28,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "LESS NOISE. MORE MAKING.",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        1370,
+        245.5,
+        14.5
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 58,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "BN-03 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        832,
+        1370,
+        117.5,
+        13.0
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 34,
+      "sampled_contrast_p05": 16.494
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

@@ -1,0 +1,46 @@
+{
+  "id": "warm-editorial",
+  "title": "Warm / Editorial",
+  "reference": "second uploaded feed",
+  "family": "warm-editorial",
+  "reference_palette_not_brand_default": {
+    "paper": "#EFEADB",
+    "ink": "#11110F",
+    "red": "#C93425"
+  },
+  "typography": {
+    "display": "bundled:impact",
+    "body": "bundled:ui",
+    "case": "uppercase by approved copy",
+    "cap_height_leading_ratio": [
+      1.03,
+      1.12
+    ],
+    "headline_coverage": "dominant editorial blocks; use the photograph, not a large blank frame"
+  },
+  "photo": [
+    "real-feeling creative process",
+    "people / hands / objects / studio detail",
+    "warm light and tactile surfaces",
+    "photographic collage and intentional crop"
+  ],
+  "signature": [
+    "red hand annotation",
+    "controlled small photo strips",
+    "paper overlap with intentional irregularity"
+  ],
+  "layout_grammar": [
+    "cream + cut photo + type blocks",
+    "dark portrait + large stacked headline",
+    "object still-life + black label type",
+    "red photo-led statement"
+  ],
+  "avoid": [
+    "neon loop imported from bold family",
+    "generic centered quote in an empty cream card",
+    "identical photo-window layout on every post",
+    "tiny random decorative annotations",
+    "fake portfolio or testimonial"
+  ],
+  "pilot_layout": "editorial-warm-collage"
+}

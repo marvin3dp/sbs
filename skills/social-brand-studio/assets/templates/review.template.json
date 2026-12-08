@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "scores": {
+    "brand_alignment": 0,
+    "brief_accuracy": 0,
+    "hierarchy_legibility": 0,
+    "photo_craft": 0,
+    "feed_rhythm": 0,
+    "rights_accuracy": 0
+  },
+  "checks": {
+    "visual_artifacts": "fail",
+    "spelling_and_copy": "fail",
+    "brand_consistency": "fail",
+    "crop_and_focal_point": "fail",
+    "rights_and_consent": "fail",
+    "alt_text_accuracy": "fail",
+    "verified_claims": "fail",
+    "feed_coherence": "fail"
+  },
+  "hard_failures": [
+    "BELUM DIREVIEW"
+  ],
+  "notes": "Isi berdasarkan pengamatan gambar aktual, bukan berdasarkan prompt atau harapan."
+}

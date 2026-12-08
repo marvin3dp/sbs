@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "warm-05",
+  "title": "Detail punya arti.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#B92A1E",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/warm-05.jpg",
+  "photo_sha256": "a401ada1179210f081c09e8e5e1d61eb26a97420dd590f4dd3d882a8958ac538",
+  "photos": [
+    {
+      "box": [
+        64,
+        680,
+        952,
+        607
+      ],
+      "source_crop": [
+        0.0,
+        322.8504,
+        1024.0,
+        652.9076
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 27,
+      "box": [
+        64,
+        52,
+        66.5,
+        19.0
+      ],
+      "fill": "#EFEADB",
+      "contrast_samples": 33,
+      "sampled_contrast_p05": 5.117
+    },
+    {
+      "text": "AN EYE FOR THE EVERYDAY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        414,
+        57,
+        242.5,
+        14.5
+      ],
+      "fill": "#EFEADB",
+      "contrast_samples": 64,
+      "sampled_contrast_p05": 5.117
+    },
+    {
+      "text": "2026",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        942,
+        57,
+        43.0,
+        14.5
+      ],
+      "fill": "#EFEADB",
+      "contrast_samples": 10,
+      "sampled_contrast_p05": 5.117
+    },
+    {
+      "text": "DETAIL",
+      "role": "headline",
+      "font": "BarlowCondensed-Bold.ttf",
+      "font_size": 259,
+      "box": [
+        64,
+        171,
+        637.5,
+        181.5
+      ],
+      "fill": "#EFEADB",
+      "contrast_samples": 5052,
+      "sampled_contrast_p05": 5.117
+    },
+    {
+      "text": "punya arti.",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 197,
+      "box": [
+        64,
+        440,
+        838.0,
+        182.5
+      ],
+      "fill": "#EFEADB",
+      "contrast_samples": 2170,
+      "sampled_contrast_p05": 5.117
+    },
+    {
+      "text": "THE QUIET DETAILS MAKE THE DIFFERENCE.",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 23,
+      "box": [
+        64,
+        1354,
+        451.0,
+        19.5
+      ],
+      "fill": "#EFEADB",
+      "contrast_samples": 139,
+      "sampled_contrast_p05": 5.117
+    },
+    {
+      "text": "WE-05 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        832,
+        1392,
+        120.5,
+        13.0
+      ],
+      "fill": "#EFEADB",
+      "contrast_samples": 31,
+      "sampled_contrast_p05": 5.117
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

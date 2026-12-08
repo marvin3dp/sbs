@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "alternatives": [
+    {
+      "id": "a",
+      "title": "Editorial terarah",
+      "summary": "Foto film dramatis, headline condensed, campuran poster tipografis dan warna kertas."
+    },
+    {
+      "id": "b",
+      "title": "Jurnal studio hangat",
+      "summary": "Lebih banyak kertas terang, garis anotasi merah, dan porsi serif yang lebih tinggi."
+    }
+  ],
+  "selected_id": "a",
+  "rationale": "Pilihan fixture demo, bukan keputusan pengguna. Menunjukkan kontras terang/gelap dan ritme foto-tipografi.",
+  "palette_strategy": "Ink/paper sebagai dasar; chartreuse sebagai primary; brick sebagai accent terkontrol.",
+  "photo_direction": "Foto editorial hangat, subjek di kanan, negative space di kiri. Tanpa teks, logo, atau orang yang dikenali.",
+  "posts": [
+    {
+      "id": "p01",
+      "layout": "photo-headline",
+      "variant": "dark",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.65,
+        0.5
+      ],
+      "photo_intent": "Close-up tangan anonim memegang kamera hitam tanpa merek; negative space kiri."
+    },
+    {
+      "id": "p02",
+      "layout": "type-poster",
+      "variant": "primary",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.65,
+        0.5
+      ],
+      "photo_intent": ""
+    },
+    {
+      "id": "p03",
+      "layout": "split-editorial",
+      "variant": "light",
+      "heading_style": "serif",
+      "signature": true,
+      "focal_point": [
+        0.65,
+        0.5
+      ],
+      "photo_intent": "Interior studio dengan lampu oranye dan kursi krom."
+    },
+    {
+      "id": "p04",
+      "layout": "type-poster",
+      "variant": "light",
+      "heading_style": "serif",
+      "signature": true,
+      "focal_point": [
+        0.65,
+        0.5
+      ],
+      "photo_intent": ""
+    },
+    {
+      "id": "p05",
+      "layout": "photo-headline",
+      "variant": "dark",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.65,
+        0.5
+      ],
+      "photo_intent": "Sosok anonim dari belakang dengan gerakan kota."
+    },
+    {
+      "id": "p06",
+      "layout": "list-card",
+      "variant": "accent",
+      "heading_style": "display",
+      "signature": false,
+      "focal_point": [
+        0.65,
+        0.5
+      ],
+      "photo_intent": ""
+    },
+    {
+      "id": "p07",
+      "layout": "split-editorial",
+      "variant": "light",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.85,
+        0.72
+      ],
+      "photo_intent": "Interior studio dengan lampu oranye dan kursi krom."
+    },
+    {
+      "id": "p08",
+      "layout": "type-poster",
+      "variant": "dark",
+      "heading_style": "serif",
+      "signature": true,
+      "focal_point": [
+        0.65,
+        0.5
+      ],
+      "photo_intent": ""
+    },
+    {
+      "id": "p09",
+      "layout": "photo-headline",
+      "variant": "dark",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.65,
+        0.5
+      ],
+      "photo_intent": "Sosok anonim dari belakang dengan gerakan kota."
+    }
+  ]
+}

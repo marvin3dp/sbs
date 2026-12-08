@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "source": "Existing fictional REKA studies and bundled OFL fonts; no new photo generation or client assets.",
+  "fonts": "Format conversion and outlined branding only. Font license notices remain bundled. No glyph/family-name changes.",
+  "files": [
+    {
+      "path": "assets/web/prints/bold-01-320.jpg",
+      "width": 320,
+      "source_sha256": "eb81377b180d4667f96ca5b46cd944ef0ad50e7b276a9e9185b1bdc47256a0bf",
+      "sha256": "84a04456836e002c4dee3fb9c3912d8e7978e4c24970bee366ef5a1830d68781"
+    },
+    {
+      "path": "assets/web/prints/bold-01-640.jpg",
+      "width": 640,
+      "source_sha256": "eb81377b180d4667f96ca5b46cd944ef0ad50e7b276a9e9185b1bdc47256a0bf",
+      "sha256": "b3daaea28bcd020560cc1774e1b1a47954d0dca8c6693c26c9ea26b23df92c31"
+    },
+    {
+      "path": "assets/web/prints/bold-02-320.jpg",
+      "width": 320,
+      "source_sha256": "490003478d022c90b0814ff9f08e557d7ba2ebd11d79b7d184b1ee0a6368871d",
+      "sha256": "f4220414ff05c70a50d680187a0a8b3768fa2de301cc0838b16dcccc33215264"
+    },
+    {
+      "path": "assets/web/prints/bold-02-640.jpg",
+      "width": 640,
+      "source_sha256": "490003478d022c90b0814ff9f08e557d7ba2ebd11d79b7d184b1ee0a6368871d",
+      "sha256": "aefcdbe44d29971de64fcf7fbccce1cbb82cfb61d7979d1a7f9455d0aaa48920"
+    },
+    {
+      "path": "assets/web/prints/bold-03-320.jpg",
+      "width": 320,
+      "source_sha256": "252bf0e41d1bf0f6f6d13b07fb4be2bca0f410456548dc71b24cb5058c9c51b4",
+      "sha256": "c7b52a56893d6b7b53f8d79408426ef834b4dcb3fbedc1265ba04f604a10a1c0"
+    },
+    {
+      "path": "assets/web/prints/bold-03-640.jpg",
+      "width": 640,
+      "source_sha256": "252bf0e41d1bf0f6f6d13b07fb4be2bca0f410456548dc71b24cb5058c9c51b4",
+      "sha256": "6e984cb31c86a08f93a15022cbf617994537500c677ca6980c27a6fc66b8cfb2"
+    },
+    {
+      "path": "assets/web/prints/bold-04-320.jpg",
+      "width": 320,
+      "source_sha256": "485a454199fa97ebc2c8f9e690aa41e114d83fda0c7a6926791153e4fdabc8bf",
+      "sha256": "ba22359834c4b5df06010b7992232d3b308c56802a42cd25f9e570aa8cd59f24"
+    },
+    {
+      "path": "assets/web/prints/bold-04-640.jpg",
+      "width": 640,
+      "source_sha256": "485a454199fa97ebc2c8f9e690aa41e114d83fda0c7a6926791153e4fdabc8bf",
+      "sha256": "19469a0e8bb7d2451fb8411918c10a313864aad151b4e54d2f2ac4e2be36eaca"
+    },
+    {
+      "path": "assets/web/prints/bold-05-320.jpg",
+      "width": 320,
+      "source_sha256": "8e59c276c434653c686d311640f4eb6066b95bdadddbb47d77d7a028e3e3eb73",
+      "sha256": "d048e6d4a3914e6f7f971edbd9bcf785fd4d2034ce2b6266d1acc6a1a1d8c2c1"
+    },
+    {
+      "path": "assets/web/prints/bold-05-640.jpg",
+      "width": 640,
+      "source_sha256": "8e59c276c434653c686d311640f4eb6066b95bdadddbb47d77d7a028e3e3eb73",
+      "sha256": "fed954f57421ea0a0a06d799677be31ce017d308cb57600a0f4f6c341da4993d"
+    },
+    {
+      "path": "assets/web/prints/warm-01-320.jpg",
+      "width": 320,
+      "source_sha256": "56d273f1b5569426854767d244b25d06ef29b90bdb4fa00ac040ede07cd64e8c",
+      "sha256": "f89e6d05962c223944b7d1ef0157890cf7a594567c49c9d965029371f937b392"
+    },
+    {
+      "path": "assets/web/prints/warm-01-640.jpg",
+      "width": 640,
+      "source_sha256": "56d273f1b5569426854767d244b25d06ef29b90bdb4fa00ac040ede07cd64e8c",
+      "sha256": "7870943e6532d0a1b9df3f6893dd5cd5683fb0d9a14c198a08c5998749f3b678"
+    },
+    {
+      "path": "assets/web/prints/warm-02-320.jpg",
+      "width": 320,
+      "source_sha256": "7d47b369be6b58093c5a2ae938c0afeae47125fa71bb9f9da62fe0e347fbebb8",
+      "sha256": "bbb10405174facb42ea2b6bf595c6c22fd18d3759c6ae1dca1012b07341af59a"
+    },
+    {
+      "path": "assets/web/prints/warm-02-640.jpg",
+      "width": 640,
+      "source_sha256": "7d47b369be6b58093c5a2ae938c0afeae47125fa71bb9f9da62fe0e347fbebb8",
+      "sha256": "453064e750f7ff6c06bbec8367e7844c7c9d225bc60da7438bc02fe5b7777155"
+    },
+    {
+      "path": "assets/web/prints/warm-03-320.jpg",
+      "width": 320,
+      "source_sha256": "13232d17707b20d56ddd54aafad445c26f4426bc23e1da077a5515c751198e57",
+      "sha256": "c0d05dff01e5ed5312ee6366e9f3b8d70bb743590595562d056791600ab3c5c0"
+    },
+    {
+      "path": "assets/web/prints/warm-03-640.jpg",
+      "width": 640,
+      "source_sha256": "13232d17707b20d56ddd54aafad445c26f4426bc23e1da077a5515c751198e57",
+      "sha256": "db663b019e1a0d165c180c1c29966c4563e1a44cbea2dee7c164bfcce4840cc0"
+    },
+    {
+      "path": "assets/web/prints/warm-04-320.jpg",
+      "width": 320,
+      "source_sha256": "984eeaf910bdd131e53dc442558e16d030e8aadddb52e738ac13a81ff65ebd7a",
+      "sha256": "c5e06f0292b0947546449c76182bf552dbf7c81f2e18ce6614327c92b99b9e2a"
+    },
+    {
+      "path": "assets/web/prints/warm-04-640.jpg",
+      "width": 640,
+      "source_sha256": "984eeaf910bdd131e53dc442558e16d030e8aadddb52e738ac13a81ff65ebd7a",
+      "sha256": "9c75f90cdaf6e1e562e08cf097333a6d574a7080933d773e0634f8111f784787"
+    },
+    {
+      "path": "assets/web/prints/warm-05-320.jpg",
+      "width": 320,
+      "source_sha256": "6e000272d003ed9628ff966b5ee373898dd7cb4f30c8902eb8646be6b7c023c1",
+      "sha256": "7bc57031069d5340c141c76597d2479652c63186d3895abd4a07363df5076db1"
+    },
+    {
+      "path": "assets/web/prints/warm-05-640.jpg",
+      "width": 640,
+      "source_sha256": "6e000272d003ed9628ff966b5ee373898dd7cb4f30c8902eb8646be6b7c023c1",
+      "sha256": "793b1b0f9e55d0407494ea09b7a0777ba152ee58069e77fd34c595fd4e355528"
+    },
+    {
+      "path": "assets/web/fonts/Anton-Regular.woff2",
+      "source_sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+      "sha256": "e261fbadf359b1387d3685b865818c2b7f650517e13016d77d21e1eb7ab7fae4"
+    },
+    {
+      "path": "assets/web/fonts/Geist-Variable.woff2",
+      "source_sha256": "73894e0448cae90a92b6c2f8732b7bb9acb7b94c418bff559dad4a18e1de9659",
+      "sha256": "2ffebe993e969069a9789d15164b7715d42491b5835516c5e3b935d5f81b05f1"
+    },
+    {
+      "path": "assets/web/fonts/InstrumentSerif-Italic.woff2",
+      "source_sha256": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385",
+      "sha256": "4f7aacc18d491dea8778bbc591db87b9455625899ed5f913957e7fd82604c294"
+    },
+    {
+      "path": "assets/readme/cover-en-US-light.jpg",
+      "sha256": "aa5f7d67b8c2bdc3a4d8301898c56e57a04590edc81bf4dad659fb2f763db58f"
+    },
+    {
+      "path": "assets/social/og-en-US.jpg",
+      "sha256": "714091a453187f374bee081ca769d7c8f82a2a68a5c52eada099134d38bf5172"
+    },
+    {
+      "path": "assets/readme/cover-en-US-dark.jpg",
+      "sha256": "89a8d8c9d73978ad00d5f6ae01fca87fef964c15299bbd63119ca8c853838946"
+    },
+    {
+      "path": "assets/readme/cover-id-ID-light.jpg",
+      "sha256": "55f8042ecfc57e9aad1d98fb7388ab1e2ff2d0b5d718dad5e00680b8bfec3909"
+    },
+    {
+      "path": "assets/social/og-id-ID.jpg",
+      "sha256": "8acc8f6850dc59d46d77b6bc6ac245cb82231e587961df24c93fc5644b7c1f89"
+    },
+    {
+      "path": "assets/readme/cover-id-ID-dark.jpg",
+      "sha256": "96aca3e47d524d46c2cfaf21541de209689e47b158f27c6177433236ae750304"
+    },
+    {
+      "path": "assets/readme/study-index.jpg",
+      "sha256": "fb5de13d561fed552eebdfebc3ce8f35ca840caca3eafd89de12456fb2734b1a"
+    },
+    {
+      "path": "assets/brand/favicon.svg",
+      "sha256": "7d74c088a10aa6eb175bd0add7febeca985253b70e147288c0cbe92ec3810149"
+    },
+    {
+      "path": "assets/brand/sbs-lockup-dark.svg",
+      "sha256": "47add04d4dbba7556cbb45b71b6fb089d0ad5120f36bede077ed75269c78261f"
+    },
+    {
+      "path": "assets/brand/sbs-lockup-light.svg",
+      "sha256": "0a10934e76b1853452dd0dab3ad07f98220f0aac34cb4d16af51dfad69fecbe9"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "posts": [
+    {
+      "id": "p01",
+      "headline": "ISI HEADLINE",
+      "emphasis_lines": [],
+      "subhead": "",
+      "cta": "ISI CTA",
+      "caption": "ISI caption yang disetujui",
+      "alt_text": "ISI deskripsi visual aktual, perbarui dan setujui ulang jika berbeda setelah render.",
+      "list_items": [],
+      "annotation": ""
+    }
+  ]
+}

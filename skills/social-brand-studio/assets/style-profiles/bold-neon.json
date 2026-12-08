@@ -1,0 +1,48 @@
+{
+  "id": "bold-neon",
+  "title": "Bold / Neon",
+  "reference": "first uploaded feed",
+  "family": "editorial-bold",
+  "reference_palette_not_brand_default": {
+    "ink": "#10110F",
+    "paper": "#F3F2E7",
+    "lime": "#D8FF3E",
+    "pink": "#FF75B8",
+    "orange": "#FF591E",
+    "violet": "#7939ED"
+  },
+  "typography": {
+    "display": "bundled:impact",
+    "serif": "bundled:serif",
+    "case": "uppercase by approved copy",
+    "cap_height_leading_ratio": [
+      1.04,
+      1.13
+    ],
+    "headline_coverage": "~45–65% of chosen text area, not tiny text in an empty box"
+  },
+  "photo": [
+    "hard sunlight/chiaroscuro",
+    "fashion/editorial human moment",
+    "objects and physical branded matter when licensed",
+    "crop must be chosen before the headline"
+  ],
+  "signature": [
+    "one large gestural loop as a compositional path",
+    "route around face and core lettering, not random clipped arcs"
+  ],
+  "layout_grammar": [
+    "hero photo + compact uppercase stack",
+    "oversized wordmark + italic serif on saturated color",
+    "physical-object mockup",
+    "contrasting color field / service list"
+  ],
+  "avoid": [
+    "cream/neon compromise palette",
+    "stock-like desk shot repeated across the feed",
+    "same crop more than twice per nine posts",
+    "giant empty lower half with no compositional reason",
+    "SaaS rounded feature cards as social-post layout"
+  ],
+  "pilot_layout": "editorial-bold-photo"
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "posts": [
+    {
+      "id": "p01",
+      "headline": "Ide bagus.\nArah jelas.",
+      "emphasis_lines": [
+        1
+      ],
+      "subhead": "Studio kreatif untuk pesan yang lebih terarah.",
+      "cta": "Kenali pendekatan kami",
+      "caption": "DEMO BRAND FIKTIF. Ide bagus. Arah jelas. Studio kreatif untuk pesan yang lebih terarah. Kenali pendekatan kami.",
+      "alt_text": "Foto close-up tangan anonim memegang kamera hitam tanpa merek di meja kayu gelap. Headline terang dengan aksen chartreuse: Ide bagus. Arah jelas.",
+      "list_items": []
+    },
+    {
+      "id": "p02",
+      "headline": "Bukan hanya\nterlihat.\nTerasa.",
+      "emphasis_lines": [],
+      "subhead": "Sistem visual yang punya alasan.",
+      "cta": "Temukan arah visual Anda",
+      "caption": "DEMO BRAND FIKTIF. Bukan hanya terlihat. Terasa. Sistem visual yang punya alasan. Temukan arah visual Anda.",
+      "alt_text": "Poster tipografi primary dengan headline Bukan hanya terlihat. Terasa..",
+      "list_items": []
+    },
+    {
+      "id": "p03",
+      "headline": "Ruang untuk\nide berikutnya.",
+      "emphasis_lines": [],
+      "subhead": "Proses yang memberi ruang untuk berpikir.",
+      "cta": "Lihat proses kami",
+      "caption": "DEMO BRAND FIKTIF. Ruang untuk ide berikutnya. Proses yang memberi ruang untuk berpikir. Lihat proses kami.",
+      "alt_text": "Foto interior studio: lampu oranye, buku polos, tanaman, dan kursi krom. Teks: Ruang untuk ide berikutnya..",
+      "list_items": []
+    },
+    {
+      "id": "p04",
+      "headline": "Lebih sedikit.\nLebih berarti.",
+      "emphasis_lines": [
+        1
+      ],
+      "subhead": "Satu pesan utama. Eksekusi yang tepat.",
+      "cta": "Simpan untuk inspirasi",
+      "caption": "DEMO BRAND FIKTIF. Lebih sedikit. Lebih berarti. Satu pesan utama. Eksekusi yang tepat. Simpan untuk inspirasi.",
+      "alt_text": "Poster tipografi light dengan headline Lebih sedikit. Lebih berarti..",
+      "list_items": []
+    },
+    {
+      "id": "p05",
+      "headline": "Bergerak\ndengan\nmaksud.",
+      "emphasis_lines": [
+        2
+      ],
+      "subhead": "Bukan sekadar mengikuti arus.",
+      "cta": "Bicarakan ide Anda",
+      "caption": "DEMO BRAND FIKTIF. Bergerak dengan maksud. Bukan sekadar mengikuti arus. Bicarakan ide Anda.",
+      "alt_text": "Foto sosok anonim membelakangi kamera di jalan kota dengan latar kendaraan bergerak. Teks: Bergerak dengan maksud..",
+      "list_items": []
+    },
+    {
+      "id": "p06",
+      "headline": "Dari ide\nke bentuk.",
+      "emphasis_lines": [],
+      "subhead": "",
+      "cta": "Pilih kebutuhan brand Anda",
+      "caption": "DEMO BRAND FIKTIF. Dari ide ke bentuk.  Pilih kebutuhan brand Anda.",
+      "alt_text": "Poster tipografi accent dengan headline Dari ide ke bentuk..",
+      "list_items": [
+        "Strategi brand",
+        "Identitas visual",
+        "Sistem konten",
+        "Arah kreatif"
+      ]
+    },
+    {
+      "id": "p07",
+      "headline": "Detail kecil.\nKesan panjang.",
+      "emphasis_lines": [],
+      "subhead": "Bentuk, bahan, cahaya. Semua berbicara.",
+      "cta": "Perhatikan detailnya",
+      "caption": "DEMO BRAND FIKTIF. Detail kecil. Kesan panjang. Bentuk, bahan, cahaya. Semua berbicara. Perhatikan detailnya.",
+      "alt_text": "Foto interior studio: lampu oranye, buku polos, tanaman, dan kursi krom. Teks: Detail kecil. Kesan panjang..",
+      "list_items": []
+    },
+    {
+      "id": "p08",
+      "headline": "Beri ide\nruang tumbuh.",
+      "emphasis_lines": [
+        1
+      ],
+      "subhead": "Konsisten bukan berarti selalu sama.",
+      "cta": "Kembangkan bersama",
+      "caption": "DEMO BRAND FIKTIF. Beri ide ruang tumbuh. Konsisten bukan berarti selalu sama. Kembangkan bersama.",
+      "alt_text": "Poster tipografi dark dengan headline Beri ide ruang tumbuh..",
+      "list_items": []
+    },
+    {
+      "id": "p09",
+      "headline": "Langkah baru,\narah yang sama.",
+      "emphasis_lines": [
+        1
+      ],
+      "subhead": "Dari satu pesan menjadi sistem komunikasi.",
+      "cta": "Mulai percakapan",
+      "caption": "DEMO BRAND FIKTIF. Langkah baru, arah yang sama. Dari satu pesan menjadi sistem komunikasi. Mulai percakapan.",
+      "alt_text": "Foto sosok anonim membelakangi kamera di jalan kota dengan latar kendaraan bergerak. Teks: Langkah baru, arah yang sama..",
+      "list_items": []
+    }
+  ]
+}

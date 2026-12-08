@@ -1,0 +1,189 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "bold-04",
+  "title": "Make your move.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#10110F",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/bold-04.jpg",
+  "photo_sha256": "7a415e1829deccf0f0c8dc8883e148a14052f6a6a2dbc660afa693d8faf74172",
+  "photos": [
+    {
+      "box": [
+        470,
+        0,
+        610,
+        1440
+      ],
+      "source_crop": [
+        519.3956,
+        0.0,
+        433.7778,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 27,
+      "box": [
+        48,
+        52,
+        66.5,
+        19.0
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 33,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "STRATEGY IN MOTION",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        556,
+        57,
+        189.0,
+        14.5
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 49,
+      "sampled_contrast_p05": 13.536
+    },
+    {
+      "text": "2026",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        942,
+        57,
+        43.0,
+        14.5
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 10,
+      "sampled_contrast_p05": 15.857
+    },
+    {
+      "text": "MAKE",
+      "role": "headline",
+      "font": "Anton-Regular.ttf",
+      "font_size": 158,
+      "box": [
+        45,
+        207,
+        334.0,
+        136.0
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 2593,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "YOUR",
+      "role": "headline",
+      "font": "Anton-Regular.ttf",
+      "font_size": 158,
+      "box": [
+        45,
+        386,
+        297.5,
+        139.0
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 2210,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "MOVE.",
+      "role": "headline",
+      "font": "Anton-Regular.ttf",
+      "font_size": 158,
+      "box": [
+        45,
+        565,
+        370.0,
+        139.0
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 2584,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "Find your",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 88,
+      "box": [
+        47,
+        1140,
+        320.5,
+        84.0
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 370,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "own way.",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 88,
+      "box": [
+        47,
+        1236,
+        299.5,
+        64.0
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 309,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "PURPOSE / BEFORE PACE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 19,
+      "box": [
+        48,
+        1370,
+        214.0,
+        13.5
+      ],
+      "fill": "#10110F",
+      "contrast_samples": 52,
+      "sampled_contrast_p05": 16.494
+    },
+    {
+      "text": "BN-04 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        832,
+        1370,
+        118.0,
+        13.0
+      ],
+      "fill": "#F3F2E7",
+      "contrast_samples": 28,
+      "sampled_contrast_p05": 8.902
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

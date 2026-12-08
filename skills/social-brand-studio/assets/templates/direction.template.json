@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "alternatives": [
+    {
+      "id": "a",
+      "title": "Editorial berani",
+      "summary": "Foto dramatis, headline condensed, aksen terbatas."
+    },
+    {
+      "id": "b",
+      "title": "Editorial hangat",
+      "summary": "Kertas hangat, foto keseharian, garis anotasi halus."
+    }
+  ],
+  "selected_id": "a",
+  "rationale": "ISI alasan pilihan pengguna",
+  "palette_strategy": "ISI proporsi warna sesuai brand",
+  "photo_direction": "ISI pencahayaan, subjek, framing, negative space. Tanpa teks atau logo buatan.",
+  "posts": [
+    {
+      "id": "p01",
+      "layout": "photo-headline",
+      "variant": "dark",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.65,
+        0.5
+      ],
+      "photo_intent": "ISI subjek dan negative space yang dibutuhkan"
+    }
+  ]
+}

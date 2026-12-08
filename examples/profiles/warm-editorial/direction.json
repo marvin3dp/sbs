@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "alternatives": [
+    {
+      "id": "a",
+      "title": "Bold / Neon",
+      "summary": "Chiaroscuro, headline uppercase rapat, gestur lime yang besar."
+    },
+    {
+      "id": "b",
+      "title": "Warm / Editorial",
+      "summary": "Paper, photo collage, label hitam, anotasi merah."
+    }
+  ],
+  "selected_id": "b",
+  "rationale": "Synthetic reference-profile demonstration, not a user preference or approval.",
+  "palette_strategy": "Use the dedicated warm/editorial palette, never mixed with neon. Values are demo candidates, not future user defaults.",
+  "photo_direction": "Fictional adult, editorial light and asymmetrical crop; no generated text or logos.",
+  "posts": [
+    {
+      "id": "p01",
+      "layout": "editorial-warm-collage",
+      "variant": "light",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.65,
+        0.5
+      ],
+      "photo_intent": "Fictional designer in a warm studio, layered photo and dominant black labels.",
+      "detail_crop": [
+        0.41,
+        0.586,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "p02",
+      "layout": "editorial-type",
+      "variant": "primary",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "photo_intent": "Type-led contrast to the photographic pilot; do not produce until style approval."
+    }
+  ]
+}
