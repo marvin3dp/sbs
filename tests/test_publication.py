@@ -51,6 +51,7 @@ class PublicationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.config, cls.catalogs, cls.formats = guide.load_publication()
+        cls.base_path = urlparse(cls.config['base_url']).path
         cls.pages = {locale: guide.render_page(locale, 'web') for locale in cls.catalogs}
         cls.docs = {locale: Document(source) for locale, source in cls.pages.items()}
         cls.portable = (ROOT / 'MULAI-DI-SINI.html').read_text()
@@ -128,8 +129,7 @@ class PublicationTests(unittest.TestCase):
         for locale, doc in self.docs.items():
             images = json.loads(doc.scripts['artData'])
             self.assertEqual(len(images), 10)  # each full-resolution work appears only once
-            base_path = urlparse(self.config['base_url']).path
-            self.assertTrue(all(v.startswith(base_path + 'assets/prints/') for v in images.values()))
+            self.assertTrue(all(v.startswith(self.base_path + 'assets/prints/') for v in images.values()))
             visible = [a for a in doc.attrs('img') if 'data-photo' in a]
             self.assertGreaterEqual(len(visible), 15)
             self.assertTrue(all('320w' in a.get('srcset', '') and '640w' in a.get('srcset', '') and '1080w' in a.get('srcset', '') for a in visible))
@@ -142,7 +142,7 @@ class PublicationTests(unittest.TestCase):
             self.assertFalse(any(a.get('src') for a in doc.attrs('script')))
             urls = re.findall(r'url\([\"\']?([^\"\')]+)', self.pages[locale])
             self.assertEqual(len(urls), 3)
-            self.assertTrue(all(u.startswith(base_path + 'assets/fonts/') and u.endswith('.woff2') for u in urls))
+            self.assertTrue(all(u.startswith(self.base_path + 'assets/fonts/') and u.endswith('.woff2') for u in urls))
             self.assertEqual(len(doc.attrs('link', rel='preload')), 2)
             self.assertEqual(self.pages[locale].count('BUNDLED FONT NOTICE:'), 3)
 
