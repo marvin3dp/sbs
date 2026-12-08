@@ -21,7 +21,7 @@ async function fit(page,description){
 async function startPreview(){
  const python=process.env.PYTHON||'python3';const built=spawnSync(python,['tools/build_site.py'],{cwd:ROOT,encoding:'utf8'});assert.equal(built.status,0,built.stderr);
  const child=spawn(python,['tools/preview_site.py','--port','0'],{cwd:ROOT,stdio:['ignore','pipe','pipe']});child.stderr.on('data',()=>{});
- const port=await new Promise((resolve,reject)=>{const timeout=setTimeout(()=>reject(Error('Public preview did not start')),15000);child.once('error',reject);child.once('exit',c=>reject(Error('Preview exited '+c)));child.stdout.on('data',chunk=>{const m=String(chunk).match(/0\.0\.0\.0:(\d+)\/sbs\//);if(m){clearTimeout(timeout);resolve(m[1]);}});});return {process:child,base:'http://127.0.0.1:'+port+'/sbs/'};
+ const port=await new Promise((resolve,reject)=>{const timeout=setTimeout(()=>reject(Error('Public preview did not start')),15000);child.once('error',reject);child.once('exit',c=>reject(Error('Preview exited '+c)));child.stdout.on('data',chunk=>{const m=String(chunk).match(/0\.0\.0\.0:(\d+)/);if(m){clearTimeout(timeout);resolve(m[1]);}});});return {process:child,base:'http://127.0.0.1:'+port+basePath};
 }
 (async()=>{let browser,server;try{
  const preview=await startPreview();server=preview.process;BASE=preview.base;
@@ -35,7 +35,7 @@ async function startPreview(){
  for(const locale of locales){
   await page.goto(BASE+(locale==='id-ID'?'id/':''));await ready(page);
   check(locale+' static title and description',await page.title()===catalogs[locale].metadata.title&&await page.locator('meta[name="description"]').getAttribute('content')===catalogs[locale].metadata.description);
-  check(locale+' real canonical URL',await page.locator('link[rel="canonical"]').getAttribute('href')==='https://marvin3dp.github.io/sbs/'+(locale==='id-ID'?'id/':''));
+  check(locale+' real canonical URL',await page.locator('link[rel="canonical"]').getAttribute('href')===pubConfig.base_url+(locale==='id-ID'?'id/':''));
   check(locale+' native language current-state is correct',await page.locator('.studio-header-actions [data-set-locale="'+locale+'"]').getAttribute('aria-current')==='page');
   check(locale+' three question counters are localized',await page.locator('[data-question-count]').evaluateAll((els,values)=>els.every(e=>e.textContent===values[e.dataset.questionCount]),Object.fromEntries(Array.from({length:27},(_,n)=>[String(n),t(locale,'questions.count',{count:n})]))));
   check(locale+' unselected brand does not acquire primary or consents',await page.locator('#c-primary').inputValue()===''&&!(await page.locator('#memoryConsent').isChecked())&&!(await page.locator('#colorsConfirmed').isChecked()));

@@ -13,17 +13,26 @@ import mimetypes
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / '_site'
-BASE = '/sbs/'
+
+from urllib.parse import urlparse
+import json as _json
+_pub = _json.loads((ROOT / 'site/publication.json').read_text())
+BASE = urlparse(_pub['base_url']).path
+if not BASE.endswith('/'):
+    BASE += '/'
 
 
 class Handler(BaseHTTPRequestHandler):
     def serve(self, head=False):
         path = unquote(urlsplit(self.path).path)
-        if path in ['/', '/sbs']:
-            self.send_response(302); self.send_header('Location', BASE); self.end_headers(); return
-        if not path.startswith(BASE):
-            self.send_error(404); return
-        relative = path[len(BASE):]
+        if BASE != '/':
+            if path in ['/', BASE.rstrip('/')]:
+                self.send_response(302); self.send_header('Location', BASE); self.end_headers(); return
+            if not path.startswith(BASE):
+                self.send_error(404); return
+            relative = path[len(BASE):]
+        else:
+            relative = path.lstrip('/')
         if relative.endswith('/') or not relative:
             relative += 'index.html'
         try:
