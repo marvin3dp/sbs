@@ -11,7 +11,7 @@ permissions:
 jobs:
   python:
     name: Python ${{ matrix.python-version }}
-    runs-on: ubuntu-latest
+    runs-on: instabox-medium
     strategy:
       fail-fast: false
       matrix:
@@ -37,7 +37,7 @@ jobs:
   browser:
     name: Browser regression
     if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-latest
+    runs-on: instabox-medium
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6

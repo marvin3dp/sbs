@@ -15,7 +15,7 @@ concurrency:
 jobs:
   build:
     name: Verify and build the public site
-    runs-on: ubuntu-latest
+    runs-on: instabox-medium
     permissions:
       contents: read
       pages: read
@@ -51,7 +51,7 @@ jobs:
   deploy:
     name: Deploy verified artifact
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: instabox-medium
     permissions:
       pages: write
       id-token: write
