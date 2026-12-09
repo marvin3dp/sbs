@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "alternatives": [
+    {
+      "id": "a",
+      "title": "Bold / Neon",
+      "summary": "Chiaroscuro, headline uppercase rapat, gestur lime yang besar."
+    },
+    {
+      "id": "b",
+      "title": "Warm / Editorial",
+      "summary": "Paper, photo collage, label hitam, anotasi merah."
+    }
+  ],
+  "selected_id": "a",
+  "rationale": "Synthetic reference-profile demonstration, not a user preference or approval.",
+  "palette_strategy": "Use the dedicated swiss-system palette; never merge visual families.",
+  "photo_direction": "Fictional adult, editorial light and asymmetrical crop; no generated text or logos.",
+  "posts": [
+    {
+      "id": "p01",
+      "layout": "editorial-swiss-grid",
+      "variant": "light",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.5,
+        0.45
+      ],
+      "photo_intent": "Fictional adult in a dark car, face on right, large type on left."
+    },
+    {
+      "id": "p02",
+      "layout": "editorial-type",
+      "variant": "accent",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "photo_intent": "Type-led contrast to the photographic pilot; do not produce until style approval."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "kinetic-04",
+  "title": "Trail Run 5KM",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#161615",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/kinetic-04.jpg",
+  "photo_sha256": "6b6a79df114962e3a696586af4345bec90a3bc96c079ac17aa1bdb0afcc57bf6",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "Trail Run",
+      "role": "headline",
+      "font": "CaveatBrush-Regular.ttf",
+      "font_size": 194,
+      "box": [
+        64,
+        145,
+        636.0,
+        143.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 2430,
+      "sampled_contrast_p05": 3.233
+    },
+    {
+      "text": "5KM",
+      "role": "headline",
+      "font": "Knewave-Regular.ttf",
+      "font_size": 118,
+      "box": [
+        340,
+        325,
+        230.5,
+        106.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 1432,
+      "sampled_contrast_p05": 6.519
+    },
+    {
+      "text": "SATURDAY,",
+      "role": "support",
+      "font": "BarlowCondensed-Bold.ttf",
+      "font_size": 38,
+      "box": [
+        64,
+        1020,
+        143.5,
+        31.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 185,
+      "sampled_contrast_p05": 6.863
+    },
+    {
+      "text": "19 DECEMBER",
+      "role": "support",
+      "font": "BarlowCondensed-Bold.ttf",
+      "font_size": 38,
+      "box": [
+        64,
+        1068,
+        177.0,
+        28.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 223,
+      "sampled_contrast_p05": 8.3
+    },
+    {
+      "text": "2026",
+      "role": "support",
+      "font": "BarlowCondensed-Bold.ttf",
+      "font_size": 38,
+      "box": [
+        64,
+        1116,
+        67.0,
+        28.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 84,
+      "sampled_contrast_p05": 13.184
+    },
+    {
+      "text": "at Pine Ridge City Park",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 24,
+      "box": [
+        64,
+        1175,
+        233.0,
+        22.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 80,
+      "sampled_contrast_p05": 12.721
+    },
+    {
+      "text": "MEET AT NORTH TRAILHEAD · 06:00",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        1370,
+        312.5,
+        14.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 74,
+      "sampled_contrast_p05": 14.218
+    },
+    {
+      "text": "KR-04 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        832,
+        1370,
+        116.5,
+        13.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 27,
+      "sampled_contrast_p05": 13.18
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

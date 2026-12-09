@@ -1,0 +1,249 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "swiss-01",
+  "title": "Form follows order.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#EAECEF",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/swiss-01.jpg",
+  "photo_sha256": "090c27750a8160e0a154b5a6bb4937a01478aca52b92d94d54fdf9767830fc05",
+  "photos": [
+    {
+      "box": [
+        376,
+        515,
+        640,
+        795
+      ],
+      "source_crop": [
+        99.8239,
+        0.0,
+        824.3522,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA / SYS-06",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        52,
+        159.0,
+        19.0
+      ],
+      "fill": "#111317",
+      "contrast_samples": 69,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "MODULAR ARCHITECTURE",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        410,
+        52,
+        245.0,
+        15.5
+      ],
+      "fill": "#0B3B91",
+      "contrast_samples": 125,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "2026",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        940,
+        52,
+        49.0,
+        15.5
+      ],
+      "fill": "#111317",
+      "contrast_samples": 25,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "FORM",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        64,
+        145,
+        345.781,
+        96.5
+      ],
+      "fill": "#0B3B91",
+      "contrast_samples": 1350,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "FOLLOWS",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        64,
+        260,
+        562.866,
+        96.5
+      ],
+      "fill": "#0B3B91",
+      "contrast_samples": 2030,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "ORDER.",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        64,
+        375,
+        433.517,
+        96.5
+      ],
+      "fill": "#111317",
+      "contrast_samples": 1641,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "REF // SS-01",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        535,
+        139.5,
+        18.5
+      ],
+      "fill": "#111317",
+      "contrast_samples": 48,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "GRID // 03x04",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        579,
+        151.0,
+        18.5
+      ],
+      "fill": "#111317",
+      "contrast_samples": 55,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "AXIS // ORTHO",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        623,
+        151.0,
+        18.5
+      ],
+      "fill": "#111317",
+      "contrast_samples": 61,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "SCALE // 1:1",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        667,
+        139.5,
+        18.5
+      ],
+      "fill": "#111317",
+      "contrast_samples": 47,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "MODE // SYSTEM",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        711,
+        163.0,
+        18.5
+      ],
+      "fill": "#111317",
+      "contrast_samples": 68,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "01",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 42,
+      "box": [
+        102,
+        1192,
+        51.5,
+        30.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 65,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "INTERNATIONAL TYPOGRAPHIC SYSTEM",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        1370,
+        351.0,
+        14.5
+      ],
+      "fill": "#111317",
+      "contrast_samples": 65,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "SS-01 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        832,
+        1370,
+        111.5,
+        13.0
+      ],
+      "fill": "#111317",
+      "contrast_samples": 31,
+      "sampled_contrast_p05": 15.711
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

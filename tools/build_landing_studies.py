@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Compose eight explicitly requested, UNAPPROVED landing-only REKA studies.
+"""Compose explicitly requested, UNAPPROVED landing-only REKA studies.
 
 This is an original, deterministic Pillow + editable SVG compositor, NOT a
 runtime batch/approval bypass. It never opens a brand vault or imports sbs.
-Input: eight native-tool photographs in examples/landing-studies/photos/.
+Input: native-tool photographs in examples/landing-studies/photos/.
 The portable skill and the two original runtime calibration pilots are untouched.
 Run with the project's Pillow environment, then run tools/build_guide.py.
 """
@@ -14,7 +14,8 @@ import base64
 import hashlib
 import json
 import math
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+import random
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'examples/landing-studies'
@@ -22,10 +23,51 @@ FONTS = ROOT / 'skills/social-brand-studio/assets/fonts'
 W, H, S = 1080, 1440, 2
 INK, LIME, PAPER = '#10110F', '#D8FF3E', '#F3F2E7'
 WINK, RED, WPAPER = '#11110F', '#B92A1E', '#EFEADB'
-FONT_FILES = {'display': 'Anton-Regular.ttf', 'condensed': 'BarlowCondensed-Bold.ttf',
-              'body': 'Barlow-Regular.ttf', 'serif': 'InstrumentSerif-Italic.ttf'}
-FONT_NAMES = {'display': 'StudyDisplay', 'condensed': 'StudyCondensed',
-              'body': 'StudyBody', 'serif': 'StudySerif'}
+EINK, EMERALD, EPAPER = '#141613', '#1DA857', '#ECEEE8'
+KINK, KTRACK, KPAPER = '#161615', '#BD391E', '#F4F2EC'
+KSAND = '#E6D17A'
+SINK, STERRA, SPAPER = '#241D1A', '#B65336', '#F6F2EC'
+SWINK, SWBLUE, SWPAPER = '#111317', '#0B3B91', '#EAECEF'
+
+FONT_FILES = {
+    'display': 'Anton-Regular.ttf',
+    'condensed': 'BarlowCondensed-Bold.ttf',
+    'body': 'Barlow-Regular.ttf',
+    'serif': 'InstrumentSerif-Italic.ttf',
+    'slab': 'Arvo-Bold.ttf',
+    'script': 'KaushanScript-Regular.ttf',
+    'brush': 'Knewave-Regular.ttf',
+    'marker': 'CaveatBrush-Regular.ttf',
+    'tight': 'InterTight-Bold.ttf',
+    'swiss': 'SpaceGrotesk-Bold.ttf',
+    'mono': 'SpaceMono-Bold.ttf',
+}
+FONT_NAMES = {
+    'display': 'StudyDisplay',
+    'condensed': 'StudyCondensed',
+    'body': 'StudyBody',
+    'serif': 'StudySerif',
+    'slab': 'StudySlab',
+    'script': 'StudyScript',
+    'brush': 'StudyBrush',
+    'marker': 'StudyMarker',
+    'tight': 'StudyTight',
+    'swiss': 'StudySwiss',
+    'mono': 'StudyMono',
+}
+FONT_OFL = {
+    'display': 'anton-OFL.txt',
+    'condensed': 'barlowcondensed-OFL.txt',
+    'body': 'barlow-OFL.txt',
+    'serif': 'instrumentserif-OFL.txt',
+    'slab': 'arvo-OFL.txt',
+    'script': 'kaushanscript-OFL.txt',
+    'brush': 'knewave-OFL.txt',
+    'marker': 'caveatbrush-OFL.txt',
+    'tight': 'intertight-OFL.txt',
+    'swiss': 'spacegrotesk-OFL.txt',
+    'mono': 'spacemono-OFL.txt',
+}
 PILOT = ROOT / 'examples/calibration/bold-neon/p01.jpg'
 ICC = Image.open(PILOT).info.get('icc_profile')
 
@@ -50,7 +92,7 @@ class Print:
     def __init__(self, key, background):
         self.key = key
         self.background = background
-        self.im = Image.new('RGB', (W*S, H*S), background)
+        self.im = Image.new('RGB', (W * S, H * S), background)
         self.draw = ImageDraw.Draw(self.im)
         self.source = Image.open(OUT / 'photos' / (key + '.jpg')).convert('RGB')
         self.svg = []
@@ -60,20 +102,93 @@ class Print:
         self.photos = []
         self.serial = 0
 
-    def rect(self, x, y, w, h, color, stroke=None, width=1):
-        box = tuple(round(a*S) for a in (x, y, x+w, y+h))
-        self.draw.rectangle(box, fill=color, outline=stroke, width=round(width*S))
-        self.svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{color}"' +
-                        (f' stroke="{stroke}" stroke-width="{width}"' if stroke else '') + '/>')
+    def rect(self, x, y, w, h, color, stroke=None, width=1, radius=0):
+        box = tuple(round(a * S) for a in (x, y, x + w, y + h))
+        if radius:
+            self.draw.rounded_rectangle(box, round(radius * S), fill=color, outline=stroke, width=round(width * S))
+            self.svg.append(
+                f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{color or "none"}"'
+                + (f' stroke="{stroke}" stroke-width="{width}"' if stroke else '') + '/>'
+            )
+        else:
+            self.draw.rectangle(box, fill=color, outline=stroke, width=round(width * S))
+            self.svg.append(
+                f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{color or "none"}"'
+                + (f' stroke="{stroke}" stroke-width="{width}"' if stroke else '') + '/>'
+            )
+
+    def circle(self, cx, cy, r, fill=None, stroke=None, width=2):
+        box = (round((cx - r) * S), round((cy - r) * S), round((cx + r) * S), round((cy + r) * S))
+        self.draw.ellipse(box, fill=fill, outline=stroke, width=round(width * S))
+        self.svg.append(
+            f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{fill or "none"}"'
+            + (f' stroke="{stroke}" stroke-width="{width}"' if stroke else '') + '/>'
+        )
 
     def line(self, pts, color, width=2):
-        self.draw.line([(round(x*S), round(y*S)) for x, y in pts], fill=color,
-                       width=round(width*S), joint='curve')
+        self.draw.line([(round(x * S), round(y * S)) for x, y in pts], fill=color,
+                       width=round(width * S), joint='curve')
         points = ' '.join(f'{x},{y}' for x, y in pts)
         self.svg.append(f'<polyline points="{points}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round"/>')
 
+    def scrim(self, x, y, w, h, color_hex, max_alpha=150, direction='bottom'):
+        rgb = tuple(bytes.fromhex(color_hex.lstrip('#')))
+        rw, rh = round(w * S), round(h * S)
+        if direction == 'flat':
+            overlay = Image.new('RGBA', (rw, rh), (*rgb, max_alpha))
+        elif direction in ('bottom', 'top', 'radial'):
+            strip = Image.new('RGBA', (1, rh), (0, 0, 0, 0))
+            px = []
+            for yy in range(rh):
+                t = yy / max(1, rh - 1)
+                if direction == 'bottom':
+                    a = round(max_alpha * (t ** 1.25))
+                elif direction == 'top':
+                    a = round(max_alpha * ((1 - t) ** 1.25))
+                else:
+                    a = round(max_alpha * (math.sin(math.pi * t) ** 0.9))
+                px.append((*rgb, a))
+            strip.putdata(px)
+            overlay = strip.resize((rw, rh), Image.Resampling.NEAREST)
+        else:  # left
+            strip = Image.new('RGBA', (rw, 1), (0, 0, 0, 0))
+            px = [(*rgb, round(max_alpha * ((1 - xx / max(1, rw - 1)) ** 1.2))) for xx in range(rw)]
+            strip.putdata(px)
+            overlay = strip.resize((rw, rh), Image.Resampling.NEAREST)
+        base = self.im.convert('RGBA')
+        base.paste(overlay, (round(x * S), round(y * S)), overlay)
+        self.im = base.convert('RGB')
+        self.draw = ImageDraw.Draw(self.im)
+        op = round(max_alpha / 255, 3)
+        if direction == 'flat':
+            self.svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{color_hex}" fill-opacity="{op}"/>')
+        else:
+            gid = f'scrim{self.serial}'
+            self.serial += 1
+            if direction == 'bottom':
+                coords, stops = 'x1="0" y1="0" x2="0" y2="1"', f'<stop offset="0%" stop-color="{color_hex}" stop-opacity="0"/><stop offset="100%" stop-color="{color_hex}" stop-opacity="{op}"/>'
+            elif direction == 'top':
+                coords, stops = 'x1="0" y1="0" x2="0" y2="1"', f'<stop offset="0%" stop-color="{color_hex}" stop-opacity="{op}"/><stop offset="100%" stop-color="{color_hex}" stop-opacity="0"/>'
+            elif direction == 'left':
+                coords, stops = 'x1="0" y1="0" x2="1" y2="0"', f'<stop offset="0%" stop-color="{color_hex}" stop-opacity="{op}"/><stop offset="100%" stop-color="{color_hex}" stop-opacity="0"/>'
+            else:
+                coords, stops = 'x1="0" y1="0" x2="0" y2="1"', f'<stop offset="0%" stop-color="{color_hex}" stop-opacity="0"/><stop offset="50%" stop-color="{color_hex}" stop-opacity="{op}"/><stop offset="100%" stop-color="{color_hex}" stop-opacity="0"/>'
+            self.clips.append(f'<linearGradient id="{gid}" {coords}>{stops}</linearGradient>')
+            self.svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="url(#{gid})"/>')
+
+    def grain(self, amount=8):
+        rng = random.Random(hash(self.key) & 0xFFFF)
+        tile = Image.new('RGBA', (256, 256), (0, 0, 0, 0))
+        tile.putdata([(v, v, v, rng.randint(0, amount)) for v in (rng.randint(0, 255) for _ in range(256 * 256))])
+        overlay = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0))
+        for yy in range(0, H * S, 256):
+            for xx in range(0, W * S, 256):
+                overlay.paste(tile, (xx, yy))
+        base = self.im.convert('RGBA')
+        self.im = Image.alpha_composite(base, overlay).convert('RGB')
+        self.draw = ImageDraw.Draw(self.im)
+
     def curve(self, start, segments, color, width=14):
-        # Cubic Bézier, sampled at subpixel precision for the raster; native in SVG.
         points = [start]
         d = f'M{start[0]} {start[1]}'
         p0 = start
@@ -81,86 +196,180 @@ class Print:
             d += f' C{c1[0]} {c1[1]} {c2[0]} {c2[1]} {end[0]} {end[1]}'
             for j in range(1, 101):
                 t = j / 100
-                points.append(tuple((1-t)**3*p0[k] + 3*(1-t)**2*t*c1[k] +
-                                    3*(1-t)*t*t*c2[k] + t**3*end[k] for k in [0, 1]))
+                points.append(tuple((1 - t) ** 3 * p0[k] + 3 * (1 - t) ** 2 * t * c1[k] +
+                                    3 * (1 - t) * t * t * c2[k] + t ** 3 * end[k] for k in [0, 1]))
             p0 = end
-        self.draw.line([(round(x*S), round(y*S)) for x, y in points], fill=color,
-                       width=round(width*S), joint='curve')
-        rad = width*S/2
+        self.draw.line([(round(x * S), round(y * S)) for x, y in points], fill=color,
+                       width=round(width * S), joint='curve')
+        rad = width * S / 2
         for x, y in [points[0], points[-1]]:
-            self.draw.ellipse((x*S-rad, y*S-rad, x*S+rad, y*S+rad), fill=color)
+            self.draw.ellipse((x * S - rad, y * S - rad, x * S + rad, y * S + rad), fill=color)
         self.svg.append(f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round"/>')
 
-    def photo(self, x, y, w, h, cx=.5, cy=.5, border=None, zoom=1):
+    def photo(self, x, y, w, h, cx=.5, cy=.5, border=None, zoom=1, bw=False, contrast_boost=1.0):
         sw, sh = self.source.size
-        scale = max(w/sw, h/sh) * zoom
-        cw, ch = w/scale, h/scale
-        left, top = (sw-cw)*cx, (sh-ch)*cy
-        crop = self.source.crop((left, top, left+cw, top+ch))
-        self.im.paste(crop.resize((round(w*S), round(h*S)), Image.Resampling.LANCZOS),
-                      (round(x*S), round(y*S)))
+        scale = max(w / sw, h / sh) * zoom
+        cw, ch = w / scale, h / scale
+        left, top = (sw - cw) * cx, (sh - ch) * cy
+        crop = self.source.crop((left, top, left + cw, top + ch))
+        if bw:
+            crop = ImageOps.grayscale(crop).convert('RGB')
+        if contrast_boost != 1.0:
+            from PIL import ImageEnhance
+            crop = ImageEnhance.Contrast(crop).enhance(contrast_boost)
+        self.im.paste(crop.resize((round(w * S), round(h * S)), Image.Resampling.LANCZOS),
+                      (round(x * S), round(y * S)))
         self.draw = ImageDraw.Draw(self.im)
         self.serial += 1
         clip = 'crop' + str(self.serial)
         self.clips.append(f'<clipPath id="{clip}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath>')
-        self.svg.append(f'<g clip-path="url(#{clip})"><use href="#photograph" transform="translate({x-left*scale:.6f} {y-top*scale:.6f}) scale({scale:.9f})"/></g>')
+        self.svg.append(f'<g clip-path="url(#{clip})"><use href="#photograph" transform="translate({x - left * scale:.6f} {y - top * scale:.6f}) scale({scale:.9f})"/></g>')
         if border:
-            self.draw.rectangle((round(x*S), round(y*S), round((x+w)*S), round((y+h)*S)),
-                                outline=border, width=2*S)
+            self.draw.rectangle((round(x * S), round(y * S), round((x + w) * S), round((y + h) * S)),
+                                outline=border, width=2 * S)
             self.svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="none" stroke="{border}" stroke-width="2"/>')
         self.photos.append({'box': [x, y, w, h], 'source_crop': [round(a, 4) for a in (left, top, cw, ch)],
                             'source_size': [sw, sh], 'aspect_preserved': True})
 
+    def _measure_tracked(self, value, font, tracking_px):
+        if not tracking_px or len(value) <= 1:
+            l, t, r, b = font.getbbox(value, anchor='ls')
+            return l, t, r, b, None
+        x = 0
+        positions = []
+        min_l, min_t, max_r, max_b = 1e9, 1e9, -1e9, -1e9
+        for i, ch in enumerate(value):
+            cl, ct, cr, cb = font.getbbox(ch, anchor='ls')
+            positions.append((ch, x))
+            min_l = min(min_l, x + cl)
+            min_t = min(min_t, ct)
+            max_r = max(max_r, x + cr)
+            max_b = max(max_b, cb)
+            x += font.getlength(ch) + (tracking_px if i < len(value) - 1 else 0)
+        return min_l, min_t, max_r, max_b, positions
+
     def text(self, value, x, top, size, face='display', color=INK, maxw=None,
-             role='headline', maxh=None):
+             role='headline', maxh=None, stroke_color=None, stroke_width=0,
+             angle=0, tracking=0, align='left'):
         self.used_fonts.add(face)
         while True:
-            font = ImageFont.truetype(str(FONTS / FONT_FILES[face]), round(size*S))
-            l, t, r, b = font.getbbox(value, anchor='ls')
-            width, height = (r-l)/S, (b-t)/S
+            font = ImageFont.truetype(str(FONTS / FONT_FILES[face]), round(size * S))
+            tr_s = tracking * size * S
+            l, t, r, b, positions = self._measure_tracked(value, font, tr_s)
+            width, height = (r - l) / S, (b - t) / S
             if (maxw is None or width <= maxw) and (maxh is None or height <= maxh):
                 break
             size -= 1
             if size < 12:
                 raise ValueError('Text cannot fit: ' + value)
-        penx, baseline = x-l/S, top-t/S
+        if align == 'center' and maxw is not None:
+            x = x + (maxw - width) / 2
+        elif align == 'right' and maxw is not None:
+            x = x + (maxw - width)
+        penx, baseline = x - l / S, top - t / S
         bounds = [round(v, 3) for v in [x, top, width, height]]
-        if x < 0 or top < 0 or x+width > W+.1 or top+height > H+.1:
+        if x < -0.5 or top < -0.5 or x + width > W + 0.5 or top + height > H + 0.5:
             raise ValueError('Text exceeds poster: ' + self.key + ' ' + value + ' ' + str(bounds))
-        # Sample the actual glyph positions against the pre-text raster. This is
-        # evidence about this composition, not a universal contrast guarantee.
-        mask = Image.new('L', (math.ceil(width*S)+6, math.ceil(height*S)+6), 0)
-        ImageDraw.Draw(mask).text((-l, -t), value, font=font, fill=255, anchor='ls')
+
+        pad = max(12, round(stroke_width * S) + 8)
+        mw, mh = math.ceil(width * S) + 2 * pad, math.ceil(height * S) + 2 * pad
+        layer = Image.new('RGBA', (mw, mh), (0, 0, 0, 0))
+        ld = ImageDraw.Draw(layer)
+        mask = Image.new('L', (mw, mh), 0)
+        md = ImageDraw.Draw(mask)
+        lx0 = pad - l
+        ly0 = pad - t
+        sw_s = round(stroke_width * S)
+        fill_rgba = (0, 0, 0, 0) if stroke_color and color is None else color
+        chunks = [(value, 0)] if positions is None else positions
+        for ch, dx in chunks:
+            if stroke_color and sw_s > 0:
+                ld.text((lx0 + dx, ly0), ch, font=font, fill=fill_rgba, anchor='ls',
+                        stroke_width=sw_s, stroke_fill=stroke_color)
+                md.text((lx0 + dx, ly0), ch, font=font, fill=255 if color is None else 0, anchor='ls',
+                        stroke_width=sw_s, stroke_fill=255)
+            else:
+                ld.text((lx0 + dx, ly0), ch, font=font, fill=fill_rgba, anchor='ls')
+                md.text((lx0 + dx, ly0), ch, font=font, fill=255, anchor='ls')
+
+        if angle:
+            layer = layer.rotate(angle, resample=Image.Resampling.BICUBIC, expand=True)
+            mask = mask.rotate(angle, resample=Image.Resampling.BICUBIC, expand=True)
+            cx_px = round((x + width / 2) * S)
+            cy_px = round((top + height / 2) * S)
+            paste_x = cx_px - layer.width // 2
+            paste_y = cy_px - layer.height // 2
+        else:
+            paste_x = round(x * S) - pad
+            paste_y = round(top * S) - pad
+
+        sample_hex = stroke_color if (stroke_color and color is None) else color
+        fg = tuple(bytes.fromhex(sample_hex.lstrip('#')))
         pix, bg = mask.load(), self.im.load()
-        fg = tuple(bytes.fromhex(color.lstrip('#')))
         samples = []
-        for yy in range(1, mask.height-1, 7):
-            for xx in range(1, mask.width-1, 7):
-                gx, gy = round(x*S)+xx, round(top*S)+yy
-                if pix[xx, yy] > 225 and 0 <= gx < W*S and 0 <= gy < H*S:
+        for yy in range(1, mask.height - 1, 7):
+            for xx in range(1, mask.width - 1, 7):
+                gx, gy = paste_x + xx, paste_y + yy
+                if pix[xx, yy] > 180 and 0 <= gx < W * S and 0 <= gy < H * S:
                     samples.append(contrast(fg, bg[gx, gy]))
         samples.sort()
-        self.draw.text((round(penx*S), round(baseline*S)), value, font=font,
-                       fill=color, anchor='ls')
+
+        base = self.im.convert('RGBA')
+        base.paste(layer, (paste_x, paste_y), layer)
+        self.im = base.convert('RGB')
+        self.draw = ImageDraw.Draw(self.im)
+
         style = ' font-style="italic"' if face == 'serif' else ''
-        self.svg.append(f'<text x="{penx:.3f}" y="{baseline:.3f}" font-family="{FONT_NAMES[face]}" font-size="{size}"{style} fill="{color}">{escape(value)}</text>')
-        self.boxes.append({'text': value, 'role': role, 'font': FONT_FILES[face], 'font_size': size,
-                           'box': bounds, 'fill': color, 'contrast_samples': len(samples),
-                           'sampled_contrast_p05': round(samples[int(len(samples)*.05)], 3) if samples else None})
+        ls_attr = f' letter-spacing="{tracking * size:.2f}"' if tracking else ''
+        if stroke_color and color is None:
+            paint = f'fill="none" stroke="{stroke_color}" stroke-width="{stroke_width}" stroke-linejoin="round"'
+        elif stroke_color:
+            paint = f'fill="{color}" stroke="{stroke_color}" stroke-width="{stroke_width}" stroke-linejoin="round"'
+        else:
+            paint = f'fill="{color}"'
+        rot_attr = f' transform="rotate({-angle} {x + width / 2:.2f} {top + height / 2:.2f})"' if angle else ''
+        self.svg.append(
+            f'<text x="{penx:.3f}" y="{baseline:.3f}" font-family="{FONT_NAMES[face]}" font-size="{size}"{style}{ls_attr} {paint}{rot_attr}>{escape(value)}</text>'
+        )
+        self.boxes.append({
+            'text': value,
+            'role': role,
+            'font': FONT_FILES[face],
+            'font_size': size,
+            'box': bounds,
+            'fill': sample_hex,
+            'contrast_samples': len(samples),
+            'sampled_contrast_p05': round(samples[int(len(samples) * .05)], 3) if samples else None
+        })
         return width, height
 
+    def pill(self, value, cx, top, size, face, bg_color, fg_color, px=34, py=15, angle=0, tracking=0, role='support'):
+        self.used_fonts.add(face)
+        font = ImageFont.truetype(str(FONTS / FONT_FILES[face]), round(size * S))
+        l, t, r, b, _ = self._measure_tracked(value, font, tracking * size * S)
+        tw, th = (r - l) / S, (b - t) / S
+        bw, bh = tw + 2 * px, th + 2 * py
+        x = cx - bw / 2
+        if angle == 0:
+            self.rect(x, top, bw, bh, bg_color, radius=bh / 2)
+            self.text(value, x + px, top + py, size, face, fg_color, role=role, tracking=tracking)
+        else:
+            self.rect(x, top, bw, bh, bg_color, radius=6)
+            self.text(value, x + px, top + py, size, face, fg_color, role=role, tracking=tracking)
+        return bw, bh
+
     def label(self, value, x, top, size, maxw=950, pad=15):
-        font = ImageFont.truetype(str(FONTS / FONT_FILES['condensed']), size*S)
+        font = ImageFont.truetype(str(FONTS / FONT_FILES['condensed']), size * S)
         l, t, r, b = font.getbbox(value, anchor='ls')
-        bw, bh = (r-l)/S+2*pad, (b-t)/S+2*pad
+        bw, bh = (r - l) / S + 2 * pad, (b - t) / S + 2 * pad
         self.rect(x, top, bw, bh, WINK)
-        self.text(value, x+pad, top+pad, size, 'condensed', WPAPER, maxw=maxw)
+        self.text(value, x + pad, top + pad, size, 'condensed', WPAPER, maxw=maxw)
         return bw, bh
 
     def star(self, x, y, radius=42, color=RED, width=7):
-        for a in [0, math.pi/4, math.pi/2, 3*math.pi/4]:
-            dx, dy = math.cos(a)*radius, math.sin(a)*radius
-            self.line([(x-dx, y-dy), (x+dx, y+dy)], color, width)
+        for a in [0, math.pi / 4, math.pi / 2, 3 * math.pi / 4]:
+            dx, dy = math.cos(a) * radius, math.sin(a) * radius
+            self.line([(x - dx, y - dy), (x + dx, y + dy)], color, width)
 
     def header(self, color=INK, face='body', center='CREATIVE PRACTICE', yearcolor=None):
         self.text('REKA', 64, 52, 27, face, color, role='brand')
@@ -169,15 +378,17 @@ class Print:
 
     def footer(self, color=INK, left='IDEAS / PEOPLE / PURPOSE', top=1370):
         self.text(left, 64, top, 20, 'body', color, role='metadata', maxw=640)
-        self.text(self.key.upper().replace('BOLD', 'BN').replace('WARM', 'WE') + ' / STUDY',
-                  832, top, 18, 'body', color, role='metadata', maxw=184)
+        code = self.key.upper()
+        for a, b in [('BOLD', 'BN'), ('WARM', 'WE'), ('EMERALD', 'UE'), ('KINETIC', 'KR'), ('STUDIO', 'SA'), ('SWISS', 'SS')]:
+            code = code.replace(a, b)
+        self.text(code + ' / STUDY', 832, top, 18, 'body', color, role='metadata', maxw=184)
 
     def save(self, title):
         target = OUT / 'posters'
         target.mkdir(exist_ok=True, parents=True)
         raster = self.im.resize((W, H), Image.Resampling.LANCZOS)
         raster.save(target / (self.key + '.png'), optimize=True, icc_profile=ICC)
-        raster.save(target / (self.key + '.jpg'), quality=91, subsampling=0,
+        raster.save(target / (self.key + '.jpg'), quality=88, subsampling=0,
                     optimize=True, icc_profile=ICC)
         css = []
         for face in sorted(self.used_fonts):
@@ -186,7 +397,7 @@ class Print:
                        ('font-style:italic;' if face == 'serif' else '') + '}')
         photo = uri((OUT / 'photos' / (self.key + '.jpg')).read_bytes(), 'image/jpeg')
         notices = []
-        for file in ['anton-OFL.txt', 'barlow-OFL.txt', 'barlowcondensed-OFL.txt', 'instrumentserif-OFL.txt']:
+        for file in sorted({FONT_OFL[f] for f in self.used_fonts} | {'anton-OFL.txt'}):
             notices.append(file + '\n' + (FONTS / file).read_text())
         svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-labelledby="title desc">\n'
                '<title id="title">' + escape(title) + '</title><desc id="desc">REKA, fictional creative studio. AI photograph, fictional adults where present. Original landing-only study, NOT APPROVED, not an authorized client campaign.</desc>\n'
@@ -199,13 +410,15 @@ class Print:
                   'canvas': [W, H], 'scale_for_raster': S, 'background': self.background,
                   'status': 'UNAPPROVED_LANDING_STUDY', 'runtime_batch': False,
                   'photo': 'examples/landing-studies/photos/' + self.key + '.jpg',
-                  'photo_sha256': hashlib.sha256((OUT/'photos'/(self.key+'.jpg')).read_bytes()).hexdigest(),
+                  'photo_sha256': hashlib.sha256((OUT / 'photos' / (self.key + '.jpg')).read_bytes()).hexdigest(),
                   'photos': self.photos, 'text': self.boxes,
                   'note': 'Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo.'}
         (target / (self.key + '.layout.json')).write_text(json.dumps(layout, ensure_ascii=False, indent=2) + '\n')
         low = [b['text'] for b in self.boxes if b['role'] == 'headline' and b['sampled_contrast_p05'] is not None and b['sampled_contrast_p05'] < 3]
         print(self.key, len(self.boxes), 'text layers;', 'headline p05 warning: ' + str(low) if low else 'headline samples ≥ 3:1')
 
+
+# --- Existing BOLD / NEON (bold-02..05) ---
 
 def bold02():
     p = Print('bold-02', INK)
@@ -270,6 +483,8 @@ def bold05():
     p.save('Stay curious.')
 
 
+# --- Existing WARM / EDITORIAL (warm-02..05) ---
+
 def warm02():
     p = Print('warm-02', WINK)
     p.photo(0, 0, W, H, .55, .5)
@@ -331,6 +546,341 @@ def warm05():
     p.save('Detail punya arti.')
 
 
+# --- New Family C: URBAN / EMERALD (emerald-01..05, Reference 1.jpg) ---
+
+def _emerald_chrome(p, right_label='URBAN EDITORIAL'):
+    p.scrim(0, 0, W, 190, EINK, max_alpha=155, direction='top')
+    p.scrim(0, 1080, W, 360, EINK, max_alpha=185, direction='bottom')
+    p.text('@reka.studio', 64, 52, 22, 'body', '#D9DDD4', role='brand', maxw=320)
+    p.text(right_label, 680, 52, 22, 'body', '#D9DDD4', role='metadata', maxw=336, align='right')
+    p.line([(64, 1364), (800, 1364)], '#9AA397', 1.6)
+    p.text('EXPLORE MORE', 824, 1354, 21, 'body', EPAPER, role='metadata', maxw=192, align='right')
+
+
+def emerald01():
+    p = Print('emerald-01', EINK)
+    p.photo(0, 0, W, H, .5, .45)
+    _emerald_chrome(p, 'STREET JOURNAL')
+    p.text('Gaya punya suara...', 240, 1020, 68, 'script', EMERALD, maxw=680, role='support', angle=3)
+    p.text('KARAKTER', 64, 1110, 148, 'slab', None, maxw=952, stroke_color=EPAPER, stroke_width=3.2, align='center')
+    p.save('Karakter.')
+
+
+def emerald02():
+    p = Print('emerald-02', EINK)
+    p.photo(0, 0, W, H, .55, .45)
+    p.scrim(0, 760, W, 680, EINK, max_alpha=175, direction='bottom')
+    _emerald_chrome(p, 'URBAN SILHOUETTE')
+    p.text('BERANI', 64, 835, 136, 'slab', None, maxw=640, stroke_color=EPAPER, stroke_width=3.0)
+    p.text('TAMPIL', 64, 975, 136, 'slab', None, maxw=640, stroke_color=EPAPER, stroke_width=3.0)
+    p.text('Ekspresi tanpa kompromi...', 66, 1138, 66, 'script', EMERALD, maxw=760, role='support', angle=2)
+    p.save('Berani tampil.')
+
+
+def emerald03():
+    p = Print('emerald-03', EINK)
+    p.photo(0, 0, W, H, .55, .42)
+    p.scrim(0, 0, 820, H, EINK, max_alpha=215, direction='left')
+    _emerald_chrome(p, 'VISUAL ARCHIVE')
+    p.text('ARAH BARU', 64, 510, 24, 'body', EMERALD, role='support', tracking=0.22)
+    p.text('GAYA', 64, 560, 148, 'slab', None, maxw=580, stroke_color=EPAPER, stroke_width=3.2)
+    p.text('TANPA', 64, 718, 148, 'slab', None, maxw=580, stroke_color=EPAPER, stroke_width=3.2)
+    p.text('BATAS.', 64, 876, 148, 'slab', None, maxw=580, stroke_color=EPAPER, stroke_width=3.2)
+    p.text('Hadir', 392, 975, 86, 'script', EMERALD, maxw=320, role='support', angle=8)
+    p.text('TETAP RINGKAS. TETAP TEGAS.', 66, 1110, 26, 'body', EPAPER, role='support', maxw=600)
+    p.save('Gaya tanpa batas.')
+
+
+def emerald04():
+    p = Print('emerald-04', EINK)
+    p.photo(0, 0, W, H, .5, .5)
+    p.scrim(0, 0, W, 380, EINK, max_alpha=165, direction='top')
+    _emerald_chrome(p, 'MATERIAL STUDY')
+    p.text('DETAIL TEGAS', 64, 165, 118, 'slab', None, maxw=952, stroke_color=EPAPER, stroke_width=3.0, align='center')
+    p.text('BUKAN SEKADAR AKSESORI', 64, 1165, 28, 'body', EMERALD, role='support', maxw=860, tracking=0.05)
+    p.text('KARAKTER ADA DI DETAILNYA.', 64, 1210, 32, 'body', EPAPER, role='support', maxw=880)
+    p.save('Detail tegas.')
+
+
+def emerald05():
+    p = Print('emerald-05', EINK)
+    p.photo(0, 0, W, H, .6, .5)
+    p.scrim(0, 0, 760, H, EINK, max_alpha=155, direction='left')
+    _emerald_chrome(p, 'CITY MOTION')
+    p.text('ARAH', 64, 660, 144, 'slab', None, maxw=620, stroke_color=EPAPER, stroke_width=3.1)
+    p.text('BARU', 64, 814, 144, 'slab', None, maxw=620, stroke_color=EPAPER, stroke_width=3.1)
+    p.text('KOTA.', 64, 968, 144, 'slab', None, maxw=620, stroke_color=EPAPER, stroke_width=3.1)
+    p.text('Kendali', 298, 930, 82, 'script', EMERALD, maxw=420, role='support', angle=6)
+    p.text('LANGKAH NYATA SETIAP HARI', 64, 1185, 26, 'body', EPAPER, role='support', maxw=660)
+    p.save('Arah baru kota.')
+
+
+# --- New Family D: KINETIC / RUN (kinetic-01..05, Reference 2.jpg) ---
+
+def kinetic01():
+    p = Print('kinetic-01', KINK)
+    p.photo(0, 0, W, H, .5, .5)
+    p.scrim(0, 0, W, 380, KINK, max_alpha=110, direction='top')
+    p.scrim(0, 920, W, 520, KINK, max_alpha=200, direction='bottom')
+    p.grain(8)
+    for bullet, y in [('• SLOW PACE', 120), ('• STAY HEALTHY', 165), ('• BUILD ENDURANCE', 210)]:
+        p.text(bullet, 180, y, 22, 'body', KPAPER, role='support', tracking=0.06)
+    p.text('SATURDAY', 64, 1020, 26, 'body', KPAPER, role='support', tracking=0.14)
+    p.text('Easy Run', 64, 1068, 206, 'marker', KPAPER, maxw=940)
+    p.line([(64, 1335), (1016, 1335)], KPAPER, 2)
+    p.text('MEETING POINT:', 64, 1362, 20, 'body', KPAPER, role='metadata')
+    p.text('CENTRAL PARK LOOP · 06:30 AM', 480, 1362, 20, 'body', KPAPER, role='metadata', maxw=536, align='right')
+    p.save('Easy Run')
+
+
+def kinetic02():
+    p = Print('kinetic-02', KINK)
+    # Full-bleed dark concrete cap photo, shifted right-bottom with charcoal vignette so caps integrate smoothly
+    p.photo(360, 420, 720, 860, .5, .5, contrast_boost=1.2)
+    p.scrim(360, 420, 280, 860, KINK, max_alpha=255, direction='left')
+    p.scrim(360, 420, 720, 260, KINK, max_alpha=255, direction='top')
+    p.scrim(360, 1060, 720, 220, KINK, max_alpha=255, direction='bottom')
+    p.grain(12)
+    p.text('COMMUNITY EVENT', 64, 52, 20, 'body', KPAPER, role='metadata')
+    p.text('FREE ENTRY', 450, 52, 20, 'body', KPAPER, role='metadata')
+    p.text('@REKA.RUNCLUB', 810, 52, 20, 'body', KPAPER, role='metadata', maxw=206, align='right')
+    p.rect(620, 145, 200, 52, '#2B2B29')
+    p.text('Run for', 645, 155, 30, 'marker', KPAPER, role='support')
+    p.text('WEEKEND', 64, 195, 165, 'brush', KPAPER, maxw=940, angle=2)
+    p.text('RUNNING', 64, 385, 165, 'brush', KPAPER, maxw=940, angle=2)
+    p.rect(250, 540, 310, 54, KSAND)
+    p.text('Your Pace', 274, 548, 34, 'marker', KINK, role='support')
+    p.text('CLUB', 64, 595, 175, 'brush', KPAPER, maxw=560, angle=2)
+    p.rect(64, 1085, 290, 52, KPAPER)
+    p.text('SATURDAY 14', 84, 1098, 28, 'condensed', KINK, role='support')
+    p.rect(64, 1145, 340, 52, KPAPER)
+    p.text('6 AM — 8 AM', 84, 1158, 28, 'condensed', KINK, role='support')
+    p.rect(120, 1205, 420, 52, KPAPER)
+    p.text('CENTRAL TRACK LOOP', 140, 1218, 28, 'condensed', KINK, role='support')
+    p.line([(64, 1340), (1016, 1340)], KPAPER, 1.5)
+    p.footer(KPAPER, 'FIND YOUR PACE. FIND YOUR PEOPLE.')
+    p.save('Weekend Running Club')
+
+
+def kinetic03():
+    p = Print('kinetic-03', KINK)
+    p.photo(0, 0, W, H, .5, .48)
+    p.scrim(0, 0, W, 240, KINK, max_alpha=155, direction='top')
+    p.scrim(0, 280, W, 640, KINK, max_alpha=185, direction='radial')
+    p.scrim(0, 1020, W, 420, KINK, max_alpha=185, direction='bottom')
+    p.grain(8)
+    p.text('COMMUNITY EVENT', 64, 52, 20, 'body', KPAPER, role='metadata')
+    p.text('FREE ENTRY', 465, 52, 20, 'body', KPAPER, role='metadata')
+    p.text('@REKA.RUNCLUB', 800, 52, 20, 'body', KPAPER, role='metadata', maxw=216, align='right')
+    p.text('SOCIAL RUN', 64, 370, 148, 'brush', KPAPER, maxw=952, align='center')
+    p.text('COFFEE &', 64, 530, 138, 'brush', None, maxw=952, stroke_color=KPAPER, stroke_width=2.8, align='center')
+    p.text('PARTY', 64, 670, 148, 'brush', None, maxw=952, stroke_color=KPAPER, stroke_width=2.8, align='center')
+    p.text('Morning Garden Café', 64, 965, 34, 'condensed', KPAPER, maxw=952, role='support', align='center')
+    p.text('Saturday, 21 November · 06:30 — 09:00 AM', 64, 1018, 24, 'body', KPAPER, maxw=952, role='support', align='center')
+    p.line([(64, 1335), (1016, 1335)], KPAPER, 1.5)
+    p.footer(KPAPER, '5K SOCIAL PACE / ALL LEVELS')
+    p.save('Social Run Coffee & Party')
+
+
+def kinetic04():
+    p = Print('kinetic-04', KINK)
+    p.photo(0, 0, W, H, .5, .48)
+    p.scrim(0, 0, W, 620, KINK, max_alpha=195, direction='top')
+    p.scrim(0, 960, W, 480, KINK, max_alpha=185, direction='bottom')
+    p.grain(8)
+    p.text('Trail Run', 64, 145, 194, 'marker', KPAPER, maxw=952)
+    p.text('5KM', 340, 325, 118, 'brush', None, maxw=440, stroke_color=KPAPER, stroke_width=2.5, angle=4)
+    p.text('SATURDAY,', 64, 1020, 38, 'condensed', KPAPER, role='support')
+    p.text('19 DECEMBER', 64, 1068, 38, 'condensed', KPAPER, role='support')
+    p.text('2026', 64, 1116, 38, 'condensed', KPAPER, role='support')
+    p.text('at Pine Ridge City Park', 64, 1175, 24, 'body', KPAPER, role='support')
+    p.line([(64, 1335), (1016, 1335)], KPAPER, 1.5)
+    p.footer(KPAPER, 'MEET AT NORTH TRAILHEAD · 06:00')
+    p.save('Trail Run 5KM')
+
+
+def kinetic05():
+    p = Print('kinetic-05', KTRACK)
+    p.photo(0, 0, W, H, .5, .5)
+    p.scrim(0, 0, W, 320, '#6B1C0E', max_alpha=175, direction='top')
+    p.scrim(0, 620, W, 620, '#6B1C0E', max_alpha=165, direction='radial')
+    p.grain(8)
+    p.line([(64, 120), (1016, 120)], KPAPER, 2)
+    p.text('SUNDAY', 64, 138, 22, 'body', KPAPER, role='metadata')
+    p.text('10K TRACK SESSION', 390, 138, 22, 'body', KPAPER, role='metadata')
+    p.text('06:00 — 08:00 AM', 790, 138, 22, 'body', KPAPER, role='metadata', maxw=226, align='right')
+    p.line([(64, 178), (1016, 178)], KPAPER, 2)
+    p.text('Run the', 64, 775, 168, 'brush', KPAPER, maxw=740, angle=6)
+    p.text('Distance', 64, 940, 168, 'brush', KPAPER, maxw=740, angle=6)
+    p.rect(64, 1245, 195, 48, KPAPER)
+    p.text('FREE ENTRY', 84, 1256, 26, 'condensed', KTRACK, role='support')
+    p.text('KR-05 / STUDY', 832, 1370, 18, 'body', KPAPER, role='metadata', maxw=184)
+    p.save('Run the Distance')
+
+
+# --- New Family E: STUDIO / AD (studio-01..05, Reference 3.jpg) ---
+
+def _studio_header(p):
+    p.text('REKA', 64, 46, 20, 'tight', '#FFFFFF', maxw=952, role='brand', align='center', tracking=0.04)
+    p.text('CREATIVE', 64, 70, 19, 'tight', '#FFFFFF', maxw=952, role='metadata', align='center', tracking=0.04)
+    p.text('STUDIO', 64, 94, 19, 'tight', '#FFFFFF', maxw=952, role='metadata', align='center', tracking=0.04)
+
+
+def studio01():
+    p = Print('studio-01', SINK)
+    p.photo(0, 0, W, H, .5, .45)
+    p.scrim(0, 0, W, 200, SINK, max_alpha=95, direction='top')
+    p.scrim(0, 420, W, 620, SINK, max_alpha=145, direction='radial')
+    p.scrim(0, 1180, W, 260, SINK, max_alpha=110, direction='bottom')
+    _studio_header(p)
+    p.text('Generate', 64, 520, 148, 'tight', '#FFFFFF', maxw=952, align='center', tracking=-0.045)
+    p.text('AI', 150, 668, 160, 'serif', '#FFFFFF', maxw=190, role='headline')
+    p.text('Product', 345, 672, 148, 'tight', '#FFFFFF', maxw=610, tracking=-0.045)
+    p.text('Shoots', 64, 822, 148, 'tight', '#FFFFFF', maxw=952, align='center', tracking=-0.045)
+    p.pill('GENERATE SHOOTS WITH AI', W / 2, 1280, 20, 'tight', SPAPER, SINK, px=36, py=16, tracking=0.03)
+    p.save('Generate AI Product Shoots')
+
+
+def studio02():
+    p = Print('studio-02', SINK)
+    p.photo(0, 0, W, H, .5, .42)
+    p.scrim(0, 420, W, 1020, SINK, max_alpha=225, direction='bottom')
+    p.scrim(0, 580, W, 420, SINK, max_alpha=110, direction='radial')
+    _studio_header(p)
+    p.text('Create', 64, 770, 218, 'tight', '#FFFFFF', maxw=952, align='center', tracking=-0.05)
+    p.text('Ads', 64, 975, 224, 'tight', '#FFFFFF', maxw=952, align='center', tracking=-0.05)
+    p.text('for Brands', 64, 1190, 146, 'serif', '#FFFFFF', maxw=952, align='center')
+    p.save('Create Ads for Brands')
+
+
+def studio03():
+    p = Print('studio-03', '#154794')
+    p.photo(0, 0, W, H, .5, .45)
+    p.scrim(0, 0, W, 200, '#0C2D66', max_alpha=90, direction='top')
+    p.scrim(0, 660, W, 520, '#0C2D66', max_alpha=155, direction='radial')
+    p.scrim(0, 1160, W, 280, '#0C2D66', max_alpha=125, direction='bottom')
+    _studio_header(p)
+    p.text('How we craft', 280, 725, 42, 'tight', '#FFFFFF', maxw=600, role='support', tracking=-0.03)
+    p.text('Identity', 165, 765, 220, 'tight', '#FFFFFF', maxw=850, tracking=-0.05)
+    p.text('for Agencies', 240, 985, 112, 'serif', '#FFFFFF', maxw=740)
+    p.pill('HIGHEST ROI WORKFLOWS ->', W / 2, 1280, 20, 'tight', SPAPER, SINK, px=36, py=16, tracking=0.03)
+    p.save('Craft Identity for Agencies')
+
+
+def studio04():
+    p = Print('studio-04', STERRA)
+    p.photo(0, 0, W, H, .5, .45)
+    p.scrim(0, 0, W, 200, SINK, max_alpha=90, direction='top')
+    p.scrim(0, 520, 820, 920, SINK, max_alpha=195, direction='left')
+    p.scrim(0, 980, W, 460, SINK, max_alpha=175, direction='bottom')
+    _studio_header(p)
+    p.text('Brand', 64, 640, 150, 'tight', '#FFFFFF', maxw=460, tracking=-0.05)
+    p.text('System', 64, 780, 150, 'tight', '#FFFFFF', maxw=480, tracking=-0.05)
+    p.text('Hacks', 64, 920, 150, 'tight', '#FFFFFF', maxw=440, tracking=-0.05)
+    p.text('for Creators', 64, 1085, 106, 'serif', '#FFFFFF', maxw=580)
+    p.text('How smart brands scale with intent ->', 64, 1340, 26, 'tight', '#FFFFFF', maxw=952, role='support', align='center')
+    p.save('Brand System Hacks for Creators')
+
+
+def studio05():
+    p = Print('studio-05', '#134696')
+    p.photo(0, 0, W, H, .5, .48)
+    p.scrim(0, 0, W, 460, '#0D2E66', max_alpha=165, direction='top')
+    p.scrim(0, 980, W, 460, '#0D2E66', max_alpha=160, direction='bottom')
+    _studio_header(p)
+    p.text('How we design', 64, 135, 38, 'tight', '#FFFFFF', maxw=952, role='support', align='center', tracking=-0.03)
+    p.text('Visual', 64, 172, 232, 'tight', '#FFFFFF', maxw=952, align='center', tracking=-0.055)
+    p.text('to launch a', 110, 1110, 42, 'tight', '#FFFFFF', maxw=460, role='support', tracking=-0.03)
+    p.text('product', 64, 1142, 236, 'tight', '#FFFFFF', maxw=952, align='center', tracking=-0.055)
+    p.save('Visual to launch a product')
+
+
+# --- New Family F: SWISS / SYSTEM (swiss-01..05, Modernist Architectural Grid) ---
+
+def swiss01():
+    p = Print('swiss-01', SWPAPER)
+    p.line([(64, 115), (1016, 115)], SWINK, 2)
+    p.line([(356, 115), (356, 1330)], SWINK, 1.5)
+    p.line([(64, 495), (1016, 495)], SWINK, 1.5)
+    p.line([(64, 1330), (1016, 1330)], SWINK, 2)
+    p.text('REKA / SYS-06', 64, 52, 20, 'mono', SWINK, role='brand')
+    p.text('MODULAR ARCHITECTURE', 410, 52, 20, 'mono', SWBLUE, role='metadata', maxw=400)
+    p.text('2026', 940, 52, 20, 'mono', SWINK, role='metadata')
+    p.text('FORM', 64, 145, 132, 'swiss', SWBLUE, maxw=860, tracking=-0.035)
+    p.text('FOLLOWS', 64, 260, 132, 'swiss', SWBLUE, maxw=860, tracking=-0.035)
+    p.text('ORDER.', 64, 375, 132, 'swiss', SWINK, maxw=860, tracking=-0.035)
+    p.photo(376, 515, 640, 795, .5, .5, border=SWINK)
+    for idx, line in enumerate(['REF // SS-01', 'GRID // 03x04', 'AXIS // ORTHO', 'SCALE // 1:1', 'MODE // SYSTEM']):
+        p.text(line, 64, 535 + idx * 44, 19, 'mono', SWINK, role='support', maxw=270)
+    p.circle(135, 1215, 58, fill=SWBLUE)
+    p.text('01', 102, 1192, 42, 'mono', SWPAPER, role='metadata')
+    p.footer(SWINK, 'INTERNATIONAL TYPOGRAPHIC SYSTEM')
+    p.save('Form follows order.')
+
+
+def swiss02():
+    p = Print('swiss-02', SWBLUE)
+    p.text('REKA / OPTICS', 64, 52, 20, 'mono', SWPAPER, role='brand')
+    p.text('CATALOG NO. 02', 780, 52, 20, 'mono', SWPAPER, role='metadata', maxw=236, align='right')
+    p.line([(64, 112), (1016, 112)], SWPAPER, 2)
+    p.text('PRECISION', 64, 142, 182, 'swiss', SWPAPER, maxw=952, tracking=-0.04)
+    p.photo(64, 385, 952, 600, .5, .5, border=SWPAPER)
+    p.text('CRAFT.', 64, 1025, 182, 'swiss', SWPAPER, maxw=640, tracking=-0.04)
+    p.line([(64, 1245), (1016, 1245)], SWPAPER, 1.5)
+    p.text('ANODIZED ALUMINUM / OPTICAL GLASS', 64, 1272, 21, 'mono', SWPAPER, role='support', maxw=640)
+    p.text('SS-02 / STUDY', 820, 1365, 18, 'mono', SWPAPER, role='metadata', maxw=196, align='right')
+    p.save('Precision craft.')
+
+
+def swiss03():
+    p = Print('swiss-03', SWINK)
+    p.photo(540, 0, 540, H, .5, .5)
+    p.rect(0, 0, 540, H, SWINK)
+    p.line([(540, 0), (540, H)], SWPAPER, 2)
+    p.text('REKA', 48, 52, 22, 'mono', SWPAPER, role='brand')
+    p.text('[ 03 / SYSTEM ]', 48, 130, 20, 'mono', '#8AB4FF', role='metadata')
+    for i, word in enumerate(['STRUC', 'TURE', 'AS', 'VOICE.']):
+        c = '#8AB4FF' if i == 3 else SWPAPER
+        p.text(word, 48, 250 + i * 145, 132, 'swiss', c, maxw=450, tracking=-0.035)
+    p.line([(48, 920), (492, 920)], '#494E58', 1.5)
+    p.text('MODULAR FACADE', 48, 950, 21, 'mono', SWPAPER, role='support', maxw=440)
+    p.text('47.3769° N / 8.5417° E', 48, 988, 19, 'mono', '#A7B0BF', role='metadata', maxw=440)
+    p.text('SS-03 / STUDY', 48, 1365, 18, 'mono', SWPAPER, role='metadata')
+    p.save('Structure as voice.')
+
+
+def swiss04():
+    p = Print('swiss-04', SWPAPER)
+    p.text('REKA / OBJECTS', 64, 52, 20, 'mono', SWINK, role='brand')
+    p.text('FORM / AUDIO / GRID', 660, 52, 20, 'mono', SWINK, role='metadata', maxw=356, align='right')
+    p.photo(64, 128, 952, 740, .5, .5, border=SWINK)
+    p.circle(930, 214, 58, fill=SWBLUE)
+    p.text('04', 900, 191, 38, 'mono', SWPAPER, role='metadata')
+    p.line([(64, 910), (1016, 910)], SWINK, 2)
+    p.text('DESIGNED', 64, 945, 168, 'swiss', SWINK, maxw=952, tracking=-0.04)
+    p.text('TO LAST.', 64, 1115, 168, 'swiss', SWBLUE, maxw=740, tracking=-0.04)
+    p.line([(64, 1325), (1016, 1325)], SWINK, 1.5)
+    p.footer(SWINK, 'INDUSTRIAL SPECIFICATION / 2026')
+    p.save('Designed to last.')
+
+
+def swiss05():
+    p = Print('swiss-05', SWINK)
+    p.photo(0, 0, W, H, .5, .5)
+    p.rect(0, 0, W, 330, SWINK)
+    p.rect(0, 1110, W, 330, SWBLUE)
+    p.text('REKA / ATRIUM', 64, 42, 20, 'mono', SWPAPER, role='brand')
+    p.text('OCULUS STUDY', 760, 42, 20, 'mono', '#8AB4FF', role='metadata', maxw=256, align='right')
+    p.text('CLARITY', 64, 102, 208, 'swiss', SWPAPER, maxw=952, tracking=-0.045)
+    p.text('IN MOTION.', 64, 1152, 132, 'swiss', SWPAPER, maxw=660, tracking=-0.035)
+    p.text('INDEX / F-05', 790, 1170, 20, 'mono', SWPAPER, role='metadata', maxw=226, align='right')
+    p.text('SCALE / 1:1', 790, 1205, 20, 'mono', SWPAPER, role='metadata', maxw=226, align='right')
+    p.line([(64, 1335), (1016, 1335)], SWPAPER, 1.5)
+    p.text('GEOMETRIC LIGHT & CONCRETE', 64, 1365, 20, 'mono', SWPAPER, role='metadata', maxw=520)
+    p.text('SS-05 / STUDY', 820, 1365, 18, 'mono', SWPAPER, role='metadata', maxw=196, align='right')
+    p.save('Clarity in motion.')
+
+
 WORKS = [
     ('bold-01', 'bold', 'BN—01', 'Ide berani. Arah baru.', 'Cinematic type / original pilot',
      'Headline dominan, foto fashion gelap, dan satu loop lime yang memegang arah.',
@@ -348,6 +898,7 @@ WORKS = [
     ('bold-05', 'bold', 'BN—05', 'Stay curious.', 'Street frame / typographic coda',
      'Foto jalan mengambil panggung atas. Pita lime dan dialog condensed–italic menutup komposisi, bukan headline seragam.',
      'Foto perempuan dewasa fiktif membawa kamera di jalan malam, loop lime di kiri, dan panel lime bawah bertuliskan STAY curious.', None, None, None),
+
     ('warm-01', 'warm', 'WE—01', 'Desain dengan maksud.', 'Paper collage / original pilot',
      'Kertas hangat, potongan foto proses, label headline hitam dan anotasi merah yang terasa dekat.',
      'Pilot asli Warm / Editorial: label DESAIN DENGAN MAKSUD, foto studio berlapis, kertas krem dan anotasi vermilion.',
@@ -364,6 +915,70 @@ WORKS = [
     ('warm-05', 'warm', 'WE—05', 'Detail punya arti.', 'Vermilion cover / material detail',
      'Sampul vermilion memperbesar satu detail sehari-hari. Condensed dan serif italic berbagi ruang dengan foto kursi bertekstur.',
      'Poster vermilion bertuliskan DETAIL punya arti., foto kursi kulit hitam dengan rangka krom di bawah cahaya sore, dan asterisk krem kecil.', None, None, None),
+
+    ('emerald-01', 'emerald', 'UE—01', 'Karakter.', 'Outline slab / emerald brush script',
+     'Foto street fashion beraksen emerald; headline slab-serif hollow di kaki bingkai dipadukan script kuas hijau di atasnya.',
+     'Poster gelap berfoto perempuan dewasa fiktif bertopi rajut dan syal emerald, tulisan outline KARAKTER dan script hijau.', None, None, None),
+    ('emerald-02', 'emerald', 'UE—02', 'Berani tampil.', 'Low-angle coat / stacked outline',
+     'Sudut pandang rendah memberi ruang bayangan di kiri bawah untuk dua baris slab outline dan catatan script emerald.',
+     'Poster street fashion berjaket puffer emerald dan tas hijau, tulisan outline BERANI TAMPIL dan script emerald di bawah.', None, None, None),
+    ('emerald-03', 'emerald', 'UE—03', 'Gaya tanpa batas.', 'Cap portrait / layered script overlap',
+     'Potret topi hijau bernuansa olive gelap; tiga baris headline outline bertumpuk dengan script hijau yang menempel di sudut akhir.',
+     'Potret gelap perempuan dewasa fiktif bertopi hijau, tulisan outline tiga baris GAYA TANPA BATAS dan script hijau Hadir.', None, None, None),
+    ('emerald-04', 'emerald', 'UE—04', 'Detail tegas.', 'Still life / top outline & bottom rule',
+     'Kacamata emerald pada handle pintu mobil mengambil pusat bingkai; headline outline di atas dan dua baris pernyataan di bawah.',
+     'Still life kacamata hijau di pintu mobil hitam, tulisan outline DETAIL TEGAS di atas dan subjudul hijau-putih di bawah.', None, None, None),
+    ('emerald-05', 'emerald', 'UE—05', 'Arah baru kota.', 'Interior detail / shadow-zone stack',
+     'Detail manset rajut dan kuku emerald di kemudi; tipografi outline mengisi area gelap di kiri tanpa menutup subjek.',
+     'Detail tangan berkuku dan sweater emerald memegang setir gelap, tulisan outline ARAH BARU KOTA dan script hijau Kendali.', None, None, None),
+
+    ('kinetic-01', 'kinetic', 'KR—01', 'Easy Run', 'Motion blur / marker baseline',
+     'Foto lari motion-blur hangat; poin catatan mikro di kiri atas, lalu headline marker ekspresif di kaki halaman.',
+     'Foto motion-blur pelari jalanan dengan catatan sudut kiri atas dan tulisan brush putih Easy Run di bawah.', None, None, None),
+    ('kinetic-02', 'kinetic', 'KR—02', 'Weekend Running Club', 'Charcoal grain / tilted pill tags',
+     'Latar charcoal bertekstur grain dengan topi putih kontras, tumpukan brush besar, tag sand/abu, dan strip jadwal miring.',
+     'Poster charcoal WEEKEND RUNNING CLUB dengan foto topi putih, label Your Pace kuning pasir, dan strip jadwal putih.', None, None, None),
+    ('kinetic-03', 'kinetic', 'KR—03', 'Social Run Coffee & Party', 'Group blur / solid-outline brush duo',
+     'Foto pelari jembatan bernuansa dingin; headline brush solid bertumpuk dengan kata ber-outline di tengah bingkai.',
+     'Foto motion-blur tiga pelari dengan tulisan brush SOCIAL RUN dan huruf outline COFFEE & PARTY di tengah.', None, None, None),
+    ('kinetic-04', 'kinetic', 'KR—04', 'Trail Run 5KM', 'Forest trail / top marker & echo',
+     'Pelari jalur hutan pinus berkabut; judul marker di kanopi atas ditemani gema outline 5KM dan jadwal rapat di kiri bawah.',
+     'Foto pelari di hutan pinus berkabut dengan judul Trail Run, outline 5KM, dan informasi jadwal di kiri bawah.', None, None, None),
+    ('kinetic-05', 'kinetic', 'KR—05', 'Run the Distance', 'Terracotta track / angled brush',
+     'Lintasan lari terakota bergaris putih; aturan jadwal di tajuk atas dan headline brush miring mengikuti diagonal jalur.',
+     'Foto lintasan lari merah terakota dengan dua pelari, garis jadwal putih di atas, dan tulisan miring Run the Distance.', None, None, None),
+
+    ('studio-01', 'studio', 'SA—01', 'Generate AI Product Shoots', 'Studio portrait / hybrid sans-serif',
+     'Potret studio rendah dengan objek keramik blush; tipografi grotesque rapat berpadu italic serif dan tombol pil krem.',
+     'Potret studio perempuan dewasa fiktif memegang objek keramik blush, teks putih Generate AI Product Shoots dan tombol pil krem.', None, None, None),
+    ('studio-02', 'studio', 'SA—02', 'Create Ads for Brands', 'Close-up beauty / bottom type stack',
+     'Close-up wajah bercahaya alami tanpa gangguan di atas; tiga baris raksasa sans rapat dan italic serif memenuhi bagian bawah.',
+     'Close-up potret wajah diterangi matahari dengan tulisan putih besar Create Ads for Brands di bagian bawah.', None, None, None),
+    ('studio-03', 'studio', 'SA—03', 'Craft Identity for Agencies', 'Cobalt sky / asymmetric right-led type',
+     'Sudut rendah langit kobalt dan botol terakota; headline putih kontras bersanding dengan serif italic dan pil aksi di kaki.',
+     'Potret sudut rendah di bawah langit biru memegang botol terakota dengan tulisan putih Identity for Agencies dan pil krem.', None, None, None),
+    ('studio-04', 'studio', 'SA—04', 'Brand System Hacks for Creators', 'Terracotta studio / left-stacked mix',
+     'Latar terakota hangat dan objek kompak espresso; empat baris tipografi sans-serif campuran menggantung di kiri-tengah.',
+     'Potret studio berlatar terakota memegang kompak espresso, teks putih Brand System Hacks for Creators.', None, None, None),
+    ('studio-05', 'studio', 'SA—05', 'Visual to launch a product', 'Worm-eye cobalt / top-bottom split',
+     'Perspektif ekstrem tapak sepatu di langit kobalt; dua kata raksasa mengapit subjek dari sisi atas dan bawah bingkai.',
+     'Foto sudut bawah sol sepatu di atas langit biru dengan tulisan putih besar Visual di atas dan product di bawah.', None, None, None),
+
+    ('swiss-01', 'swiss', 'SS—01', 'Form follows order.', 'Swiss grid / architectural module',
+     'Kertas alabaster dan garis modul tegas; tajuk biru kobalt, indeks monospasi di kolom kiri, dan foto tangga brutalist.',
+     'Poster grid Swiss putih abu-abu dengan judul biru FORM FOLLOWS ORDER., indeks monospasi, lencana 01 dan foto tangga beton.', None, None, None),
+    ('swiss-02', 'swiss', 'SS—02', 'Precision craft.', 'Cobalt field / optical catalog frame',
+     'Bidang biru kobalt penuh mengapit jendela objek optik aluminium dan prisma biru dengan tipografi geometris dan spek mono.',
+     'Poster biru kobalt bertuliskan PRECISION CRAFT. mengapit foto lensa aluminium dan prisma biru di tengah.', None, None, None),
+    ('swiss-03', 'swiss', 'SS—03', 'Structure as voice.', '50-50 diptych / vertical facade',
+     'Pembagian vertikal 50:50 hitam karbon melawan kisi fasad kaca; tipografi bertingkat di kiri dengan koordinat monospasi.',
+     'Poster diptych vertikal: panel kiri hitam bertuliskan STRUCTURE AS VOICE. dan sisi kanan foto kisi fasad modernis.', None, None, None),
+    ('swiss-04', 'swiss', 'SS—04', 'Designed to last.', 'Alabaster frame / circular index 04',
+     'Jendela foto studio headphone hitam di dalam garis halus, lencana bulat kobalt di sudut kanan atas, dan tipografi kokoh di bawah.',
+     'Poster alabaster dengan foto headphone hitam di atas, lencana kobalt 04, dan tulisan besar DESIGNED TO LAST. di bawah.', None, None, None),
+    ('swiss-05', 'swiss', 'SS—05', 'Clarity in motion.', 'Oculus triad / carbon-cobalt bands',
+     'Atrium beton spiral diapit pita atas hitam karbon dan pita bawah biru kobalt, menghubungkan arsitektur dengan katalog mono.',
+     'Poster atrium beton melingkar dengan pita hitam CLARITY di atas dan pita biru kobalt IN MOTION. di bawah.', None, None, None),
 ]
 
 
@@ -372,25 +987,49 @@ def write_manifest():
     for ident, family, code, title, layout, detail, alt, poster, photo, kind in WORKS:
         poster = poster or f'examples/landing-studies/posters/{ident}.jpg'
         photo = photo or f'examples/landing-studies/photos/{ident}.jpg'
-        works.append({'id': ident, 'family': family, 'code': code, 'title': title,
-                      'layout': layout, 'detail': detail, 'alt': alt, 'poster': poster, 'photo': photo,
-                      'kind': kind or 'LANDING_VISUAL_STUDY', 'approved': False,
-                      'photo_origin': 'AI-generated; fictional adults where present',
-                      'canvas': [W, H],
-                      'poster_sha256': hashlib.sha256((ROOT/poster).read_bytes()).hexdigest(),
-                      'photo_sha256': hashlib.sha256((ROOT/photo).read_bytes()).hexdigest()})
-    result = {'schema': 'sbs-landing-archive/1', 'version': '2.3.0',
-              'scope': '10 unapproved landing studies: two preserved runtime pilots plus eight explicitly requested photo-and-poster studies. Not an approved brand feed.',
-              'approval': False, 'writes_to_brand_vault': False, 'count': 10,
-              'families': {'bold': 5, 'warm': 5}, 'works': works}
-    (OUT/'manifest.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+        works.append({
+            'id': ident,
+            'family': family,
+            'code': code,
+            'title': title,
+            'layout': layout,
+            'detail': detail,
+            'alt': alt,
+            'poster': poster,
+            'photo': photo,
+            'kind': kind or 'LANDING_VISUAL_STUDY',
+            'approved': False,
+            'photo_origin': 'AI-generated; fictional adults where present',
+            'canvas': [W, H],
+            'poster_sha256': hashlib.sha256((ROOT / poster).read_bytes()).hexdigest(),
+            'photo_sha256': hashlib.sha256((ROOT / photo).read_bytes()).hexdigest(),
+        })
+    result = {
+        'schema': 'sbs-landing-archive/1',
+        'version': '2.5.0',
+        'scope': '30 unapproved landing studies across 6 visual families: two preserved runtime pilots plus twenty-eight explicitly requested photo-and-poster studies. Not an approved brand feed.',
+        'approval': False,
+        'writes_to_brand_vault': False,
+        'count': 30,
+        'families': {'bold': 5, 'warm': 5, 'emerald': 5, 'kinetic': 5, 'studio': 5, 'swiss': 5},
+        'works': works,
+    }
+    (OUT / 'manifest.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
 
 
 def main():
-    for fn in [bold02, bold03, bold04, bold05, warm02, warm03, warm04, warm05]:
+    builders = [
+        bold02, bold03, bold04, bold05,
+        warm02, warm03, warm04, warm05,
+        emerald01, emerald02, emerald03, emerald04, emerald05,
+        kinetic01, kinetic02, kinetic03, kinetic04, kinetic05,
+        studio01, studio02, studio03, studio04, studio05,
+        swiss01, swiss02, swiss03, swiss04, swiss05,
+    ]
+    for fn in builders:
         fn()
     write_manifest()
-    print('10-work manifest written. No runtime, calibration pilot, approval or brand-vault changes.')
+    print('30-work manifest written. No runtime, calibration pilot, approval or brand-vault changes.')
 
 
 if __name__ == '__main__':

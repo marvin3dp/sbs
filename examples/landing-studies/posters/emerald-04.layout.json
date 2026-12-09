@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "emerald-04",
+  "title": "Detail tegas.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#141613",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/emerald-04.jpg",
+  "photo_sha256": "caf994a003051bbc6ab6898733eaa4f649db9baaa6883864fe56b747126f83d5",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "@reka.studio",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 22,
+      "box": [
+        64,
+        52,
+        126.0,
+        18.0
+      ],
+      "fill": "#D9DDD4",
+      "contrast_samples": 36,
+      "sampled_contrast_p05": 12.941
+    },
+    {
+      "text": "MATERIAL STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 22,
+      "box": [
+        848.5,
+        52,
+        167.5,
+        16.0
+      ],
+      "fill": "#D9DDD4",
+      "contrast_samples": 54,
+      "sampled_contrast_p05": 9.237
+    },
+    {
+      "text": "EXPLORE MORE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        870.5,
+        1354,
+        145.5,
+        15.0
+      ],
+      "fill": "#ECEEE8",
+      "contrast_samples": 26,
+      "sampled_contrast_p05": 11.0
+    },
+    {
+      "text": "DETAIL TEGAS",
+      "role": "headline",
+      "font": "Arvo-Bold.ttf",
+      "font_size": 118,
+      "box": [
+        95.75,
+        165,
+        888.5,
+        92.0
+      ],
+      "fill": "#ECEEE8",
+      "contrast_samples": 4469,
+      "sampled_contrast_p05": 10.568
+    },
+    {
+      "text": "BUKAN SEKADAR AKSESORI",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 28,
+      "box": [
+        64,
+        1165,
+        373.939,
+        20.0
+      ],
+      "fill": "#1DA857",
+      "contrast_samples": 153,
+      "sampled_contrast_p05": 3.512
+    },
+    {
+      "text": "KARAKTER ADA DI DETAILNYA.",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 32,
+      "box": [
+        64,
+        1210,
+        429.0,
+        22.5
+      ],
+      "fill": "#ECEEE8",
+      "contrast_samples": 160,
+      "sampled_contrast_p05": 9.571
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

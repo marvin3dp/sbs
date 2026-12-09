@@ -1,0 +1,47 @@
+{
+  "id": "studio-ad",
+  "title": "Studio / Ad",
+  "reference": "fifth visual reference (sunlit D2C & creative-tech campaign)",
+  "family": "studio-ad",
+  "reference_palette_not_brand_default": {
+    "ink": "#241D1A",
+    "paper": "#F6F2EC",
+    "terracotta": "#B65336",
+    "cobalt": "#154794"
+  },
+  "typography": {
+    "display": "bundled:tight",
+    "serif": "bundled:serif",
+    "body": "bundled:tight",
+    "case": "tight-tracked bold grotesque mixed inline with crisp italic serif",
+    "cap_height_leading_ratio": [
+      0.96,
+      1.05
+    ],
+    "headline_coverage": "bold white editorial-commercial stack integrated into sunlit framing"
+  },
+  "photo": [
+    "sunlit editorial portraits and ultra-low-angle silhouettes",
+    "vivid cobalt sky, warm terracotta, and warm taupe backdrops",
+    "tactile sculptural product props without printed fake labels",
+    "worm's-eye dynamic motion perspective"
+  ],
+  "signature": [
+    "centered top micro-stacked studio signature",
+    "inline grotesque + italic serif typographic contrast",
+    "rounded cream bottom pill CTA"
+  ],
+  "layout_grammar": [
+    "centered hybrid grotesque + italic serif + cream pill CTA",
+    "extreme close-up portrait + lower-half giant stacked type",
+    "cobalt-sky low-angle asymmetric right-led headline",
+    "top-and-bottom split type framing worm's-eye action"
+  ],
+  "avoid": [
+    "harsh neon borders or noisy distress textures",
+    "opaque solid boxes blocking sunlit skin/fabric tones",
+    "loose wide letter-spacing on grotesque headlines",
+    "fake product UI screenshots inside photographs"
+  ],
+  "pilot_layout": "editorial-studio-ad"
+}

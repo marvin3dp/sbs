@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "swiss-02",
+  "title": "Precision craft.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#0B3B91",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/swiss-02.jpg",
+  "photo_sha256": "a089dfdafd590eecec24618ed5c14a3a469c3ffe60dee46b09bfab283e92172c",
+  "photos": [
+    {
+      "box": [
+        64,
+        385,
+        952,
+        600
+      ],
+      "source_crop": [
+        0.0,
+        189.3109,
+        1024.0,
+        645.3782
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA / OPTICS",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        52,
+        159.0,
+        19.0
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 68,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "CATALOG NO. 02",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        844.5,
+        52,
+        171.5,
+        15.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 74,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "PRECISION",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 182,
+      "box": [
+        64,
+        142,
+        836.166,
+        132.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 4588,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "CRAFT.",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 182,
+      "box": [
+        64,
+        1025,
+        569.428,
+        132.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 2538,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "ANODIZED ALUMINUM / OPTICAL GLASS",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 21,
+      "box": [
+        64,
+        1272,
+        424.0,
+        20.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 196,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "SS-02 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        873.0,
+        1365,
+        143.0,
+        17.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 30,
+      "sampled_contrast_p05": 8.661
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

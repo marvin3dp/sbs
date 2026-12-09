@@ -46,7 +46,7 @@
         19.0
       ],
       "fill": "#10110F",
-      "contrast_samples": 33,
+      "contrast_samples": 22,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -61,8 +61,8 @@
         14.5
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 49,
-      "sampled_contrast_p05": 13.536
+      "contrast_samples": 39,
+      "sampled_contrast_p05": 13.622
     },
     {
       "text": "2026",
@@ -76,8 +76,8 @@
         14.5
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 10,
-      "sampled_contrast_p05": 15.857
+      "contrast_samples": 12,
+      "sampled_contrast_p05": 16.008
     },
     {
       "text": "MAKE",
@@ -91,7 +91,7 @@
         136.0
       ],
       "fill": "#10110F",
-      "contrast_samples": 2593,
+      "contrast_samples": 2627,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -106,7 +106,7 @@
         139.0
       ],
       "fill": "#10110F",
-      "contrast_samples": 2210,
+      "contrast_samples": 2206,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -121,7 +121,7 @@
         139.0
       ],
       "fill": "#10110F",
-      "contrast_samples": 2584,
+      "contrast_samples": 2546,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -136,7 +136,7 @@
         84.0
       ],
       "fill": "#10110F",
-      "contrast_samples": 370,
+      "contrast_samples": 385,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -151,7 +151,7 @@
         64.0
       ],
       "fill": "#10110F",
-      "contrast_samples": 309,
+      "contrast_samples": 330,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -166,7 +166,7 @@
         13.5
       ],
       "fill": "#10110F",
-      "contrast_samples": 52,
+      "contrast_samples": 41,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -181,8 +181,8 @@
         13.0
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 28,
-      "sampled_contrast_p05": 8.902
+      "contrast_samples": 27,
+      "sampled_contrast_p05": 10.793
     }
   ],
   "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."

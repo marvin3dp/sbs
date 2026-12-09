@@ -1,0 +1,234 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "kinetic-02",
+  "title": "Weekend Running Club",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#161615",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/kinetic-02.jpg",
+  "photo_sha256": "c00a22cc7c72f742c1f27ab149e0e794c9c087085c7f90351c1aa86c8237edaf",
+  "photos": [
+    {
+      "box": [
+        360,
+        420,
+        720,
+        860
+      ],
+      "source_crop": [
+        83.3488,
+        0.0,
+        857.3023,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "COMMUNITY EVENT",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        52,
+        172.5,
+        14.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 45,
+      "sampled_contrast_p05": 14.736
+    },
+    {
+      "text": "FREE ENTRY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        450,
+        52,
+        112.0,
+        14.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 19,
+      "sampled_contrast_p05": 14.904
+    },
+    {
+      "text": "@REKA.RUNCLUB",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        857.0,
+        52,
+        159.0,
+        16.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 43,
+      "sampled_contrast_p05": 15.07
+    },
+    {
+      "text": "Run for",
+      "role": "support",
+      "font": "CaveatBrush-Regular.ttf",
+      "font_size": 30,
+      "box": [
+        645,
+        155,
+        80.0,
+        24.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 35,
+      "sampled_contrast_p05": 12.672
+    },
+    {
+      "text": "WEEKEND",
+      "role": "headline",
+      "font": "Knewave-Regular.ttf",
+      "font_size": 165,
+      "box": [
+        64,
+        195,
+        692.0,
+        146.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 4878,
+      "sampled_contrast_p05": 14.904
+    },
+    {
+      "text": "RUNNING",
+      "role": "headline",
+      "font": "Knewave-Regular.ttf",
+      "font_size": 165,
+      "box": [
+        64,
+        385,
+        700.0,
+        142.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 5047,
+      "sampled_contrast_p05": 12.031
+    },
+    {
+      "text": "Your Pace",
+      "role": "support",
+      "font": "CaveatBrush-Regular.ttf",
+      "font_size": 34,
+      "box": [
+        274,
+        548,
+        117.5,
+        25.0
+      ],
+      "fill": "#161615",
+      "contrast_samples": 73,
+      "sampled_contrast_p05": 11.87
+    },
+    {
+      "text": "CLUB",
+      "role": "headline",
+      "font": "Knewave-Regular.ttf",
+      "font_size": 175,
+      "box": [
+        64,
+        595,
+        420.0,
+        151.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 3115,
+      "sampled_contrast_p05": 12.834
+    },
+    {
+      "text": "SATURDAY 14",
+      "role": "support",
+      "font": "BarlowCondensed-Bold.ttf",
+      "font_size": 28,
+      "box": [
+        84,
+        1098,
+        129.0,
+        19.5
+      ],
+      "fill": "#161615",
+      "contrast_samples": 107,
+      "sampled_contrast_p05": 16.175
+    },
+    {
+      "text": "6 AM — 8 AM",
+      "role": "support",
+      "font": "BarlowCondensed-Bold.ttf",
+      "font_size": 28,
+      "box": [
+        84,
+        1158,
+        121.5,
+        19.5
+      ],
+      "fill": "#161615",
+      "contrast_samples": 85,
+      "sampled_contrast_p05": 16.175
+    },
+    {
+      "text": "CENTRAL TRACK LOOP",
+      "role": "support",
+      "font": "BarlowCondensed-Bold.ttf",
+      "font_size": 28,
+      "box": [
+        140,
+        1218,
+        220.0,
+        19.5
+      ],
+      "fill": "#161615",
+      "contrast_samples": 175,
+      "sampled_contrast_p05": 16.175
+    },
+    {
+      "text": "FIND YOUR PACE. FIND YOUR PEOPLE.",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        1370,
+        331.5,
+        14.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 56,
+      "sampled_contrast_p05": 14.904
+    },
+    {
+      "text": "KR-02 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        832,
+        1370,
+        116.5,
+        13.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 30,
+      "sampled_contrast_p05": 14.736
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

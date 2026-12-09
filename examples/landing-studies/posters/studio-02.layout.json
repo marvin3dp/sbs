@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "studio-02",
+  "title": "Create Ads for Brands",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#241D1A",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/studio-02.jpg",
+  "photo_sha256": "60ca6b26f39a139e93068d31359453d778d057dfc17b334397c28bbe928588f6",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        512.937,
+        46,
+        54.127,
+        14.5
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 25,
+      "sampled_contrast_p05": 1.722
+    },
+    {
+      "text": "CREATIVE",
+      "role": "metadata",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        491.613,
+        70,
+        96.773,
+        14.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 54,
+      "sampled_contrast_p05": 1.635
+    },
+    {
+      "text": "STUDIO",
+      "role": "metadata",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        503.584,
+        94,
+        72.831,
+        14.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 33,
+      "sampled_contrast_p05": 1.689
+    },
+    {
+      "text": "Create",
+      "role": "headline",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 218,
+      "box": [
+        226.473,
+        770,
+        627.055,
+        163.5
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 3947,
+      "sampled_contrast_p05": 5.739
+    },
+    {
+      "text": "Ads",
+      "role": "headline",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 224,
+      "box": [
+        345.005,
+        975,
+        389.991,
+        165.5
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 2668,
+      "sampled_contrast_p05": 6.817
+    },
+    {
+      "text": "for Brands",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 146,
+      "box": [
+        262.75,
+        1190,
+        554.5,
+        111.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 1163,
+      "sampled_contrast_p05": 9.834
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

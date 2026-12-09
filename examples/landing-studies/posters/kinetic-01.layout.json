@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "kinetic-01",
+  "title": "Easy Run",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#161615",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/kinetic-01.jpg",
+  "photo_sha256": "ce8bdfefb5968f973a5bcef968ec3d814c8b2d1ed4e164185c47573b6fa81ead",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "• SLOW PACE",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 22,
+      "box": [
+        180,
+        120,
+        140.364,
+        16.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 39,
+      "sampled_contrast_p05": 4.308
+    },
+    {
+      "text": "• STAY HEALTHY",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 22,
+      "box": [
+        180,
+        165,
+        176.902,
+        16.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 48,
+      "sampled_contrast_p05": 6.709
+    },
+    {
+      "text": "• BUILD ENDURANCE",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 22,
+      "box": [
+        180,
+        210,
+        221.128,
+        16.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 75,
+      "sampled_contrast_p05": 5.148
+    },
+    {
+      "text": "SATURDAY",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 26,
+      "box": [
+        64,
+        1020,
+        150.363,
+        18.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 34,
+      "sampled_contrast_p05": 10.525
+    },
+    {
+      "text": "Easy Run",
+      "role": "headline",
+      "font": "CaveatBrush-Regular.ttf",
+      "font_size": 206,
+      "box": [
+        64,
+        1068,
+        661.5,
+        184.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 2822,
+      "sampled_contrast_p05": 12.683
+    },
+    {
+      "text": "MEETING POINT:",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        1362,
+        146.0,
+        14.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 30,
+      "sampled_contrast_p05": 16.014
+    },
+    {
+      "text": "CENTRAL PARK LOOP · 06:30 AM",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        734.0,
+        1362,
+        282.0,
+        14.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 62,
+      "sampled_contrast_p05": 15.682
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

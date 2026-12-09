@@ -1,0 +1,47 @@
+{
+  "id": "kinetic-run",
+  "title": "Kinetic / Run",
+  "reference": "fourth visual reference (run club zine & motion)",
+  "family": "kinetic-run",
+  "reference_palette_not_brand_default": {
+    "ink": "#161615",
+    "paper": "#F4F2EC",
+    "track": "#BD391E",
+    "sand": "#E6D17A"
+  },
+  "typography": {
+    "display": "bundled:brush",
+    "marker": "bundled:marker",
+    "condensed": "bundled:condensed",
+    "case": "expressive brush headlines + solid/outline echo + crisp uppercase metadata",
+    "cap_height_leading_ratio": [
+      1.05,
+      1.15
+    ],
+    "headline_coverage": "athletic energy across open track, trail, or textured grain"
+  },
+  "photo": [
+    "intentional motion-blur street runners",
+    "matte charcoal grain and dramatic flat-lay gear",
+    "misty trail silhouettes and terracotta track geometry",
+    "long natural morning/dusk shadows"
+  ],
+  "signature": [
+    "thick brush script paired with hollow brush outline echo",
+    "tilted warm sand & dark label pills",
+    "staggered high-contrast white date/location schedule strips"
+  ],
+  "layout_grammar": [
+    "top micro-bullets + expressive bottom marker headline",
+    "textured charcoal poster + tilted brush stack + staggered strips",
+    "solid brush + hollow outline duo centered over motion",
+    "angled brush sweep across terracotta track lanes"
+  ],
+  "avoid": [
+    "sterile corporate gradients",
+    "stiff symmetrical SaaS boxes",
+    "tiny centered serif text",
+    "overly polished airbrushed stock fitness shots"
+  ],
+  "pilot_layout": "editorial-kinetic-run"
+}

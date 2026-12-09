@@ -46,8 +46,8 @@
         19.0
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 33,
-      "sampled_contrast_p05": 10.159
+      "contrast_samples": 22,
+      "sampled_contrast_p05": 16.94
     },
     {
       "text": "LOOK A LITTLE CLOSER",
@@ -61,8 +61,8 @@
         14.5
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 47,
-      "sampled_contrast_p05": 16.535
+      "contrast_samples": 39,
+      "sampled_contrast_p05": 16.396
     },
     {
       "text": "2026",
@@ -76,8 +76,8 @@
         14.5
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 10,
-      "sampled_contrast_p05": 17.362
+      "contrast_samples": 12,
+      "sampled_contrast_p05": 17.141
     },
     {
       "text": "STAY",
@@ -91,7 +91,7 @@
         189.5
       ],
       "fill": "#10110F",
-      "contrast_samples": 3475,
+      "contrast_samples": 3538,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -106,7 +106,7 @@
         146.0
       ],
       "fill": "#10110F",
-      "contrast_samples": 1505,
+      "contrast_samples": 1529,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -121,7 +121,7 @@
         15.0
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 123,
+      "contrast_samples": 69,
       "sampled_contrast_p05": 16.829
     },
     {
@@ -136,7 +136,7 @@
         13.0
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 35,
+      "contrast_samples": 19,
       "sampled_contrast_p05": 16.829
     }
   ],

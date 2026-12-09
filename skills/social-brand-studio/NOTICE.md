@@ -15,6 +15,13 @@ Downloaded from the Google Fonts repository on 2026-12-08. Full corresponding li
 | InstrumentSerif-Italic.ttf | Instrument Serif Italic / `bundled:serif` | https://github.com/google/fonts/tree/main/ofl/instrumentserif · `instrumentserif-OFL.txt` |
 | BarlowCondensed-Bold.ttf | Barlow Condensed / `bundled:condensed` | https://github.com/google/fonts/tree/main/ofl/barlowcondensed · `barlowcondensed-OFL.txt` |
 | Barlow-Regular.ttf | Barlow / `bundled:sans` | https://github.com/google/fonts/tree/main/ofl/barlow · `barlow-OFL.txt` |
+| Arvo-Bold.ttf | Arvo Bold / `bundled:slab` | https://github.com/google/fonts/tree/main/ofl/arvo · `arvo-OFL.txt` |
+| KaushanScript-Regular.ttf | Kaushan Script / `bundled:script` | https://github.com/google/fonts/tree/main/ofl/kaushanscript · `kaushanscript-OFL.txt` |
+| Knewave-Regular.ttf | Knewave / `bundled:brush` | https://github.com/google/fonts/tree/main/ofl/knewave · `knewave-OFL.txt` |
+| CaveatBrush-Regular.ttf | Caveat Brush / `bundled:marker` | https://github.com/google/fonts/tree/main/ofl/caveatbrush · `caveatbrush-OFL.txt` |
+| InterTight-Bold.ttf | Inter Tight Bold / `bundled:tight` | https://github.com/google/fonts/tree/main/ofl/intertight · `intertight-OFL.txt` |
+| SpaceGrotesk-Bold.ttf | Space Grotesk Bold / `bundled:swiss` | https://github.com/google/fonts/tree/main/ofl/spacegrotesk · `spacegrotesk-OFL.txt` |
+| SpaceMono-Bold.ttf | Space Mono Bold / `bundled:mono` | https://github.com/google/fonts/tree/main/ofl/spacemono · `spacemono-OFL.txt` |
 
 Font files remain under SIL Open Font License 1.1, not code MIT. Respect reserved font names and redistribution requirements. The compiled offline HTML includes the relevant full font notices in its CSS source. Custom font/logo/stock rights require separate review.
 

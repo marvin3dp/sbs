@@ -3,16 +3,26 @@
  'use strict';
  const L=window.SBSLocale,t=(key,params)=>L.t(key,params);
  const reduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const routeMeta={
+  'editorial-bold':{sig:'loop',name:'Bold / Neon'},
+  'warm-editorial':{sig:'underline',name:'Warm / Editorial'},
+  'urban-emerald':{sig:'underline',name:'Urban / Emerald'},
+  'kinetic-run':{sig:'underline',name:'Kinetic / Run'},
+  'studio-ad':{sig:'pill',name:'Studio / Ad'},
+  'swiss-system':{sig:'grid',name:'Swiss / System'}
+ };
+ const familyToRoute={bold:'editorial-bold',warm:'warm-editorial',emerald:'urban-emerald',kinetic:'kinetic-run',studio:'studio-ad',swiss:'swiss-system'};
  function useRoute(route){
+  const meta=routeMeta[route]||routeMeta['editorial-bold'];
   document.getElementById('f-route').value=route;
-  document.getElementById('f-signature').value=route==='warm-editorial'?'underline':'loop';
+  document.getElementById('f-signature').value=meta.sig;
   invalidateCandidate();setStep(1);
-  status('route.selected','',{name:route==='warm-editorial'?'Warm / Editorial':'Bold / Neon'});
+  status('route.selected','',{name:meta.name});
   document.getElementById('f-route').focus({preventScroll:true});
   document.getElementById('onboarding').scrollIntoView({behavior:reduced()?'auto':'smooth'});
  }
  document.querySelectorAll('[data-use-route]').forEach(button=>button.addEventListener('click',()=>useRoute(button.dataset.useRoute)));
- document.addEventListener('sbs:use-route',e=>{if(e.detail==='bold'||e.detail==='warm')useRoute(e.detail==='warm'?'warm-editorial':'editorial-bold');});
+ document.addEventListener('sbs:use-route',e=>{if(familyToRoute[e.detail])useRoute(familyToRoute[e.detail]);});
  const agents={all:{label:'CLAUDE CODE + CODEX + CURSOR',flags:'-a claude-code -a codex -a cursor'},'claude-code':{label:'CLAUDE CODE',flags:'-a claude-code'},codex:{label:'CODEX',flags:'-a codex'},cursor:{label:'CURSOR',flags:'-a cursor'}};
  let installStage='local',agentTarget='all',copyContext=0;
  const slash=String.fromCharCode(92),stages=new Set(['local','doctor','chat']);

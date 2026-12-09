@@ -46,8 +46,8 @@
         19.0
       ],
       "fill": "#EFEADB",
-      "contrast_samples": 33,
-      "sampled_contrast_p05": 16.565
+      "contrast_samples": 22,
+      "sampled_contrast_p05": 16.551
     },
     {
       "text": "PEOPLE BEFORE PIXELS",
@@ -61,8 +61,8 @@
         14.5
       ],
       "fill": "#EFEADB",
-      "contrast_samples": 55,
-      "sampled_contrast_p05": 15.078
+      "contrast_samples": 36,
+      "sampled_contrast_p05": 16.057
     },
     {
       "text": "2026",
@@ -76,7 +76,7 @@
         14.5
       ],
       "fill": "#EFEADB",
-      "contrast_samples": 10,
+      "contrast_samples": 12,
       "sampled_contrast_p05": 15.32
     },
     {
@@ -91,8 +91,8 @@
         169.0
       ],
       "fill": "#EFEADB",
-      "contrast_samples": 2311,
-      "sampled_contrast_p05": 16.709
+      "contrast_samples": 2307,
+      "sampled_contrast_p05": 16.674
     },
     {
       "text": "PUNYA",
@@ -106,8 +106,8 @@
         159.5
       ],
       "fill": "#EFEADB",
-      "contrast_samples": 3775,
-      "sampled_contrast_p05": 15.957
+      "contrast_samples": 3837,
+      "sampled_contrast_p05": 15.944
     },
     {
       "text": "CERITA.",
@@ -121,7 +121,7 @@
         139.0
       ],
       "fill": "#EFEADB",
-      "contrast_samples": 2905,
+      "contrast_samples": 2942,
       "sampled_contrast_p05": 16.38
     },
     {
@@ -136,7 +136,7 @@
         30.0
       ],
       "fill": "#EFEADB",
-      "contrast_samples": 343,
+      "contrast_samples": 317,
       "sampled_contrast_p05": 5.117
     },
     {
@@ -151,8 +151,8 @@
         88.5
       ],
       "fill": "#EFEADB",
-      "contrast_samples": 364,
-      "sampled_contrast_p05": 15.955
+      "contrast_samples": 396,
+      "sampled_contrast_p05": 15.904
     },
     {
       "text": "listening.",
@@ -166,8 +166,8 @@
         88.5
       ],
       "fill": "#EFEADB",
-      "contrast_samples": 413,
-      "sampled_contrast_p05": 16.332
+      "contrast_samples": 437,
+      "sampled_contrast_p05": 16.28
     },
     {
       "text": "GOOD WORK STARTS WITH PEOPLE.",
@@ -181,8 +181,8 @@
         14.5
       ],
       "fill": "#EFEADB",
-      "contrast_samples": 78,
-      "sampled_contrast_p05": 16.307
+      "contrast_samples": 71,
+      "sampled_contrast_p05": 16.38
     },
     {
       "text": "WE-02 / STUDY",
@@ -196,8 +196,8 @@
         13.0
       ],
       "fill": "#EFEADB",
-      "contrast_samples": 32,
-      "sampled_contrast_p05": 16.068
+      "contrast_samples": 23,
+      "sampled_contrast_p05": 16.28
     }
   ],
   "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."

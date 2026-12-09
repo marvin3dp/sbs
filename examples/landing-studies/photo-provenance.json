@@ -142,5 +142,365 @@
     "photo_sha256": "a401ada1179210f081c09e8e5e1d61eb26a97420dd590f4dd3d882a8958ac538",
     "new_photo": true,
     "approved": false
+  },
+  {
+    "id": "emerald-01",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "04ea84efee775c3d28b84c1f9173a23c054fc3422c27fbecf1875a8537951e73",
+    "included_photo": "examples/landing-studies/photos/emerald-01.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "e6b4c505c112493f05abf1840847130ed27d6007032083295634aab347578684",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "emerald-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "f2666bb00041e128bdeebeb94da62e262318a883d1f2e3974bb8df80d4dbfa3e",
+    "included_photo": "examples/landing-studies/photos/emerald-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "a2b0a6c599d3932a1f6478250a75efad22c7320294c539bec935f3cabfeda1fe",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "emerald-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "b34c528c5d806bee955de28da35a096404840254212a18ea2dd42baebc7f6ef2",
+    "included_photo": "examples/landing-studies/photos/emerald-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "8ae0c7bebe6690754e1793e117b9cb064372aa0920336bb10bfd8f2c080614cf",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "emerald-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "24786efe87f3ad9b044a5fdb8bae3067d52096ae0ffb2645485e703b6ce0caad",
+    "included_photo": "examples/landing-studies/photos/emerald-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "caf994a003051bbc6ab6898733eaa4f649db9baaa6883864fe56b747126f83d5",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "emerald-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "3596c1364fcfd066b7b08427443b78051738019ac24a08b16d4fef0fff08d64b",
+    "included_photo": "examples/landing-studies/photos/emerald-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "98400895696f8c2247a6ed27989dbad6dec6e3f522efde54e93c5a454f32022b",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "kinetic-01",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "5f37aa86b0998b5a67ad47061d53561673ef0b5b905125322eb72ddcf25c0179",
+    "included_photo": "examples/landing-studies/photos/kinetic-01.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "ce8bdfefb5968f973a5bcef968ec3d814c8b2d1ed4e164185c47573b6fa81ead",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "kinetic-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "e2311ede377a73ecce7696c0bbac2980aefe965367b4bfe61c21b43a349e5fe4",
+    "included_photo": "examples/landing-studies/photos/kinetic-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "c00a22cc7c72f742c1f27ab149e0e794c9c087085c7f90351c1aa86c8237edaf",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "kinetic-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "b8841cea137276033013b68eafc759a46bc8218c38542064e2a5074022db6d21",
+    "included_photo": "examples/landing-studies/photos/kinetic-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "d8e6576a0d8ac7347922817b6073183a9924568b4d2d7321bca9a0d1902482eb",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "kinetic-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "02546b73a2e5d03e3e748c355a4ade825829673151bc9e0caecc1b65ab1c1bd0",
+    "included_photo": "examples/landing-studies/photos/kinetic-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "6b6a79df114962e3a696586af4345bec90a3bc96c079ac17aa1bdb0afcc57bf6",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "kinetic-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "006ce56a6f6fca872721662ebe20b5ea7742831586bcfefb1626690859b37ff5",
+    "included_photo": "examples/landing-studies/photos/kinetic-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "4d02c6dc325b955789546515b93713be8031a51d3848d6fbcbc2fa3d4274ff98",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "studio-01",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "19f8d5fb30526674df68c887c2c65b073050fa49f30baeb226a97ead7255e84d",
+    "included_photo": "examples/landing-studies/photos/studio-01.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "2fce89174ff1bd8980eb711af90c9cccc5236db75d7df18e931deb41e37e0df3",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "studio-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "4c4bf0622ed6fccd2d8b2ab658a80a6ee0881c9bc755ecb361f7bc19e16b84a9",
+    "included_photo": "examples/landing-studies/photos/studio-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "60ca6b26f39a139e93068d31359453d778d057dfc17b334397c28bbe928588f6",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "studio-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "907ee47341a48be473abc12c06e20813271818fb10fb6f3ba52c413cff76d3af",
+    "included_photo": "examples/landing-studies/photos/studio-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "072a3ac904e765a03e10fafc98357c88f064365ef51ebf8dc1d29805e1838166",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "studio-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "7483640a5552ea0ff5717642d7cc42605e4a128b9b1345b090371fe3d1be66ce",
+    "included_photo": "examples/landing-studies/photos/studio-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "9dc1050f072a6dea404c2d37cdb9e1f22d7ac3314ff84f384de6441a63a22704",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "studio-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "c4108cdffff9d0e6473cc3a0db42cb794caba79382255a570ece42868a88d5cf",
+    "included_photo": "examples/landing-studies/photos/studio-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "07f4f168b60545ecbd0e6bc35dd5a21fb078918f4213531ea9b741ee1e708414",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "swiss-01",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "fa72c633a0e3801d28f676e6fdea29d0afc0238b16d3e2c6c89fb1ec4e7ae272",
+    "included_photo": "examples/landing-studies/photos/swiss-01.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "090c27750a8160e0a154b5a6bb4937a01478aca52b92d94d54fdf9767830fc05",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "swiss-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "40bb7675702b3d87f064ff9a773f077ee834bc89bf288918418bde26a9d0b517",
+    "included_photo": "examples/landing-studies/photos/swiss-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "a089dfdafd590eecec24618ed5c14a3a469c3ffe60dee46b09bfab283e92172c",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "swiss-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "fa61eb1fca7f91ea144de302a80c611c52339ca0e979553ae4931075cec03d02",
+    "included_photo": "examples/landing-studies/photos/swiss-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "684df368528ef149522a035ff9174c7ed7823432a5a35e6e99b07bf91365bc8d",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "swiss-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "2a21a0a30b61d0d437722d60ed8c6fafbf1c1949bef564d45a8aad206ee51476",
+    "included_photo": "examples/landing-studies/photos/swiss-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "e157056027f5018a86777e3e59228c3c6002513dec2956ea3d56aae4c129dc97",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "swiss-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "9d96f10e6a8e1f8ab1e91949830cf969aba151b08ec2a1cc354b2df5ec67a2be",
+    "included_photo": "examples/landing-studies/photos/swiss-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "38c035e505684ec3586faca93544aa560cca3af79ffd94e1cc8ed1c55171344f",
+    "new_photo": true,
+    "approved": false
   }
 ]

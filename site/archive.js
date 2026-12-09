@@ -1,4 +1,4 @@
-// SBS Studio Index + 10-work Study Room. Original native UI, no autoplay/network/storage.
+// SBS Studio Index + 30-work Study Room. Original native UI, no autoplay/network/storage.
 (()=>{
  'use strict';
  const $=id=>document.getElementById(id);
@@ -7,7 +7,9 @@
  const works=JSON.parse($('archiveData').textContent).map(w=>({...w,...L.artwork(w.id)}));
  const studies=JSON.parse($('studyData').textContent);
  const reduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
- const names={bold:'Bold / Neon',warm:'Warm / Editorial'};
+ const names={bold:'Bold / Neon',warm:'Warm / Editorial',emerald:'Urban / Emerald',kinetic:'Kinetic / Run',studio:'Studio / Ad',swiss:'Swiss / System'};
+ const familyLetters={bold:'A',warm:'B',emerald:'C',kinetic:'D',studio:'E',swiss:'F'};
+ const zoomLabelKeys={bold:'page.123',warm:'page.126',emerald:'page.139',kinetic:'page.148',studio:'page.157',swiss:'page.166'};
  const familyWorks=family=>works.filter(w=>w.family===family);
  const position=id=>works.findIndex(w=>w.id===id);
  const normalize=value=>position(value)>=0?value:(familyWorks(value)[0]||works[0]).id;
@@ -26,7 +28,7 @@
   document.querySelectorAll('[data-study] .study-print-list').forEach(ol=>ol.setAttribute('aria-label',t('archive.register.aria',{name:names[ol.closest('[data-study]').dataset.study]})));
   document.querySelectorAll('[data-photo]').forEach(img=>{const w=byId(img.dataset.photo),decorative=img.alt==='';paintImage(img,w);img.alt=decorative?'':w.alt;});
   document.querySelectorAll('[data-deck-pick],[data-dialog-pick]').forEach(b=>{const w=byId(b.dataset.deckPick||b.dataset.dialogPick);b.setAttribute('aria-label',t('archive.show',{code:w.code,title:w.title}));});
-  document.querySelectorAll('[data-zoom]').forEach(b=>{const w=byId(b.dataset.zoom);b.setAttribute('aria-label',b.dataset.zoom==='bold'?t('page.123'):b.dataset.zoom==='warm'?t('page.126'):t('archive.enlarge',{code:w.code,title:w.title}));});
+  document.querySelectorAll('[data-zoom]').forEach(b=>{const w=byId(b.dataset.zoom),key=zoomLabelKeys[b.dataset.zoom];b.setAttribute('aria-label',key?t(key):t('archive.enlarge',{code:w.code,title:w.title}));});
  }
  refreshImagesAndLabels();
 
@@ -81,7 +83,7 @@
 
  // All ten works share one embedded image table. Rear cards never blend the two families.
  const deck=$('workDeck'),hero=$('heroArchive');let active=0;
- const remembered={bold:0,warm:5};
+ const remembered={bold:0,warm:5,emerald:10,kinetic:15,studio:20,swiss:25};
  function setPickers(attribute,work){
   document.querySelectorAll('['+attribute+']').forEach(button=>{
    const w=byId(button.getAttribute(attribute)),selected=w.id===work.id;
@@ -102,7 +104,7 @@
   $('deckCount').textContent=pad(active+1)+' / '+pad(works.length);
   $('deckTitle').textContent=names[work.family].toUpperCase();
   $('deckDetail').textContent=work.code+' / '+work.title;
-  $('deckFamilyCount').textContent=t('archive.family.count',{family:work.family==='bold'?'A':'B',index:pad(local+1)});
+  $('deckFamilyCount').textContent=t('archive.family.count',{family:familyLetters[work.family],index:pad(local+1)});
   document.querySelectorAll('[data-deck-family]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.deckFamily===work.family)));
   setPickers('data-deck-pick',work);
   if(animate&&!reduced()){
@@ -150,7 +152,7 @@
  swipe(deck,delta=>show(active+delta));
 
  const dialog=$('artDialog'),dialogImg=$('dialogImage');let gallery=0,dialogFamily='bold';
- const galleryRemembered={bold:0,warm:5};modalBehavior(dialog);
+ const galleryRemembered={bold:0,warm:5,emerald:10,kinetic:15,studio:20,swiss:25};modalBehavior(dialog);
  function renderGallery(index,loadImage=false){
   gallery=(index+works.length)%works.length;const work=works[gallery];dialogFamily=work.family;galleryRemembered[work.family]=gallery;
   dialog.dataset.family=work.family;dialog.dataset.work=work.id;
@@ -161,12 +163,12 @@
   $('dialogDescription').textContent=work.detail;
   $('dialogWorkCode').textContent=work.code+' / '+t(work.kind==='RUNTIME_STYLE_PILOT'?'archive.pilot':'archive.study');
   $('dialogWorkCount').textContent=pad(gallery+1)+' / '+pad(works.length);
-  $('dialogRailLabel').textContent=t('archive.rail',{family:work.family==='bold'?'A':'B',name:names[work.family].toUpperCase()});
+  $('dialogRailLabel').textContent=t('archive.rail',{family:familyLetters[work.family],name:names[work.family].toUpperCase()});
   $('dialogStatus').textContent=t(work.kind==='RUNTIME_STYLE_PILOT'?'archive.status.pilot':'archive.status.study');
   const palette=$('dialogPalette');palette.replaceChildren();
   studies[work.family].swatches.forEach(s=>{const li=document.createElement('li'),chip=document.createElement('i'),name=document.createElement('span'),hex=document.createElement('code');chip.style.setProperty('--swatch',s.hex);name.textContent=t('palette.'+s.label);hex.textContent=s.hex;li.append(chip,name,hex);palette.append(li);});
   if(loadImage||dialog.open||L.mode==='portable')paintImage(dialogImg,work,true);dialogImg.alt=work.alt;
-  document.querySelectorAll('[data-gallery-family]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.galleryFamily===work.family)));
+  const familySelect=$('dialogFamilySelect');if(familySelect)familySelect.value=work.family;
   setPickers('data-dialog-pick',work);
  }
  function openArt(id){
@@ -178,12 +180,13 @@
  $('closeDialog').addEventListener('click',()=>closeModal(dialog));
  $('dialogPrev').addEventListener('click',()=>renderGallery(gallery-1));
  $('dialogNext').addEventListener('click',()=>renderGallery(gallery+1));
- document.querySelectorAll('[data-gallery-family]').forEach(b=>b.addEventListener('click',()=>renderGallery(galleryRemembered[b.dataset.galleryFamily])));
+ const familySelect=$('dialogFamilySelect');
+ if(familySelect)familySelect.addEventListener('change',()=>renderGallery(galleryRemembered[familySelect.value]));
  document.querySelectorAll('[data-dialog-pick]').forEach(b=>b.addEventListener('click',()=>renderGallery(position(b.dataset.dialogPick))));
  dialog.addEventListener('keydown',e=>{
   if(e.altKey||e.ctrlKey||e.metaKey)return;
   if(pickerKeys(e,'data-dialog-pick',renderGallery))return;
-  if(e.target.closest('[data-gallery-family]'))return;
+  if(e.target.closest('[data-gallery-family-select]'))return;
   if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){
    e.preventDefault();renderGallery(e.key==='Home'?0:e.key==='End'?works.length-1:gallery+(e.key==='ArrowRight'?1:-1));
   }

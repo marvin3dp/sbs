@@ -79,9 +79,13 @@ Grid preview runtime menempatkan `p01` di kiri atas secara urutan desain. Feed n
 - `list-card`: heading dan maksimal empat item/kartu.
 - `editorial-bold-photo`: foto penuh, type uppercase rapat, gestur besar mengikuti brand.
 - `editorial-warm-collage`: foto berlapis, paper, label besar; annotation dan detail crop opsional yang direncanakan.
+- `editorial-urban-emerald`: foto street low-key beraksen selektif, headline slab dominan, script aksen, dan footer garis tipis.
+- `editorial-kinetic-run`: foto motion/trail/track, headline brush ekspresif, tag aksen, dan strip jadwal atletik.
+- `editorial-studio-ad`: foto studio/outdoor bersih, tipografi grotesque rapat berpadu italic serif, dan pil aksi membulat.
+- `editorial-swiss-grid`: kertas/kobalt/karbon dengan modul garis tegas, display geometris, dan katalog monospasi.
 - `editorial-type`: headline sangat besar + kontras italic serif.
 
-Tiga grammar editorial hanya mendukung portrait 3:4/4:5. `detail_crop` adalah koordinat relatif 0..1, bukan crop piksel hardcoded untuk semua foto. Annotation adalah copy yang perlu disetujui, bukan slogan dekoratif bawaan.
+Tujuh grammar editorial hanya mendukung portrait 3:4/4:5. `detail_crop` adalah koordinat relatif 0..1, bukan crop piksel hardcoded untuk semua foto. Annotation adalah copy yang perlu disetujui, bukan slogan dekoratif bawaan.
 
 Ukuran teks tidak boleh turun di bawah batas renderer untuk memaksa copy panjang. Explicit line breaks dipertahankan; teks tanpa line break boleh di-wrap tanpa mengubah kata. Bawa desain custom (collage kompleks, torn-paper, photo retouch, multi-asset mockup) ke compositor tambahan yang tersedia; runtime tidak mengklaim semua gaya referensi sudah diprogram.
 

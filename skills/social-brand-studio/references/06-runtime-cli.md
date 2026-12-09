@@ -48,7 +48,7 @@ Untuk versi persis yang diuji, gunakan `requirements-lock.txt`; versi binary whe
 
 `brand-candidate.json` adalah profile saja, bukan hasil wrapper dari `brand show`. `memory.consent=true` harus berdasarkan izin, bukan demi melewati validator. `--by`/`--evidence` adalah catatan audit; command tidak mengautentikasi siapa manusia yang menjawab.
 
-Font bawaan: `bundled:impact` (Anton), `bundled:ui` (Geist), `bundled:serif` (Instrument Serif Italic), serta token lama `bundled:condensed`/`bundled:sans` (Barlow). Font custom: impor `--kind font`, lalu pakai `asset:<asset-id>`. Untuk logo, impor `--kind logo`, masukkan asset ID ke `visual.logo_asset`, update/approve profile. Runtime menerima raster PNG/JPEG/WEBP dan font TTF/OTF; rasterisasi logo SVG dengan tool tepercaya bila perlu.
+Font bawaan: `bundled:impact` (Anton), `bundled:ui` (Geist), `bundled:serif` (Instrument Serif Italic), `bundled:slab` (Arvo Bold), `bundled:script` (Kaushan Script), `bundled:brush` (Knewave), `bundled:marker` (Caveat Brush), `bundled:tight` (Inter Tight Bold), `bundled:swiss` (Space Grotesk Bold), `bundled:mono` (Space Mono Bold), serta token lama `bundled:condensed`/`bundled:sans` (Barlow). Font custom: impor `--kind font`, lalu pakai `asset:<asset-id>`. Untuk logo, impor `--kind logo`, masukkan asset ID ke `visual.logo_asset`, update/approve profile. Runtime menerima raster PNG/JPEG/WEBP dan font TTF/OTF; rasterisasi logo SVG dengan tool tepercaya bila perlu.
 
 ## Job, direction, copy, approvals
 

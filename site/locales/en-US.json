@@ -5,7 +5,7 @@
     "description": "Build distinctive social content with Social Brand Studio: a portable Agent Skill for brand discovery, art direction, real compositions, and approval-led production.",
     "social_title": "Brand first. Always. — Social Brand Studio",
     "social_description": "One creative workflow. Distinct brands. Bring questions, art direction, composition, and review to your agent.",
-    "image_alt": "Social Brand Studio: Brand first. Always. Three fictional concept posters show two distinct visual families."
+    "image_alt": "Social Brand Studio: Brand first. Always. Three fictional concept posters show distinct visual families."
   },
   "messages": {
     "page.001": "Skip to content",
@@ -19,9 +19,9 @@
     "page.009": "EXPLORE THE STUDIO",
     "page.010": "ONE SKILL.<br> <strong>YOUR AGENT.</strong>",
     "page.011": "01 / THE VISUAL LANGUAGE",
-    "page.012": "TWO FAMILIES. TEN CONCEPTS.",
-    "page.013": "TWO WORLDS.<br> <em>Your own rules.</em>",
-    "page.014": "A different mood calls for a different composition.<br> These two visual families stay distinct—so your brand does, too.",
+    "page.012": "SIX FAMILIES. THIRTY CONCEPTS.",
+    "page.013": "SIX WORLDS.<br> <em>Your own rules.</em>",
+    "page.014": "A different mood calls for a different composition.<br> These six visual families stay distinct—so your brand does, too.",
     "page.015": "<span>A / BOLD—NEON</span><span>05 CONCEPT STUDIES</span>",
     "page.016": "BOLD.",
     "page.017": "Make a<br> clear impression.",
@@ -38,8 +38,8 @@
     "page.028": "PAPER / PEOPLE / PURPOSE",
     "page.029": "TACTILE. OBSERVANT. DELIBERATELY LAYERED.",
     "page.030": "Warm paper, close-up moments, and vermilion notes. An editorial approach that leaves space for the people and materials in the frame.",
-    "page.031": "<strong>Examples of range, not a ready-made identity.</strong> Ten concepts for the fictional REKA brand, with AI-generated photography. Artwork retains its original copy. For your brand, start with one real pilot and review it before a series. Choosing a direction here never selects your colors, saves a profile, or grants approval.",
-    "page.032": "10 CONCEPT STUDIES<br> 1080 × 1440 / 3:4",
+    "page.031": "<strong>Examples of range, not a ready-made identity.</strong> Thirty concepts across six visual families for the fictional REKA brand, with AI-generated photography. Artwork retains its original copy. For your brand, start with one real pilot and review it before a series. Choosing a direction here never selects your colors, saves a profile, or grants approval.",
+    "page.032": "30 CONCEPT STUDIES<br> 1080 × 1440 / 3:4",
     "page.033": "02 / THE CREATIVE PROCESS",
     "page.034": "DECISIONS BEFORE AUTOMATION.",
     "page.035": "A PROCESS.<br> NOT A GUESS.<em>Make it deliberate.</em>",
@@ -116,7 +116,7 @@
     "page.106": "The website loads its own static assets through GitHub Pages; the offline HTML embeds them. Your agent and image provider have their own data policies. Saving a brand profile through an agent requires your consent.",
     "page.107": "Commands are prepared for you to copy, not executed. This page does not import a candidate, call an image provider, message an agent, or publish a post.",
     "page.108": "What should I check before using the work?",
-    "page.109": "The ten REKA works are concept studies with AI-generated photography and fictional adults—not client work or an approved campaign. Review asset rights, claims, cost, and the actual output for your own project.",
+    "page.109": "The thirty REKA works are concept studies with AI-generated photography and fictional adults—not client work or an approved campaign. Review asset rights, claims, cost, and the actual output for your own project.",
     "page.110": "Technical QA is not design approval. There is no auto-publishing, built-in raster OCR, native Figma/PSD output, or promise of identical results across agents. Motion respects reduced-motion preferences; clipboard actions include manual-copy fallbacks.",
     "page.111": "Code is MIT-licensed; each font retains its OFL license. Read the <a href=\"https://github.com/marvin3dp/sbs/blob/main/NOTICE.md\" target=\"_blank\" rel=\"noopener noreferrer\">licenses and provenance</a>, explore the <a href=\"https://github.com/marvin3dp/sbs/blob/main/docs/DESIGN-DIRECTION.md\" target=\"_blank\" rel=\"noopener noreferrer\">design notes</a>, or <a href=\"https://github.com/marvin3dp/sbs/issues\" target=\"_blank\" rel=\"noopener noreferrer\">report an issue</a>.",
     "page.112": "LESS GUESSWORK. MORE CHARACTER.",
@@ -151,8 +151,8 @@
     "nav.009": "ESC / CLOSE",
     "nav.010": "FIVE STOPS. ONE CREATIVE WORKFLOW.",
     "nav.011": "<span>START</span> <span>WITH</span> <em>intent.</em>",
-    "nav.012": "02 VISUAL FAMILIES / 10 CONCEPTS",
-    "nav.013": "<strong>The visuals</strong><small>Ten concepts. Two distinct visual families.</small>",
+    "nav.012": "06 VISUAL FAMILIES / 30 CONCEPTS",
+    "nav.013": "<strong>The visuals</strong><small>Thirty concepts. Six distinct visual families.</small>",
     "nav.014": "<strong>The process</strong><small>Ask. Direct. Make. Review.</small>",
     "nav.015": "<strong>Your brand</strong><small>Your identity—not your agent’s assumptions.</small>",
     "nav.016": "<strong>Your agent</strong><small>Keep the workflow. Choose your workspace.</small>",
@@ -167,7 +167,7 @@
     "nav.025": "SBS, back to top",
     "nav.026": "Close the studio index",
     "nav.027": "Studio index",
-    "hero.001": "<span>THE CONCEPT ARCHIVE</span><span>10 WORKS / 02 FAMILIES</span>",
+    "hero.001": "<span>THE CONCEPT ARCHIVE</span><span>30 WORKS / 06 FAMILIES</span>",
     "hero.002": "<span>BUILT TO<br> BE DISTINCT.</span>",
     "hero.003": "FIVE STUDIES.<br> ONE POINT OF VIEW.",
     "hero.004": "BN—01 / Bold ideas. A new direction.",
@@ -175,8 +175,8 @@
     "hero.006": "<span>B / WARM—EDITORIAL</span><small>05</small>",
     "hero.007": "FAMILY A / 01 OF 05",
     "hero.008": "Swipe, use the arrows, or open a work.",
-    "hero.009": "Ten concept studies for the fictional REKA brand",
-    "hero.010": "1 of 10: Bold / Neon — Bold ideas. A new direction.",
+    "hero.009": "Thirty concept studies for the fictional REKA brand",
+    "hero.010": "1 of 30: Bold / Neon — Bold ideas. A new direction.",
     "hero.011": "Enlarge the current work",
     "hero.012": "Previous work",
     "hero.013": "Next work",
@@ -196,7 +196,7 @@
     "room.012": "STATUS",
     "room.013": "CONCEPT PILOT / FICTIONAL BRAND",
     "room.014": "PALETTE / THIS VISUAL FAMILY",
-    "room.015": "REKA is fictional. Photography is AI-generated; all adults are synthetic. These ten concepts show a visual range, not client work or an approved campaign. Artwork retains its original copy. Browsing never changes your brand profile.",
+    "room.015": "REKA is fictional. Photography is AI-generated; all adults are synthetic. These thirty concepts show six visual grammars, not client work or an approved campaign. Artwork retains its original copy. Browsing never changes your brand profile.",
     "room.016": "A conversation starter. Your colors and permissions stay yours.",
     "room.017": "Visual family in the study room",
     "room.018": "Close the work preview",
@@ -247,8 +247,8 @@
     "form.042": "Photography to avoid <small>Optional</small>",
     "form.043": "Layout boundaries <small>Optional</small>",
     "form.044": "<span class=\"desk-mini\">TYPE TOOLS / OFL</span><span class=\"desk-type-display\">Aa.</span>",
-    "form.045": "<span class=\"desk-type-serif\">Ideas with<br> character.</span><span class=\"desk-type-label\">Anton / Instrument Serif / Geist</span>",
-    "form.046": "I agree to use the three bundled OFL fonts as candidates. My logo or custom fonts will be reviewed and imported separately with my agent.",
+    "form.045": "<span class=\"desk-type-serif\">Ideas with<br> character.</span><span class=\"desk-type-label\">12 Bundled OFL Fonts (Anton / Arvo / Knewave / Inter Tight / Space Grotesk)</span>",
+    "form.046": "I agree to use the bundled OFL fonts as candidates. My logo or custom fonts will be reviewed and imported separately with my agent.",
     "form.047": "Give the brand a voice—and boundaries.",
     "form.048": "Define how the brand speaks and what your agent may do. Permission to store the profile remains your choice.",
     "form.049": "Voice traits",
@@ -452,11 +452,61 @@
     "question.j08": "Are there prices, offers, dates, testimonials, statistics, or claims to include? What are the sources?",
     "question.j09": "Is there a publishing schedule or deadline? Which time zone applies?",
     "question.r01": "Are the brand and brief summaries correct? Which choices are campaign-specific, and which may become brand rules?",
-    "question.r02": "Which visual direction should we use—A, B, or separate profiles?",
+    "question.r02": "Which visual direction should we use—Bold, Warm, Urban, Kinetic, Studio, Swiss, or separate profiles?",
     "question.r03": "Are the headline, spelling, facts, CTA, caption, and alt text approved?",
     "question.r04": "After viewing one actual pilot per profile, do its typography, crop, density, gestures, and rhythm match the intended direction? May a batch proceed for this profile?",
     "question.r05": "Do the actual visuals and feed preview meet the brief?",
-    "publication.download": "Download offline HTML"
+    "publication.download": "Download offline HTML",
+    "hero.016": "<span>C / URBAN—EMERALD</span><small>05</small>",
+    "hero.017": "<span>D / KINETIC—RUN</span><small>05</small>",
+    "hero.018": "<span>E / STUDIO—AD</span><small>05</small>",
+    "hero.019": "<span>F / SWISS—SYSTEM</span><small>05</small>",
+    "page.133": "<span>C / URBAN—EMERALD</span><span>05 CONCEPT STUDIES</span>",
+    "page.134": "URBAN.",
+    "page.135": "Selective<br> street focus.",
+    "page.136": "SLAB / SCRIPT / SHADOW",
+    "page.137": "CHISELED. SELECTIVE. STREET-LEVEL.",
+    "page.138": "Hollow slab outlines, desaturated olive-charcoal street shadows, and selective emerald brush script that slices cleanly across the frame.",
+    "page.139": "Explore the five Urban / Emerald concepts",
+    "page.140": "Urban / Emerald concept: desaturated urban photography, hollow slab headlines, and emerald brush script.",
+    "page.141": "Urban / Emerald palette tokens",
+    "page.142": "<span>D / KINETIC—RUN</span><span>05 CONCEPT STUDIES</span>",
+    "page.143": "PACE.",
+    "page.144": "Built in<br> full stride.",
+    "page.145": "MOTION / TRACK / ZINE",
+    "page.146": "RESTLESS. TACTILE. IN MOTION.",
+    "page.147": "Hand-brushed headlines with hollow outlines, intentional motion blur, terracotta track lanes, and staggered run-club schedule strips.",
+    "page.148": "Explore the five Kinetic / Run concepts",
+    "page.149": "Kinetic / Run concept: terracotta running track geometry, angled chalk brush headline, and schedule badge.",
+    "page.150": "Kinetic / Run palette tokens",
+    "page.151": "<span>E / STUDIO—AD</span><span>05 CONCEPT STUDIES</span>",
+    "page.152": "CAMPAIGN.",
+    "page.153": "Sunlit<br> commercial craft.",
+    "page.154": "GROTESK / SERIF / PILL",
+    "page.155": "SUNLIT. TIGHT. CONVERSION-READY.",
+    "page.156": "Tight-tracked grotesque paired inline with crisp italic serif, bold sunlit photography, and a clean cream pill call-to-action.",
+    "page.157": "Explore the five Studio / Ad concepts",
+    "page.158": "Studio / Ad concept: sunlit editorial portrait with tight grotesque and italic serif typography and a cream pill CTA.",
+    "page.159": "Studio / Ad palette tokens",
+    "page.160": "<span>F / SWISS—SYSTEM</span><span>05 CONCEPT STUDIES</span>",
+    "page.161": "GRID.",
+    "page.162": "Measured<br> module first.",
+    "page.163": "ALABASTER / COBALT / MONO",
+    "page.164": "MODULAR. TABULAR. ORTHOGONAL.",
+    "page.165": "Hairline modular grids, brutalist geometry, cobalt blue fields, and tabular monospace telemetry calibrated down to the pixel.",
+    "page.166": "Explore the five Swiss / System concepts",
+    "page.167": "Swiss / System concept: full-bleed cobalt blue poster with Precision Craft grotesk typography and anodized aluminum lenses.",
+    "page.168": "Swiss / System palette tokens",
+    "form.130": "Urban emerald",
+    "form.131": "Kinetic run",
+    "form.132": "Studio ad",
+    "form.133": "Swiss system",
+    "form.134": "Pill CTA",
+    "form.135": "Grid crosshair",
+    "palette.EMERALD": "EMERALD",
+    "palette.TRACK": "TERRACOTTA",
+    "palette.TERRACOTTA": "TERRACOTTA",
+    "palette.COBALT": "COBALT"
   },
   "artworks": {
     "bold-01": {
@@ -518,6 +568,126 @@
       "layout": "Material detail / editorial cover",
       "detail": "A vermilion cover pairs condensed and italic type with a material-detail window. The chair’s leather and chrome supply the contrast.",
       "alt": "Vermilion REKA concept poster with cream condensed and italic type above a photographic window showing a leather and chrome chair."
+    },
+    "emerald-01": {
+      "title": "Character.",
+      "layout": "Outline slab / emerald brush script",
+      "detail": "Desaturated street fashion with an emerald scarf; a hollow slab headline at the foot meets a tilted emerald brush script.",
+      "alt": "Dark street fashion poster of a fictional woman in a knit cap and emerald scarf, hollow slab headline and emerald brush script."
+    },
+    "emerald-02": {
+      "title": "Dare to stand out.",
+      "layout": "Low-angle coat / stacked outline",
+      "detail": "A low-angle urban frame leaves dark shadow on the lower left for two lines of hollow slab type and an emerald script note.",
+      "alt": "Urban fashion poster featuring an emerald puffer coat and green bag, stacked outline headline and emerald script."
+    },
+    "emerald-03": {
+      "title": "Style without limits.",
+      "layout": "Cap portrait / layered script overlap",
+      "detail": "An olive-shadowed portrait pairs three stacked lines of hollow slab typography with a brush script accent at the corner.",
+      "alt": "Dark portrait of a fictional woman in a green cap, three-line hollow slab headline and emerald script accent."
+    },
+    "emerald-04": {
+      "title": "Sharp details.",
+      "layout": "Still life / top outline & bottom rule",
+      "detail": "Emerald sunglasses on a dark car door take center frame beneath a hollow slab header and above a hairline footer.",
+      "alt": "Close-up of emerald sunglasses resting on a dark car door handle with top hollow slab headline and bottom rule."
+    },
+    "emerald-05": {
+      "title": "New city direction.",
+      "layout": "Interior detail / shadow-zone stack",
+      "detail": "Emerald knit sleeves and manicured hands on a dark wheel anchor the left shadow stack without covering the subject.",
+      "alt": "Close-up of emerald knitwear and hands gripping a dark steering wheel with left-aligned hollow slab typography."
+    },
+    "kinetic-01": {
+      "title": "Easy Run",
+      "layout": "Motion blur / marker baseline",
+      "detail": "Warm motion-blur street runners leave clean asphalt below for micro bullet notes and an expressive chalk-white marker headline.",
+      "alt": "Motion-blurred street runners poster with top-left bullet notes and expressive white marker headline Easy Run."
+    },
+    "kinetic-02": {
+      "title": "Weekend Running Club",
+      "layout": "Charcoal grain / tilted pill tags",
+      "detail": "A textured charcoal grain field frames a crisp white running cap, tilted brush headline, warm sand tags, and white schedule strips.",
+      "alt": "Charcoal zine poster with a white running cap, brush headline Weekend Running Club, sand tags, and tilted schedule strips."
+    },
+    "kinetic-03": {
+      "title": "Social Run Coffee & Party",
+      "layout": "Group blur / solid-outline brush duo",
+      "detail": "Cool-toned bridge runners in motion sit beneath a centered pairing of solid chalk brush type and a hollow outline brush echo.",
+      "alt": "Motion-blurred runners poster with solid brush text Social Run and hollow outline brush echo Coffee & Party."
+    },
+    "kinetic-04": {
+      "title": "Trail Run 5KM",
+      "layout": "Forest trail / top marker & echo",
+      "detail": "Misty pine-forest trail runners sit under an expressive top-canopy marker headline, hollow 5KM echo, and crisp bottom-left schedule.",
+      "alt": "Misty pine trail runners poster with top brush headline Trail Run, outline 5KM echo, and bottom-left event metadata."
+    },
+    "kinetic-05": {
+      "title": "Run the Distance",
+      "layout": "Terracotta track / angled brush",
+      "detail": "Crisp white lane stripes on a terracotta track guide an angled brush headline beneath a clean top schedule band.",
+      "alt": "Terracotta running track poster with two runners, top white schedule bar, and angled brush headline Run the Distance."
+    },
+    "studio-01": {
+      "title": "Generate AI Product Shoots",
+      "layout": "Studio portrait / hybrid sans-serif",
+      "detail": "A low-angle studio portrait holding a blush ceramic vessel pairs tight grotesque and italic serif above a cream pill CTA.",
+      "alt": "Warm studio portrait of a fictional woman holding a blush ceramic vessel with tight sans and italic serif type and a cream pill CTA."
+    },
+    "studio-02": {
+      "title": "Create Ads for Brands",
+      "layout": "Close-up beauty / bottom type stack",
+      "detail": "A sunlit close-up leaves the upper frame clean while three oversized rows of tight grotesque and italic serif anchor the base.",
+      "alt": "Sunlit close-up portrait with oversized white tight grotesque and italic serif typography reading Create Ads for Brands."
+    },
+    "studio-03": {
+      "title": "Craft Identity for Agencies",
+      "layout": "Cobalt sky / asymmetric right-led type",
+      "detail": "A low-angle silhouette against a vivid cobalt sky holding a terracotta bottle balances asymmetric white type and a cream pill CTA.",
+      "alt": "Low-angle cobalt sky portrait holding a matte terracotta bottle with white grotesque and italic serif typography."
+    },
+    "studio-04": {
+      "title": "Brand System Hacks for Creators",
+      "layout": "Terracotta studio / left-stacked mix",
+      "detail": "A warm terracotta backdrop and sculptural espresso compact frame four left-aligned rows of mixed grotesque and italic serif.",
+      "alt": "Terracotta studio portrait holding an espresso compact with white stacked grotesque and italic serif typography."
+    },
+    "studio-05": {
+      "title": "Visual to launch a product",
+      "layout": "Worm-eye cobalt / top-bottom split",
+      "detail": "A worm's-eye sneaker sole against a crisp blue sky sits cleanly between giant top and bottom white typographic anchors.",
+      "alt": "Worm's-eye sneaker sole against cobalt sky framed by top and bottom giant white grotesque and italic serif words."
+    },
+    "swiss-01": {
+      "title": "Form follows order.",
+      "layout": "Swiss grid / architectural module",
+      "detail": "Alabaster paper and hairline grid dividers anchor a cobalt grotesque headline, left monospace telemetry, and brutalist staircase crop.",
+      "alt": "Alabaster Swiss grid poster with cobalt Form Follows Order headline, monospace index, badge 01, and concrete staircase photo."
+    },
+    "swiss-02": {
+      "title": "Precision craft.",
+      "layout": "Cobalt field / optical catalog frame",
+      "detail": "A deep cobalt field frames a centered optical lens and glass prism band alongside crisp white geometric type and monospace specs.",
+      "alt": "Cobalt blue Swiss poster reading Precision Craft around a centered studio photograph of anodized aluminum lenses and blue prism."
+    },
+    "swiss-03": {
+      "title": "Structure as voice.",
+      "layout": "50-50 diptych / vertical facade",
+      "detail": "A strict 50:50 vertical split contrasts carbon-ink typography and tabular monospace coordinates against a modernist glass facade.",
+      "alt": "50-50 vertical diptych poster with black left typography panel Structure As Voice and steel-glass facade on the right."
+    },
+    "swiss-04": {
+      "title": "Designed to last.",
+      "layout": "Alabaster frame / circular index 04",
+      "detail": "Matte black studio headphones sit inside an orthogonal alabaster frame marked by a circular cobalt 04 index and bottom display type.",
+      "alt": "Alabaster Swiss catalog poster with black matte headphones, cobalt badge 04, and bold bottom display headline."
+    },
+    "swiss-05": {
+      "title": "Clarity in motion.",
+      "layout": "Oculus triad / carbon-cobalt bands",
+      "detail": "A spiral concrete oculus sits centered between a carbon-black top header band and a deep cobalt footer band.",
+      "alt": "Triad architectural poster with black top band Clarity, centered spiral concrete oculus photo, and cobalt bottom band In Motion."
     }
   },
   "example": {

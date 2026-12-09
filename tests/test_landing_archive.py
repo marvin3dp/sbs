@@ -25,14 +25,14 @@ class LandingArchiveTests(unittest.TestCase):
         cls.manifest = json.loads((ROOT/'examples/landing-studies/manifest.json').read_text())
         cls.works = builder.archive_data()
 
-    def test_ten_ordered_works_five_per_family_are_explicitly_unapproved(self):
-        self.assertEqual(len(self.works), 10)
-        self.assertEqual([w['id'] for w in self.works], [f'{f}-{i:02}' for f in ['bold','warm'] for i in range(1,6)])
+    def test_thirty_ordered_works_five_per_family_are_explicitly_unapproved(self):
+        self.assertEqual(len(self.works), 30)
+        self.assertEqual([w['id'] for w in self.works], [f'{f}-{i:02}' for f in builder.FAMILIES for i in range(1,6)])
         self.assertTrue(all(w['approved'] is False for w in self.works))
         self.assertIs(self.manifest['approval'], False)
         self.assertIs(self.manifest['writes_to_brand_vault'], False)
         self.assertEqual(sum(w['kind']=='RUNTIME_STYLE_PILOT' for w in self.works), 2)
-        self.assertEqual(sum(w['kind']=='LANDING_VISUAL_STUDY' for w in self.works), 8)
+        self.assertEqual(sum(w['kind']=='LANDING_VISUAL_STUDY' for w in self.works), 28)
 
     def test_every_poster_payload_is_embedded_once_and_equals_the_actual_file(self):
         raw = re.search(r'<script id="artData" type="application/json">(.*?)</script>',self.page,re.S).group(1)
@@ -42,14 +42,14 @@ class LandingArchiveTests(unittest.TestCase):
             uri = images[w['id']]
             self.assertEqual(base64.b64decode(uri.split(',')[1]), (ROOT/w['poster']).read_bytes())
             self.assertEqual(self.page.count(uri), 1)
-        self.assertEqual(len(set(images.values())), 10)
+        self.assertEqual(len(set(images.values())), 30)
 
     def test_all_works_have_hero_and_popup_pickers_and_direct_print_register_access(self):
         wanted = {w['id'] for w in self.works}
         for attr in ['data-deck-pick', 'data-dialog-pick']:
             self.assertEqual(set(re.findall(attr+r'="([a-z]+-\d+)"',self.page)), wanted)
         self.assertEqual(set(re.findall(r'data-zoom="([a-z]+-\d+)"',self.page)),wanted)
-        self.assertEqual(self.page.count('class="study-print"'),10)
+        self.assertEqual(self.page.count('class="study-print"'),30)
 
     def test_menu_and_study_room_are_real_labeled_dialogs(self):
         self.assertIn('<dialog id="navigationDialog"',self.page)
@@ -82,7 +82,7 @@ class LandingArchiveTests(unittest.TestCase):
             else:m['works'].pop()
             with tempfile.TemporaryDirectory() as tmp:
                 root=Path(tmp);dest=root/'examples/landing-studies/manifest.json';dest.parent.mkdir(parents=True);dest.write_text(json.dumps(m))
-                with patch.object(builder,'ROOT',root),self.assertRaisesRegex(ValueError,'ten ordered'):
+                with patch.object(builder,'ROOT',root),self.assertRaisesRegex(ValueError,'thirty ordered'):
                     builder.archive_data()
 
     def test_archive_cannot_be_relabelled_as_approval_or_a_vault_write(self):
@@ -99,10 +99,10 @@ class LandingArchiveTests(unittest.TestCase):
             with patch.object(builder,'checked_asset',return_value=bad),self.assertRaisesRegex(ValueError,'asset changed'):
                 builder.archive_data()
 
-    def test_eight_photographs_are_distinct_real_included_files(self):
+    def test_twenty_eight_photographs_are_distinct_real_included_files(self):
         provenance=json.loads((ROOT/'examples/landing-studies/photo-provenance.json').read_text())
-        self.assertEqual(len(provenance),8)
-        self.assertEqual(len({p['photo_sha256'] for p in provenance}),8)
+        self.assertEqual(len(provenance),28)
+        self.assertEqual(len({p['photo_sha256'] for p in provenance}),28)
         for p in provenance:
             photo=ROOT/p['included_photo']
             self.assertEqual(hashlib.sha256(photo.read_bytes()).hexdigest(),p['photo_sha256'])

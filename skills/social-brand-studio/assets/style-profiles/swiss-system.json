@@ -1,0 +1,47 @@
+{
+  "id": "swiss-system",
+  "title": "Swiss / System",
+  "reference": "sixth visual grammar (International Typographic Style & technical mono)",
+  "family": "swiss-system",
+  "reference_palette_not_brand_default": {
+    "paper": "#EAECEF",
+    "cobalt": "#0B3B91",
+    "ink": "#111317",
+    "sky": "#8AB4FF"
+  },
+  "typography": {
+    "display": "bundled:swiss",
+    "body": "bundled:mono",
+    "serif": "bundled:swiss",
+    "case": "tight geometric grotesk headlines anchored by tabular monospace specs",
+    "cap_height_leading_ratio": [
+      0.98,
+      1.08
+    ],
+    "headline_coverage": "strictly aligned to modular grid columns and hairline divisions"
+  },
+  "photo": [
+    "brutalist concrete & steel-glass architectural geometry",
+    "anodized industrial objects and optical glass",
+    "calm cool alabaster, silver, and slate daylight tones",
+    "orthogonal studio flat-lay precision"
+  ],
+  "signature": [
+    "modular hairline grid dividers",
+    "circular cobalt index badges",
+    "monospace catalog telemetry & coordinate tables"
+  ],
+  "layout_grammar": [
+    "3-column modular alabaster grid + cobalt type + inset architectural crop",
+    "full cobalt field framing centered horizontal object band",
+    "50:50 vertical carbon-vs-facade split diptych",
+    "triad bands (carbon header + spiral oculus + cobalt footer)"
+  ],
+  "avoid": [
+    "hand-drawn brush scribbles or tilted casual tags",
+    "organic paper torn edges",
+    "unaligned floating text outside grid columns",
+    "warm vintage color grading"
+  ],
+  "pilot_layout": "editorial-swiss-grid"
+}

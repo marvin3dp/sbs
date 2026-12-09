@@ -5,7 +5,7 @@
     "description": "Buat konten sosial yang berkarakter dengan Social Brand Studio: Agent Skill portabel untuk discovery brand, arahan visual, komposisi utuh, dan produksi berbasis persetujuan.",
     "social_title": "Brand dulu. Selalu. — Social Brand Studio",
     "social_description": "Satu alur kreatif. Karakter brand tetap berbeda. Bawa discovery, arahan visual, komposisi, dan review ke agent Anda.",
-    "image_alt": "Social Brand Studio: Brand dulu. Selalu. Tiga poster konsep fiktif memperlihatkan dua keluarga visual yang terpisah."
+    "image_alt": "Social Brand Studio: Brand dulu. Selalu. Tiga poster studi konsep fiktif menampilkan beragam keluarga visual yang berbeda."
   },
   "messages": {
     "page.001": "Lewati ke konten",
@@ -19,9 +19,9 @@
     "page.009": "JELAJAHI STUDIONYA",
     "page.010": "SATU SKILL.<br> <strong>AGENT ANDA.</strong>",
     "page.011": "01 / BAHASA VISUAL",
-    "page.012": "DUA KELUARGA. SEPULUH KONSEP.",
-    "page.013": "DUA ARAH.<br> <em>Aturan Anda.</em>",
-    "page.014": "Beda suasana, beda cara menyusun cerita.<br> Dua keluarga visual ini tetap terpisah agar karakter masing-masing tidak hilang.",
+    "page.012": "ENAM KELUARGA. TIGA PULUH KONSEP.",
+    "page.013": "ENAM DUNIA.<br> <em>Aturan Anda sendiri.</em>",
+    "page.014": "Suasana yang berbeda menuntut komposisi yang berbeda.<br> Enam keluarga visual ini dijaga terpisah—agar brand Anda juga tetap khas.",
     "page.015": "<span>A / BOLD—NEON</span><span>05 STUDI KONSEP</span>",
     "page.016": "BOLD.",
     "page.017": "Buat kesan<br> yang tegas.",
@@ -38,8 +38,8 @@
     "page.028": "KERTAS / MANUSIA / MAKNA",
     "page.029": "BERTEKSTUR. DEKAT. SENGAJA BERLAPIS.",
     "page.030": "Kertas hangat, momen yang dekat, dan catatan vermilion. Pendekatan editorial yang memberi ruang bagi manusia dan material di dalam bingkai.",
-    "page.031": "<strong>Contoh jangkauan, bukan identitas siap pakai.</strong> Sepuluh konsep untuk REKA yang fiktif, dengan fotografi buatan AI. Teks pada artwork mempertahankan versi aslinya. Untuk brand Anda, mulai dari satu pilot aktual dan tinjau sebelum membuat seri. Memilih arah di sini tidak memilihkan warna, menyimpan profil, atau memberi persetujuan.",
-    "page.032": "10 STUDI KONSEP<br> 1080 × 1440 / 3:4",
+    "page.031": "<strong>Contoh jangkauan arah, bukan identitas siap pakai.</strong> Tiga puluh konsep dalam enam keluarga visual untuk brand fiktif REKA, dengan fotografi buatan AI. Karya mempertahankan teks aslinya. Untuk brand Anda, mulai dari satu pilot nyata dan tinjau sebelum seri. Memilih arah di sini tidak pernah menetapkan warna, menyimpan profil, atau memberi persetujuan.",
+    "page.032": "30 STUDI KONSEP<br> 1080 × 1440 / 3:4",
     "page.033": "02 / ALUR KREATIF",
     "page.034": "KEPUTUSAN SEBELUM OTOMATISASI.",
     "page.035": "ADA<br> PROSESNYA.<em>Bukan tebakan.</em>",
@@ -116,7 +116,7 @@
     "page.106": "Website memuat aset statisnya sendiri melalui GitHub Pages; file HTML offline menyematkan aset tersebut. Agent dan provider yang Anda gunakan memiliki kebijakan data tersendiri. Penyimpanan profil oleh agent memerlukan persetujuan Anda.",
     "page.107": "Perintah hanya disiapkan untuk disalin, bukan dijalankan. Halaman ini tidak mengimpor kandidat, memanggil provider gambar, mengirim pesan, atau mempublikasikan post.",
     "page.108": "Apa yang perlu saya periksa?",
-    "page.109": "Sepuluh karya REKA adalah studi konsep dengan foto AI dan figur dewasa fiktif, bukan portofolio klien atau kampanye yang disetujui. Hak aset, klaim, biaya, dan hasil aktual tetap perlu ditinjau.",
+    "page.109": "Tiga puluh karya REKA adalah studi konsep dengan fotografi buatan AI dan orang dewasa fiktif—bukan karya klien atau kampanye yang disetujui. Tinjau hak aset, klaim, biaya, serta hasil aktual untuk proyek Anda sendiri.",
     "page.110": "Review teknis bukan persetujuan desain. Tidak ada auto-publish, OCR raster bawaan, Figma/PSD native, atau jaminan hasil identik di semua agent. Animasi menghormati reduced motion; clipboard memiliki fallback salin manual.",
     "page.111": "Kode memakai lisensi MIT; font memakai OFL masing-masing. Lihat <a href=\"https://github.com/marvin3dp/sbs/blob/main/NOTICE.md\" target=\"_blank\" rel=\"noopener noreferrer\">lisensi dan provenance</a>, <a href=\"https://github.com/marvin3dp/sbs/blob/main/docs/DESIGN-DIRECTION.md\" target=\"_blank\" rel=\"noopener noreferrer\">catatan desain</a>, atau <a href=\"https://github.com/marvin3dp/sbs/issues\" target=\"_blank\" rel=\"noopener noreferrer\">laporkan masalah</a>.",
     "page.112": "LEBIH SEDIKIT TEBAKAN. LEBIH BERKARAKTER.",
@@ -151,8 +151,8 @@
     "nav.009": "ESC / TUTUP",
     "nav.010": "LIMA TUJUAN. SATU ALUR KREATIF.",
     "nav.011": "<span>MULAI</span> <span>DARI</span> <em>arah.</em>",
-    "nav.012": "02 KELUARGA VISUAL / 10 KONSEP",
-    "nav.013": "<strong>Lihat karya</strong><small>Sepuluh konsep. Dua karakter yang terpisah.</small>",
+    "nav.012": "06 KELUARGA VISUAL / 30 KONSEP",
+    "nav.013": "<strong>Arah visual</strong><small>Tiga puluh konsep. Enam keluarga visual berbeda.</small>",
     "nav.014": "<strong>Alur kreatif</strong><small>Tanya. Arahkan. Buat. Tinjau.</small>",
     "nav.015": "<strong>Brand Anda</strong><small>Identitas Anda, bukan asumsi agent.</small>",
     "nav.016": "<strong>Agent Anda</strong><small>Alur tetap. Ruang kerja pilihan Anda.</small>",
@@ -167,7 +167,7 @@
     "nav.025": "SBS, kembali ke awal",
     "nav.026": "Tutup indeks studio",
     "nav.027": "Indeks studio",
-    "hero.001": "<span>ARSIP KONSEP</span><span>10 KARYA / 02 KELUARGA</span>",
+    "hero.001": "<span>ARSIP STUDI KONSEP</span><span>30 KARYA / 06 KELUARGA</span>",
     "hero.002": "<span>SENGAJA<br> BERBEDA.</span>",
     "hero.003": "LIMA STUDI.<br> SATU SUDUT PANDANG.",
     "hero.004": "BN—01 / Ide berani. Arah baru.",
@@ -175,8 +175,8 @@
     "hero.006": "<span>B / WARM—EDITORIAL</span><small>05</small>",
     "hero.007": "KELUARGA A / 01 DARI 05",
     "hero.008": "Geser, gunakan panah, atau buka karyanya.",
-    "hero.009": "Sepuluh studi konsep untuk brand REKA yang fiktif",
-    "hero.010": "1 dari 10: Bold / Neon — Ide berani. Arah baru.",
+    "hero.009": "Tiga puluh studi konsep untuk brand fiktif REKA",
+    "hero.010": "1 dari 30: Bold / Neon — Ide berani. Arah baru.",
     "hero.011": "Perbesar karya aktif",
     "hero.012": "Karya sebelumnya",
     "hero.013": "Karya berikutnya",
@@ -196,7 +196,7 @@
     "room.012": "STATUS",
     "room.013": "PILOT KONSEP / BRAND FIKTIF",
     "room.014": "PALET / KELUARGA VISUAL INI",
-    "room.015": "REKA adalah brand fiktif. Foto dibuat dengan AI; semua figur dewasa bersifat sintetis. Sepuluh konsep ini memperlihatkan variasi, bukan portofolio klien atau kampanye yang disetujui. Teks artwork mempertahankan versi aslinya. Menjelajahi karya tidak mengubah profil brand Anda.",
+    "room.015": "REKA adalah brand fiktif. Fotografi dibuat oleh AI; semua sosok dewasa bersifat sintetis. Tiga puluh konsep ini menunjukkan enam grammar visual, bukan karya klien atau kampanye yang disetujui. Karya mempertahankan teks aslinya. Menjelajah tidak pernah mengubah profil brand Anda.",
     "room.016": "Awal percakapan. Warna dan izin tetap Anda tentukan.",
     "room.017": "Keluarga visual pada ruang studi",
     "room.018": "Tutup pratinjau karya",
@@ -247,8 +247,8 @@
     "form.042": "Yang dihindari dalam foto <small>Opsional</small>",
     "form.043": "Larangan visual / layout <small>Opsional</small>",
     "form.044": "<span class=\"desk-mini\">PERANGKAT TIPOGRAFI / OFL</span><span class=\"desk-type-display\">Aa.</span>",
-    "form.045": "<span class=\"desk-type-serif\">Ide punya<br> karakter.</span><span class=\"desk-type-label\">Anton / Instrument Serif / Geist</span>",
-    "form.046": "Saya setuju menggunakan tiga font OFL bawaan sebagai kandidat. Logo atau font khusus ditinjau dan diimpor terpisah bersama agent.",
+    "form.045": "<span class=\"desk-type-serif\">Ide dengan<br> karakter.</span><span class=\"desk-type-label\">12 Font OFL Bawaan (Anton / Arvo / Knewave / Inter Tight / Space Grotesk)</span>",
+    "form.046": "Saya setuju memakai font OFL bawaan sebagai kandidat. Logo atau font kustom akan ditinjau dan diimpor terpisah bersama agent.",
     "form.047": "Tentukan suara dan batasnya.",
     "form.048": "Atur cara brand berbicara dan tindakan yang boleh dilakukan agent. Izin menyimpan profil tetap pilihan Anda.",
     "form.049": "Karakter suara",
@@ -452,11 +452,61 @@
     "question.j08": "Ada harga, promo, tanggal, testimoni, statistik, atau klaim yang wajib dimasukkan? Sumbernya?",
     "question.j09": "Ada jadwal publikasi atau deadline? Apa timezone-nya?",
     "question.r01": "Ringkasan brand dan brief ini sudah benar? Pilihan mana khusus campaign, mana yang boleh menjadi aturan brand?",
-    "question.r02": "Arah visual A atau B yang dipilih?",
+    "question.r02": "Arah visual mana yang kita pakai—Bold, Warm, Urban, Kinetic, Studio, Swiss, atau profil terpisah?",
     "question.r03": "Headline, ejaan, fakta, CTA, caption, dan alt text ini sudah disetujui?",
     "question.r04": "Setelah melihat satu pilot aktual per profil: apakah bobot dan skala tipografi, crop, densitas, motif, dan ritmenya sesuai referensi? Boleh lanjut batch untuk profil ini?",
     "question.r05": "Hasil visual aktual dan preview feed ini sudah sesuai?",
-    "publication.download": "Unduh HTML offline"
+    "publication.download": "Unduh HTML offline",
+    "hero.016": "<span>C / URBAN—EMERALD</span><small>05</small>",
+    "hero.017": "<span>D / KINETIC—RUN</span><small>05</small>",
+    "hero.018": "<span>E / STUDIO—AD</span><small>05</small>",
+    "hero.019": "<span>F / SWISS—SYSTEM</span><small>05</small>",
+    "page.133": "<span>C / URBAN—EMERALD</span><span>05 STUDI KONSEP</span>",
+    "page.134": "URBAN.",
+    "page.135": "Fokus jalanan<br> yang selektif.",
+    "page.136": "SLAB / SCRIPT / BAYANGAN",
+    "page.137": "TAJAM. SELEKTIF. BERNUANSA JALANAN.",
+    "page.138": "Outline slab-serif tegas, bayangan jalanan olive-charcoal redup, dan script kuas emerald selektif yang membelah bingkai dengan bersih.",
+    "page.139": "Jelajahi lima konsep Urban / Emerald",
+    "page.140": "Konsep Urban / Emerald: fotografi jalanan low-key, headline slab outline, dan script kuas emerald.",
+    "page.141": "Token palet Urban / Emerald",
+    "page.142": "<span>D / KINETIC—RUN</span><span>05 STUDI KONSEP</span>",
+    "page.143": "PACU.",
+    "page.144": "Dibangun dalam<br> laju gerak.",
+    "page.145": "GERAK / LINTASAN / ZINE",
+    "page.146": "DINAMIS. TAKTIL. PENUH GERAK.",
+    "page.147": "Headline kuas ekspresif berpadu gema outline, motion blur disengaja, lintasan terakota, dan strip jadwal komunitas lari.",
+    "page.148": "Jelajahi lima konsep Kinetic / Run",
+    "page.149": "Konsep Kinetic / Run: lintasan lari terakota, headline kuas kapur miring, dan tag jadwal.",
+    "page.150": "Token palet Kinetic / Run",
+    "page.151": "<span>E / STUDIO—AD</span><span>05 STUDI KONSEP</span>",
+    "page.152": "KAMPANYE.",
+    "page.153": "Cahaya studio<br> siap komersial.",
+    "page.154": "GROTESK / SERIF / PIL",
+    "page.155": "TERANG. RAPAT. SIAP KONVERSI.",
+    "page.156": "Grotesque berjarak rapat berpadu inline dengan italic serif tajam, fotografi sunlit berani, dan tombol pil krem yang bersih.",
+    "page.157": "Jelajahi lima konsep Studio / Ad",
+    "page.158": "Konsep Studio / Ad: potret studio cerah dengan tipografi grotesque rapat, italic serif, dan pil CTA krem.",
+    "page.159": "Token palet Studio / Ad",
+    "page.160": "<span>F / SWISS—SYSTEM</span><span>05 STUDI KONSEP</span>",
+    "page.161": "GRID.",
+    "page.162": "Terukur dari<br> modul pertama.",
+    "page.163": "ALABASTER / KOBALT / MONO",
+    "page.164": "MODULAR. TABULAR. ORTOGONAL.",
+    "page.165": "Grid garis tipis modular, geometri brutalist, bidang biru kobalt, dan telemetri monospasi tabular yang presisi.",
+    "page.166": "Jelajahi lima konsep Swiss / System",
+    "page.167": "Konsep Swiss / System: poster biru kobalt penuh dengan tipografi grotesk Precision Craft dan foto lensa aluminium.",
+    "page.168": "Token palet Swiss / System",
+    "form.130": "Urban emerald",
+    "form.131": "Kinetic run",
+    "form.132": "Studio ad",
+    "form.133": "Swiss system",
+    "form.134": "Pil CTA",
+    "form.135": "Tanda silang grid",
+    "palette.EMERALD": "EMERALD",
+    "palette.TRACK": "TERAKOTA",
+    "palette.TERRACOTTA": "TERAKOTA",
+    "palette.COBALT": "KOBALT"
   },
   "artworks": {
     "bold-01": {
@@ -518,6 +568,126 @@
       "layout": "Detail material / sampul editorial",
       "detail": "Sampul vermilion memperbesar satu detail sehari-hari. Condensed dan serif italic berbagi ruang dengan foto kursi bertekstur.",
       "alt": "Poster vermilion bertuliskan DETAIL punya arti., foto kursi kulit hitam dengan rangka krom di bawah cahaya sore, dan asterisk krem kecil."
+    },
+    "emerald-01": {
+      "title": "Karakter.",
+      "layout": "Outline slab / emerald brush script",
+      "detail": "Foto street fashion beraksen emerald; headline slab-serif hollow di kaki bingkai dipadukan script kuas hijau di atasnya.",
+      "alt": "Poster gelap berfoto perempuan dewasa fiktif bertopi rajut dan syal emerald, tulisan outline KARAKTER dan script hijau."
+    },
+    "emerald-02": {
+      "title": "Berani tampil.",
+      "layout": "Low-angle coat / stacked outline",
+      "detail": "Sudut pandang rendah memberi ruang bayangan di kiri bawah untuk dua baris slab outline dan catatan script emerald.",
+      "alt": "Poster street fashion berjaket puffer emerald dan tas hijau, tulisan outline BERANI TAMPIL dan script emerald di bawah."
+    },
+    "emerald-03": {
+      "title": "Gaya tanpa batas.",
+      "layout": "Cap portrait / layered script overlap",
+      "detail": "Potret topi hijau bernuansa olive gelap; tiga baris headline outline bertumpuk dengan script hijau yang menempel di sudut akhir.",
+      "alt": "Potret gelap perempuan dewasa fiktif bertopi hijau, tulisan outline tiga baris GAYA TANPA BATAS dan script hijau Hadir."
+    },
+    "emerald-04": {
+      "title": "Detail tegas.",
+      "layout": "Still life / top outline & bottom rule",
+      "detail": "Kacamata emerald pada handle pintu mobil mengambil pusat bingkai; headline outline di atas dan dua baris pernyataan di bawah.",
+      "alt": "Still life kacamata hijau di pintu mobil hitam, tulisan outline DETAIL TEGAS di atas dan subjudul hijau-putih di bawah."
+    },
+    "emerald-05": {
+      "title": "Arah baru kota.",
+      "layout": "Interior detail / shadow-zone stack",
+      "detail": "Detail manset rajut dan kuku emerald di kemudi; tipografi outline mengisi area gelap di kiri tanpa menutup subjek.",
+      "alt": "Detail tangan berkuku dan sweater emerald memegang setir gelap, tulisan outline ARAH BARU KOTA dan script hijau Kendali."
+    },
+    "kinetic-01": {
+      "title": "Easy Run",
+      "layout": "Motion blur / marker baseline",
+      "detail": "Foto lari motion-blur hangat; poin catatan mikro di kiri atas, lalu headline marker ekspresif di kaki halaman.",
+      "alt": "Foto motion-blur pelari jalanan dengan catatan sudut kiri atas dan tulisan brush putih Easy Run di bawah."
+    },
+    "kinetic-02": {
+      "title": "Weekend Running Club",
+      "layout": "Charcoal grain / tilted pill tags",
+      "detail": "Latar charcoal bertekstur grain dengan topi putih kontras, tumpukan brush besar, tag sand/abu, dan strip jadwal miring.",
+      "alt": "Poster charcoal WEEKEND RUNNING CLUB dengan foto topi putih, label Your Pace kuning pasir, dan strip jadwal putih."
+    },
+    "kinetic-03": {
+      "title": "Social Run Coffee & Party",
+      "layout": "Group blur / solid-outline brush duo",
+      "detail": "Foto pelari jembatan bernuansa dingin; headline brush solid bertumpuk dengan kata ber-outline di tengah bingkai.",
+      "alt": "Foto motion-blur tiga pelari dengan tulisan brush SOCIAL RUN dan huruf outline COFFEE & PARTY di tengah."
+    },
+    "kinetic-04": {
+      "title": "Trail Run 5KM",
+      "layout": "Forest trail / top marker & echo",
+      "detail": "Pelari jalur hutan pinus berkabut; judul marker di kanopi atas ditemani gema outline 5KM dan jadwal rapat di kiri bawah.",
+      "alt": "Foto pelari di hutan pinus berkabut dengan judul Trail Run, outline 5KM, dan informasi jadwal di kiri bawah."
+    },
+    "kinetic-05": {
+      "title": "Run the Distance",
+      "layout": "Terracotta track / angled brush",
+      "detail": "Lintasan lari terakota bergaris putih; aturan jadwal di tajuk atas dan headline brush miring mengikuti diagonal jalur.",
+      "alt": "Foto lintasan lari merah terakota dengan dua pelari, garis jadwal putih di atas, dan tulisan miring Run the Distance."
+    },
+    "studio-01": {
+      "title": "Generate AI Product Shoots",
+      "layout": "Studio portrait / hybrid sans-serif",
+      "detail": "Potret studio rendah dengan objek keramik blush; tipografi grotesque rapat berpadu italic serif dan tombol pil krem.",
+      "alt": "Potret studio perempuan dewasa fiktif memegang objek keramik blush, teks putih Generate AI Product Shoots dan tombol pil krem."
+    },
+    "studio-02": {
+      "title": "Create Ads for Brands",
+      "layout": "Close-up beauty / bottom type stack",
+      "detail": "Close-up wajah bercahaya alami tanpa gangguan di atas; tiga baris raksasa sans rapat dan italic serif memenuhi bagian bawah.",
+      "alt": "Close-up potret wajah diterangi matahari dengan tulisan putih besar Create Ads for Brands di bagian bawah."
+    },
+    "studio-03": {
+      "title": "Craft Identity for Agencies",
+      "layout": "Cobalt sky / asymmetric right-led type",
+      "detail": "Sudut rendah langit kobalt dan botol terakota; headline putih kontras bersanding dengan serif italic dan pil aksi di kaki.",
+      "alt": "Potret sudut rendah di bawah langit biru memegang botol terakota dengan tulisan putih Identity for Agencies dan pil krem."
+    },
+    "studio-04": {
+      "title": "Brand System Hacks for Creators",
+      "layout": "Terracotta studio / left-stacked mix",
+      "detail": "Latar terakota hangat dan objek kompak espresso; empat baris tipografi sans-serif campuran menggantung di kiri-tengah.",
+      "alt": "Potret studio berlatar terakota memegang kompak espresso, teks putih Brand System Hacks for Creators."
+    },
+    "studio-05": {
+      "title": "Visual to launch a product",
+      "layout": "Worm-eye cobalt / top-bottom split",
+      "detail": "Perspektif ekstrem tapak sepatu di langit kobalt; dua kata raksasa mengapit subjek dari sisi atas dan bawah bingkai.",
+      "alt": "Foto sudut bawah sol sepatu di atas langit biru dengan tulisan putih besar Visual di atas dan product di bawah."
+    },
+    "swiss-01": {
+      "title": "Form follows order.",
+      "layout": "Swiss grid / architectural module",
+      "detail": "Kertas alabaster dan garis modul tegas; tajuk biru kobalt, indeks monospasi di kolom kiri, dan foto tangga brutalist.",
+      "alt": "Poster grid Swiss putih abu-abu dengan judul biru FORM FOLLOWS ORDER., indeks monospasi, lencana 01 dan foto tangga beton."
+    },
+    "swiss-02": {
+      "title": "Precision craft.",
+      "layout": "Cobalt field / optical catalog frame",
+      "detail": "Bidang biru kobalt penuh mengapit jendela objek optik aluminium dan prisma biru dengan tipografi geometris dan spek mono.",
+      "alt": "Poster biru kobalt bertuliskan PRECISION CRAFT. mengapit foto lensa aluminium dan prisma biru di tengah."
+    },
+    "swiss-03": {
+      "title": "Structure as voice.",
+      "layout": "50-50 diptych / vertical facade",
+      "detail": "Pembagian vertikal 50:50 hitam karbon melawan kisi fasad kaca; tipografi bertingkat di kiri dengan koordinat monospasi.",
+      "alt": "Poster diptych vertikal: panel kiri hitam bertuliskan STRUCTURE AS VOICE. dan sisi kanan foto kisi fasad modernis."
+    },
+    "swiss-04": {
+      "title": "Designed to last.",
+      "layout": "Alabaster frame / circular index 04",
+      "detail": "Jendela foto studio headphone hitam di dalam garis halus, lencana bulat kobalt di sudut kanan atas, dan tipografi kokoh di bawah.",
+      "alt": "Poster alabaster dengan foto headphone hitam di atas, lencana kobalt 04, dan tulisan besar DESIGNED TO LAST. di bawah."
+    },
+    "swiss-05": {
+      "title": "Clarity in motion.",
+      "layout": "Oculus triad / carbon-cobalt bands",
+      "detail": "Atrium beton spiral diapit pita atas hitam karbon dan pita bawah biru kobalt, menghubungkan arsitektur dengan katalog mono.",
+      "alt": "Poster atrium beton melingkar dengan pita hitam CLARITY di atas dan pita biru kobalt IN MOTION. di bawah."
     }
   },
   "example": {

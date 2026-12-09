@@ -1351,6 +1351,156 @@
     },
     "publication.download": {
       "format": "html"
+    },
+    "page.133": {
+      "format": "html"
+    },
+    "page.134": {
+      "format": "html"
+    },
+    "page.135": {
+      "format": "html"
+    },
+    "page.136": {
+      "format": "html"
+    },
+    "page.137": {
+      "format": "html"
+    },
+    "page.138": {
+      "format": "html"
+    },
+    "page.142": {
+      "format": "html"
+    },
+    "page.143": {
+      "format": "html"
+    },
+    "page.144": {
+      "format": "html"
+    },
+    "page.145": {
+      "format": "html"
+    },
+    "page.146": {
+      "format": "html"
+    },
+    "page.147": {
+      "format": "html"
+    },
+    "page.151": {
+      "format": "html"
+    },
+    "page.152": {
+      "format": "html"
+    },
+    "page.153": {
+      "format": "html"
+    },
+    "page.154": {
+      "format": "html"
+    },
+    "page.155": {
+      "format": "html"
+    },
+    "page.156": {
+      "format": "html"
+    },
+    "page.160": {
+      "format": "html"
+    },
+    "page.161": {
+      "format": "html"
+    },
+    "page.162": {
+      "format": "html"
+    },
+    "page.163": {
+      "format": "html"
+    },
+    "page.164": {
+      "format": "html"
+    },
+    "page.165": {
+      "format": "html"
+    },
+    "page.139": {
+      "format": "attr"
+    },
+    "page.140": {
+      "format": "attr"
+    },
+    "page.141": {
+      "format": "attr"
+    },
+    "page.148": {
+      "format": "attr"
+    },
+    "page.149": {
+      "format": "attr"
+    },
+    "page.150": {
+      "format": "attr"
+    },
+    "page.157": {
+      "format": "attr"
+    },
+    "page.158": {
+      "format": "attr"
+    },
+    "page.159": {
+      "format": "attr"
+    },
+    "page.166": {
+      "format": "attr"
+    },
+    "page.167": {
+      "format": "attr"
+    },
+    "page.168": {
+      "format": "attr"
+    },
+    "hero.016": {
+      "format": "html"
+    },
+    "hero.017": {
+      "format": "html"
+    },
+    "hero.018": {
+      "format": "html"
+    },
+    "hero.019": {
+      "format": "html"
+    },
+    "form.130": {
+      "format": "html"
+    },
+    "form.131": {
+      "format": "html"
+    },
+    "form.132": {
+      "format": "html"
+    },
+    "form.133": {
+      "format": "html"
+    },
+    "form.134": {
+      "format": "html"
+    },
+    "form.135": {
+      "format": "html"
+    },
+    "palette.EMERALD": {
+      "format": "text"
+    },
+    "palette.TRACK": {
+      "format": "text"
+    },
+    "palette.TERRACOTTA": {
+      "format": "text"
+    },
+    "palette.COBALT": {
+      "format": "text"
     }
   }
 }
