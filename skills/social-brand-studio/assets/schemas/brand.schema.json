@@ -213,6 +213,10 @@
               "enum": [
                 "editorial-bold",
                 "warm-editorial",
+                "urban-emerald",
+                "kinetic-run",
+                "studio-ad",
+                "swiss-system",
                 "custom"
               ]
             },
@@ -228,6 +232,8 @@
                 "loop",
                 "underline",
                 "asterisk",
+                "pill",
+                "grid",
                 "none"
               ]
             },
@@ -262,15 +268,15 @@
           "properties": {
             "display": {
               "type": "string",
-              "pattern": "^(bundled:(condensed|sans|serif|impact|ui)|asset:asset-[a-f0-9]{12})$"
+              "pattern": "^(bundled:(condensed|sans|serif|impact|ui|slab|script|brush|marker|tight|swiss|mono)|asset:asset-[a-f0-9]{12})$"
             },
             "body": {
               "type": "string",
-              "pattern": "^(bundled:(condensed|sans|serif|impact|ui)|asset:asset-[a-f0-9]{12})$"
+              "pattern": "^(bundled:(condensed|sans|serif|impact|ui|slab|script|brush|marker|tight|swiss|mono)|asset:asset-[a-f0-9]{12})$"
             },
             "serif": {
               "type": "string",
-              "pattern": "^(bundled:(condensed|sans|serif|impact|ui)|asset:asset-[a-f0-9]{12})$"
+              "pattern": "^(bundled:(condensed|sans|serif|impact|ui|slab|script|brush|marker|tight|swiss|mono)|asset:asset-[a-f0-9]{12})$"
             },
             "license_confirmed": {
               "type": "boolean"

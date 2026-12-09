@@ -100,12 +100,20 @@ def cover(works, locale, dark=False):
 
 
 def study_index(works):
-    im = Image.new('RGB', (1600, 1160), PAPER); d = ImageDraw.Draw(im)
+    families = [
+        ('bold', 'A / BOLD—NEON', INK, PAPER, LIME),
+        ('warm', 'B / WARM—EDITORIAL', PAPER, INK, RED),
+        ('emerald', 'C / URBAN—EMERALD', '#141613', '#ECEEE8', '#1DA857'),
+        ('kinetic', 'D / KINETIC—RUN', '#F4F2EC', '#161615', '#BD391E'),
+        ('studio', 'E / STUDIO—AD', '#241D1A', '#F6F2EC', '#D9785C'),
+        ('swiss', 'F / SWISS—SYSTEM', '#EAECEF', '#111317', '#0B3B91'),
+    ]
+    im = Image.new('RGB', (1600, 580 * len(families)), PAPER); d = ImageDraw.Draw(im)
     ui = font('Geist[wght].ttf', 20); big = font('Anton-Regular.ttf', 38)
-    d.rectangle((0, 0, 1600, 580), fill=INK)
-    for row, family in enumerate(['bold', 'warm']):
-        top = row * 580; fg = PAPER if family == 'bold' else INK; accent = LIME if family == 'bold' else RED
-        d.text((68, top + 34), 'A / BOLD—NEON' if family == 'bold' else 'B / WARM—EDITORIAL', font=big, fill=fg)
+    for row, (family, title, bg, fg, accent) in enumerate(families):
+        top = row * 580
+        d.rectangle((0, top, 1600, top + 580), fill=bg)
+        d.text((68, top + 34), title, font=big, fill=fg)
         d.text((1220, top + 51), '05 CONCEPT STUDIES', font=ui, fill=accent)
         for i in range(1, 6):
             w = works[family + '-' + str(i).zfill(2)]; x = 68 + (i - 1) * 297; y = top + 112

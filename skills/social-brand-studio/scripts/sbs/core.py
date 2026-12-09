@@ -444,7 +444,7 @@ class Studio:
                 alternatives = [a['id'] for a in j['direction']['alternatives']]
                 if len(set(alternatives)) != len(alternatives) or j['direction']['selected_id'] not in alternatives:
                     raise StudioError('Pilih selected_id dari alternatif yang unik.')
-                if brief['asset_mode'] == 'type-only' and any(p['layout'] in ('photo-headline', 'split-editorial', 'editorial-bold-photo', 'editorial-warm-collage') for p in posts):
+                if brief['asset_mode'] == 'type-only' and any(p['layout'] in ('photo-headline', 'split-editorial', 'editorial-bold-photo', 'editorial-warm-collage', 'editorial-urban-emerald', 'editorial-kinetic-run', 'editorial-studio-ad', 'editorial-swiss-grid') for p in posts):
                     raise StudioError('Brief type-only tidak boleh memakai layout yang membutuhkan foto.')
             if phase == 'copy':
                 for p, d in zip(posts, j['direction']['posts']):

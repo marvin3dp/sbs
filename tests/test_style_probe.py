@@ -88,8 +88,16 @@ class StyleProbeTests(unittest.TestCase):
     def test_single_post_can_still_render_without_batch_gate(self):
         self.ready_job();r=render_job(self.s,'alpha','job');self.assertTrue(r['automatic_passed']);self.assertIsNone(self.s.get_job('alpha','job').get('style_probe'))
 
-    def test_both_editorial_profiles_reproduce_as_unapproved_probes(self):
-        for family,bad in [('bold-neon',False),('warm-editorial',False),('warm-editorial',True)]:
+    def test_all_six_editorial_profiles_reproduce_as_unapproved_probes(self):
+        photo_map = {
+            'bold-neon': ROOT/'examples/assets/bold-neon.jpg',
+            'warm-editorial': ROOT/'examples/assets/warm-editorial.jpg',
+            'urban-emerald': ROOT/'examples/landing-studies/photos/emerald-01.jpg',
+            'kinetic-run': ROOT/'examples/landing-studies/photos/kinetic-02.jpg',
+            'studio-ad': ROOT/'examples/landing-studies/photos/studio-01.jpg',
+            'swiss-system': ROOT/'examples/landing-studies/photos/swiss-01.jpg',
+        }
+        for family,bad in [('bold-neon',False),('warm-editorial',False),('warm-editorial',True),('urban-emerald',False),('kinetic-run',False),('studio-ad',False),('swiss-system',False)]:
             with self.subTest(family=family,bad_contrast=bad),tempfile.TemporaryDirectory() as t:
                 s=Studio(Path(t)/'vault');src=ROOT/'examples/profiles'/family;bid='demo';job='pilot'
                 b=read_json(src/'brand.json');brief=read_json(src/'brief.json')
@@ -97,7 +105,7 @@ class StyleProbeTests(unittest.TestCase):
                 s.save_brand(bid,b,EVIDENCE,create=True);s.approve_brand(bid,ACTOR,EVIDENCE);s.create_job(bid,job,brief);s.approve_job(bid,job,'brief',ACTOR,EVIDENCE)
                 for section in ('direction','copy'):
                     s.set_section(bid,job,section,read_json(src/(section+'.json')),EVIDENCE);s.approve_job(bid,job,section,ACTOR,EVIDENCE)
-                a=s.add_asset(bid,ROOT/'examples/assets'/(family+'.jpg'),'photo','ai-generated','Fictional AI adult; synthetic fixture.');s.attach(bid,job,'p01',a['id'])
+                a=s.add_asset(bid,photo_map[family],'photo','ai-generated','Fictional AI adult; synthetic fixture.');s.attach(bid,job,'p01',a['id'])
                 r=render_job(s,bid,job,post_id='p01')
                 if bad:
                     self.assertFalse(r['automatic_passed']);self.assertEqual(s.phase(s.get_job(bid,job)),'STYLE_PROBE_NEEDS_FIX')

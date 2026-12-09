@@ -18,7 +18,11 @@ from .core import ASSETS, StudioError, atomic_json, digest, file_hash, hex_contr
 FORMATS = {'portrait-4x5': (1080, 1350), 'portrait-3x4': (1080, 1440),
            'square': (1080, 1080), 'story-9x16': (1080, 1920)}
 BUNDLED = {'bundled:condensed': 'BarlowCondensed-Bold.ttf', 'bundled:sans': 'Barlow-Regular.ttf',
-           'bundled:serif': 'InstrumentSerif-Italic.ttf', 'bundled:impact': 'Anton-Regular.ttf', 'bundled:ui': 'Geist[wght].ttf'}
+           'bundled:serif': 'InstrumentSerif-Italic.ttf', 'bundled:impact': 'Anton-Regular.ttf', 'bundled:ui': 'Geist[wght].ttf',
+           'bundled:slab': 'Arvo-Bold.ttf', 'bundled:script': 'KaushanScript-Regular.ttf',
+           'bundled:brush': 'Knewave-Regular.ttf', 'bundled:marker': 'CaveatBrush-Regular.ttf',
+           'bundled:tight': 'InterTight-Bold.ttf', 'bundled:swiss': 'SpaceGrotesk-Bold.ttf',
+           'bundled:mono': 'SpaceMono-Bold.ttf'}
 SRGB = ImageCms.ImageCmsProfile(ImageCms.createProfile('sRGB')).tobytes()
 
 
@@ -99,6 +103,15 @@ class Scene:
                 x2,y2 = cx+math.cos(a)*r,cy+math.sin(a)*r
                 draw.line((x1,y1,x2,y2), fill=color, width=9)
                 self.svg_ops.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{color}" stroke-width="9"/>')
+        elif kind == 'pill':
+            x1, x2 = round(self.w * .68), round(self.w * .94)
+            draw.rounded_rectangle((x1, y - 16, x2, y + 16), 16, fill=color)
+            self.svg_ops.append(f'<rect x="{x1}" y="{y - 16}" width="{x2 - x1}" height="32" rx="16" fill="{color}"/>')
+        elif kind == 'grid':
+            cx, cy, r = round(self.w * .90), round(y), 24
+            draw.line((cx - r, cy, cx + r, cy), fill=color, width=4)
+            draw.line((cx, cy - r, cx, cy + r), fill=color, width=4)
+            self.svg_ops.append(f'<line x1="{cx-r}" y1="{cy}" x2="{cx+r}" y2="{cy}" stroke="{color}" stroke-width="4"/><line x1="{cx}" y1="{cy-r}" x2="{cx}" y2="{cy+r}" stroke="{color}" stroke-width="4"/>')
         self.operations.append({'op': 'signature', 'kind': kind, 'color': color, 'y': y})
 
     def font(self, token, size):

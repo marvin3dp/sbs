@@ -2,12 +2,16 @@
 
 **Prinsip utama: output teknis yang benar masih bisa menjadi desain yang buruk.** Jangan membalas penolakan visual dengan jumlah tes yang lulus. Perbaiki keputusan desain, tunjukkan gambar aktual, lalu minta penilaian pengguna.
 
-## Dua profil, bukan satu campuran
+## Enam profil, bukan satu campuran
 
 Baca JSON sesuai arah yang dipilih:
 - `assets/style-profiles/bold-neon.json`: condensed uppercase rapat, foto sinematik gelap, bidang warna kuat, serif kontras, gesture berskala besar.
 - `assets/style-profiles/warm-editorial.json`: paper/ink, label/headline dominan, foto manusia/proses/material, collage, anotasi.
-- Contoh yang benar-benar dirender: `assets/style-profiles/previews/bold-neon.jpg` dan `warm-editorial.jpg`. Ini studi brand fiktif, **bukan** hasil pengguna yang sudah disetujui atau foto produksi untuk brand baru.
+- `assets/style-profiles/urban-emerald.json`: street fashion/detail bernuansa olive-charcoal gelap, aksen emerald selektif, slab-serif outline + script kuas.
+- `assets/style-profiles/kinetic-run.json`: motion blur/track/grain, tipografi brush ekspresif + gema outline, tag pasir, dan strip jadwal run club.
+- `assets/style-profiles/studio-ad.json`: potret sunlit/cobalt/terakota, grotesque rapat berpadu italic serif, tajuk studio tengah, dan tombol pil krem.
+- `assets/style-profiles/swiss-system.json`: arsitektur & objek industrial, grid modular beraturan, Space Grotesk + monospasi teknis, alabaster & kobalt.
+- Contoh yang benar-benar dirender: `assets/style-profiles/previews/*.jpg`. Ini studi brand fiktif, **bukan** hasil pengguna yang sudah disetujui atau foto produksi untuk brand baru.
 
 Jika pengguna meminta keduanya, buat dua profil/job terpisah dan satu pilot per profil. Jangan menyatukan neon lime, krem, dan merah menjadi palet kompromi. Nilai warna pada profil referensi adalah kandidat demo, bukan default brand. Primary pengguna tetap berasal dari jawaban yang dikonfirmasi. Penyesuaian warna ke brand bisa mengubah treatment; jelaskan trade-off dan kalibrasi ulang, jangan diam-diam menyalin palet contoh.
 
@@ -42,11 +46,15 @@ Jangan mengganti analisis ini dengan lima kata sifat seperti “modern, premium,
 |---|---|
 | `editorial-bold-photo` | Full-bleed photo, headline besar di kiri, gesture besar jika signature loop dipilih; focal point harus cocok |
 | `editorial-warm-collage` | Paper, foto berbingkai miring, label hitam dominan, annotation opsional; detail crop hanya jika dipilih secara sadar |
+| `editorial-urban-emerald` | Street/detail chiaroscuro + headline slab kontras, aksen script & footer garis tipis |
+| `editorial-kinetic-run` | Motion/track/charcoal grain + headline brush ekspresif, tag aksen & strip jadwal |
+| `editorial-studio-ad` | Studio/outdoor bersih + grotesque rapat & italic serif, tajuk tengah & pil CTA |
+| `editorial-swiss-grid` | Grid modular beraturan + display geometris & telemetry monospasi |
 | `editorial-type` | Display sangat besar + italic serif, kontras bidang warna, signature yang mengikuti brand |
 
-Ketiganya mendukung 1080×1440 dan 1080×1350 saja. Layout standar tetap tersedia untuk square/story. Ini tiga grammar awal, bukan representasi semua layout di referensi. Jika crop, jumlah aset, logo, atau isi tidak cocok, buat komposisi custom menggunakan tool yang tersedia; jangan memaksanya masuk template.
+Ketujuh grammar mendukung 1080×1440 dan 1080×1350 saja. Layout standar tetap tersedia untuk square/story. Jika crop, jumlah aset, logo, atau isi tidak cocok, buat komposisi custom menggunakan tool yang tersedia; jangan memaksanya masuk template.
 
-Typography tokens baru: `bundled:impact` = Anton; `bundled:ui` = Geist; `bundled:serif` = Instrument Serif Italic. Semua font punya OFL yang dibundel. Token Barlow lama tetap berlaku untuk profile yang sudah memilihnya; update skill tidak mengganti font brand yang disetujui.
+Typography tokens baru: `bundled:impact` = Anton; `bundled:ui` = Geist; `bundled:serif` = Instrument Serif Italic; `bundled:slab` = Arvo Bold; `bundled:script` = Kaushan Script; `bundled:brush` = Knewave; `bundled:marker` = Caveat Brush; `bundled:tight` = Inter Tight Bold; `bundled:swiss` = Space Grotesk Bold; `bundled:mono` = Space Mono Bold. Semua font punya OFL yang dibundel. Token Barlow lama tetap berlaku untuk profile yang sudah memilihnya; update skill tidak mengganti font brand yang disetujui.
 
 `detail_crop` pada direction adalah `[left, top, right, bottom]` relatif 0..1. Lihat foto aktual, pilih detail bermakna, dan pastikan right>left/bottom>top. Jika tidak ada detail yang bagus, abaikan/null; thumbnail dekoratif acak lebih buruk daripada tidak ada.
 

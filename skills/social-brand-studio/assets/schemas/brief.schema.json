@@ -213,6 +213,10 @@
       "enum": [
         "bold-neon",
         "warm-editorial",
+        "urban-emerald",
+        "kinetic-run",
+        "studio-ad",
+        "swiss-system",
         "custom",
         null
       ]

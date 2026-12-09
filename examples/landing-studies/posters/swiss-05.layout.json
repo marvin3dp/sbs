@@ -1,0 +1,159 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "swiss-05",
+  "title": "Clarity in motion.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#111317",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/swiss-05.jpg",
+  "photo_sha256": "38c035e505684ec3586faca93544aa560cca3af79ffd94e1cc8ed1c55171344f",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA / ATRIUM",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        42,
+        159.0,
+        19.0
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 71,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "OCULUS STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        869.0,
+        42,
+        147.0,
+        15.5
+      ],
+      "fill": "#8AB4FF",
+      "contrast_samples": 69,
+      "sampled_contrast_p05": 8.902
+    },
+    {
+      "text": "CLARITY",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 208,
+      "box": [
+        64,
+        102,
+        761.074,
+        151.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 4033,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "IN MOTION.",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        64,
+        1152,
+        650.537,
+        96.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 2399,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "INDEX / F-05",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        869.0,
+        1170,
+        147.0,
+        19.0
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 54,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "SCALE / 1:1",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        881.5,
+        1205,
+        134.5,
+        19.0
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 43,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "GEOMETRIC LIGHT & CONCRETE",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        1365,
+        318.5,
+        15.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 164,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "SS-05 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        873.0,
+        1365,
+        143.0,
+        17.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 30,
+      "sampled_contrast_p05": 8.661
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

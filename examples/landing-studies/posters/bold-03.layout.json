@@ -46,7 +46,7 @@
         19.0
       ],
       "fill": "#10110F",
-      "contrast_samples": 33,
+      "contrast_samples": 22,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -61,7 +61,7 @@
         14.5
       ],
       "fill": "#10110F",
-      "contrast_samples": 42,
+      "contrast_samples": 41,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -76,7 +76,7 @@
         14.5
       ],
       "fill": "#10110F",
-      "contrast_samples": 10,
+      "contrast_samples": 12,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -91,7 +91,7 @@
         247.0
       ],
       "fill": "#10110F",
-      "contrast_samples": 6497,
+      "contrast_samples": 6454,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -106,7 +106,7 @@
         179.0
       ],
       "fill": "#10110F",
-      "contrast_samples": 2912,
+      "contrast_samples": 2933,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -121,7 +121,7 @@
         16.5
       ],
       "fill": "#10110F",
-      "contrast_samples": 16,
+      "contrast_samples": 18,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -136,7 +136,7 @@
         16.5
       ],
       "fill": "#10110F",
-      "contrast_samples": 30,
+      "contrast_samples": 34,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -151,7 +151,7 @@
         16.5
       ],
       "fill": "#10110F",
-      "contrast_samples": 28,
+      "contrast_samples": 29,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -166,7 +166,7 @@
         14.5
       ],
       "fill": "#10110F",
-      "contrast_samples": 58,
+      "contrast_samples": 47,
       "sampled_contrast_p05": 16.494
     },
     {
@@ -181,7 +181,7 @@
         13.0
       ],
       "fill": "#10110F",
-      "contrast_samples": 34,
+      "contrast_samples": 19,
       "sampled_contrast_p05": 16.494
     }
   ],

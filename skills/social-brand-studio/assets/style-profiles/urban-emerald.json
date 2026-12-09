@@ -1,0 +1,47 @@
+{
+  "id": "urban-emerald",
+  "title": "Urban / Emerald",
+  "reference": "third visual reference (urban monochrome + emerald)",
+  "family": "urban-emerald",
+  "reference_palette_not_brand_default": {
+    "ink": "#141613",
+    "paper": "#ECEEE8",
+    "emerald": "#1DA857",
+    "olive": "#4E574D"
+  },
+  "typography": {
+    "display": "bundled:slab",
+    "script": "bundled:script",
+    "body": "bundled:sans",
+    "case": "uppercase hollow-outline slab paired with tilted brush script",
+    "cap_height_leading_ratio": [
+      1.04,
+      1.12
+    ],
+    "headline_coverage": "low-key foreground or left-shadow stack leaving subject clear"
+  },
+  "photo": [
+    "desaturated urban charcoal/olive shadows",
+    "selective emerald/brand-accent garment or detail",
+    "generous shadow space in bottom or left third",
+    "authentic street and automotive close-up texture"
+  ],
+  "signature": [
+    "hollow outlined slab-serif headline",
+    "tilted emerald brush script overlapping the baseline",
+    "micro-header handle + bottom hairline explore cue"
+  ],
+  "layout_grammar": [
+    "bottom-anchored hollow slab + overlapping emerald script",
+    "left-aligned 3-line outline stack over shadow zone",
+    "top-centered outline header above centered detail object",
+    "clean hairline CTA footer"
+  ],
+  "avoid": [
+    "flat pastel studio backdrops",
+    "unoutlined boxy cards hiding the street atmosphere",
+    "bright saturated backgrounds competing with selective accent",
+    "cluttered center copy covering key garment details"
+  ],
+  "pilot_layout": "editorial-urban-emerald"
+}

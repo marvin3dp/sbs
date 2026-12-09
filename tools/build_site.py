@@ -26,7 +26,7 @@ def validated_public_assets():
     expected |= {'assets/readme/study-index.jpg'}
     expected |= {'assets/readme/cover-' + locale + '-' + theme + '.jpg' for locale in ['en-US', 'id-ID'] for theme in ['light', 'dark']}
     expected |= {'assets/social/og-' + locale + '.jpg' for locale in ['en-US', 'id-ID']}
-    expected |= {'assets/web/prints/' + family + '-' + str(i).zfill(2) + '-' + str(size) + '.jpg' for family in ['bold', 'warm'] for i in range(1, 6) for size in [320, 640]}
+    expected |= {'assets/web/prints/' + family + '-' + str(i).zfill(2) + '-' + str(size) + '.jpg' for family in guide.FAMILIES for i in range(1, 6) for size in [320, 640]}
     if manifest.get('version') != 1:
         raise ValueError('Unknown public media manifest version')
     seen = set()

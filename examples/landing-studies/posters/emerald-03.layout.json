@@ -1,0 +1,174 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "emerald-03",
+  "title": "Gaya tanpa batas.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#141613",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/emerald-03.jpg",
+  "photo_sha256": "8ae0c7bebe6690754e1793e117b9cb064372aa0920336bb10bfd8f2c080614cf",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        140.8,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "@reka.studio",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 22,
+      "box": [
+        64,
+        52,
+        126.0,
+        18.0
+      ],
+      "fill": "#D9DDD4",
+      "contrast_samples": 36,
+      "sampled_contrast_p05": 12.609
+    },
+    {
+      "text": "VISUAL ARCHIVE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 22,
+      "box": [
+        854.0,
+        52,
+        162.0,
+        16.0
+      ],
+      "fill": "#D9DDD4",
+      "contrast_samples": 56,
+      "sampled_contrast_p05": 11.2
+    },
+    {
+      "text": "EXPLORE MORE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        870.5,
+        1354,
+        145.5,
+        15.0
+      ],
+      "fill": "#ECEEE8",
+      "contrast_samples": 26,
+      "sampled_contrast_p05": 16.761
+    },
+    {
+      "text": "ARAH BARU",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 24,
+      "box": [
+        64,
+        510,
+        166.365,
+        17.0
+      ],
+      "fill": "#1DA857",
+      "contrast_samples": 51,
+      "sampled_contrast_p05": 5.145
+    },
+    {
+      "text": "GAYA",
+      "role": "headline",
+      "font": "Arvo-Bold.ttf",
+      "font_size": 148,
+      "box": [
+        64,
+        560,
+        426.5,
+        112.5
+      ],
+      "fill": "#ECEEE8",
+      "contrast_samples": 2511,
+      "sampled_contrast_p05": 3.575
+    },
+    {
+      "text": "TANPA",
+      "role": "headline",
+      "font": "Arvo-Bold.ttf",
+      "font_size": 148,
+      "box": [
+        64,
+        718,
+        535.5,
+        110.0
+      ],
+      "fill": "#ECEEE8",
+      "contrast_samples": 3210,
+      "sampled_contrast_p05": 7.322
+    },
+    {
+      "text": "BATAS.",
+      "role": "headline",
+      "font": "Arvo-Bold.ttf",
+      "font_size": 148,
+      "box": [
+        64,
+        876,
+        533.0,
+        115.5
+      ],
+      "fill": "#ECEEE8",
+      "contrast_samples": 3204,
+      "sampled_contrast_p05": 14.097
+    },
+    {
+      "text": "Hadir",
+      "role": "support",
+      "font": "KaushanScript-Regular.ttf",
+      "font_size": 86,
+      "box": [
+        392,
+        975,
+        196.0,
+        79.5
+      ],
+      "fill": "#1DA857",
+      "contrast_samples": 355,
+      "sampled_contrast_p05": 5.833
+    },
+    {
+      "text": "TETAP RINGKAS. TETAP TEGAS.",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 26,
+      "box": [
+        66,
+        1110,
+        358.5,
+        18.5
+      ],
+      "fill": "#ECEEE8",
+      "contrast_samples": 90,
+      "sampled_contrast_p05": 13.925
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

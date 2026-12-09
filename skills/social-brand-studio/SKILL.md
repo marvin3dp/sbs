@@ -103,7 +103,7 @@ Untuk brand berulang, jangan ulang approval brand jika revisi tidak berubah. Per
 
 ## 4. Art direction dan feed planning
 
-Baca [art direction](references/03-art-direction.md) dan **[kalibrasi style](references/09-style-calibration.md)** sebelum produksi berbasis referensi. Baca profil `assets/style-profiles/bold-neon.json` atau `warm-editorial.json`, serta buka contoh preview aktualnya. Profil adalah grammar referensi, bukan palet default brand. Normalnya tawarkan dua opsi konseptual **tanpa membayar generasi dahulu**:
+Baca [art direction](references/03-art-direction.md) dan **[kalibrasi style](references/09-style-calibration.md)** sebelum produksi berbasis referensi. Baca profil di `assets/style-profiles/` (`bold-neon.json`, `warm-editorial.json`, `urban-emerald.json`, `kinetic-run.json`, `studio-ad.json`, `swiss-system.json`), serta buka contoh preview aktualnya. Profil adalah grammar referensi, bukan palet default brand. Normalnya tawarkan dua opsi konseptual **tanpa membayar generasi dahulu**:
 - A: pendekatan editorial berani—headline condensed, foto dramatis, kontras, aksen terkontrol.
 - B: pendekatan editorial hangat—paper tones, anotasi, human/process imagery, ritme lebih tenang.
 
@@ -124,7 +124,7 @@ Jangan meminta model gambar membuat satu grid 3×3 sebagai pengganti sembilan fi
 - Buat photo prompt: subjek, konteks, komposisi, negative space, lighting, lens feel, color treatment, material, larangan, rasio. Tanpa logo/teks buatan. Contoh di `assets/templates/photo-prompt.md`.
 - Untuk produk/logo/orang asli, gunakan aset berizin. Jangan mengganti kemasan/fitur/identitas lalu menyebutnya “akurasi produk”.
 - Buat satu reservation per tool call sebelum generasi. Multi-post wajib menyebut target `--post`; sebelum style approval, hanya post pilot yang boleh diproduksi lewat CLI. Native tool mengikuti policy/UI host; adapter API membutuhkan model eksplisit, secret di environment, estimasi, dan izin upload bila memakai foto referensi. Timeout tetap menghabiskan percobaan; jangan retry otomatis.
-- Susun PNG master + JPEG sRGB + SVG teks editable + layout JSON. CLI menyediakan empat layout dasar dan tiga grammar editorial baru: `editorial-bold-photo`, `editorial-warm-collage`, `editorial-type`. Tiga grammar baru hanya portrait 3:4/4:5. Lihat reference 09; layout custom di luar kemampuan aktual perlu compositor tambahan, bukan dipaksakan masuk template.
+- Susun PNG master + JPEG sRGB + SVG teks editable + layout JSON. CLI menyediakan empat layout dasar dan tujuh grammar editorial: `editorial-bold-photo`, `editorial-warm-collage`, `editorial-urban-emerald`, `editorial-kinetic-run`, `editorial-studio-ad`, `editorial-swiss-grid`, `editorial-type`. Grammar editorial hanya portrait 3:4/4:5. Lihat reference 09; layout custom di luar kemampuan aktual perlu compositor tambahan, bukan dipaksakan masuk template.
 
 ## 6. QA, revisi, dan final
 

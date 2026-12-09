@@ -69,7 +69,7 @@ class PublicationTests(unittest.TestCase):
         for catalog in self.catalogs.values():
             self.assertEqual(set(catalog['messages']), set(self.formats))
             self.assertEqual(len([k for k in catalog['messages'] if k.startswith('question.')]), 26)
-            self.assertEqual(len(catalog['artworks']), 10)
+            self.assertEqual(len(catalog['artworks']), 30)
 
     def test_static_main_content_is_genuinely_localized(self):
         self.assertIn('BRAND FIRST.', ''.join(self.docs['en-US'].h1))
@@ -80,7 +80,7 @@ class PublicationTests(unittest.TestCase):
             self.assertEqual(doc.attrs('html')[0]['lang'], locale)
             self.assertEqual(len(doc.attrs('h1')), 1)
             self.assertEqual(len([a for t, a in doc.elements if t == 'li' and 'data-question' in a]), 26)
-            self.assertEqual(len([a for t, a in doc.elements if t == 'button' and 'data-zoom' in a and a['data-zoom'] not in ['bold', 'warm']]), 10)
+            self.assertEqual(len([a for t, a in doc.elements if t == 'button' and 'data-zoom' in a and a['data-zoom'] not in guide.FAMILIES]), 30)
 
     def test_canonical_and_reciprocal_hreflang_are_absolute(self):
         base = self.config['base_url']
@@ -119,7 +119,7 @@ class PublicationTests(unittest.TestCase):
     def test_same_localized_artwork_titles_and_unapproved_source_records(self):
         for locale, doc in self.docs.items():
             works = json.loads(doc.scripts['archiveData'])
-            self.assertEqual(len(works), 10)
+            self.assertEqual(len(works), 30)
             for work in works:
                 self.assertFalse(work['approved'])
                 self.assertEqual(work['title'], self.catalogs[locale]['artworks'][work['id']]['title'])
@@ -128,7 +128,7 @@ class PublicationTests(unittest.TestCase):
     def test_public_images_are_responsive_and_not_base64_posters(self):
         for locale, doc in self.docs.items():
             images = json.loads(doc.scripts['artData'])
-            self.assertEqual(len(images), 10)  # each full-resolution work appears only once
+            self.assertEqual(len(images), 30)  # each full-resolution work appears only once
             self.assertTrue(all(v.startswith(self.base_path + 'assets/prints/') for v in images.values()))
             visible = [a for a in doc.attrs('img') if 'data-photo' in a]
             self.assertGreaterEqual(len(visible), 15)
@@ -200,7 +200,7 @@ class PublicationTests(unittest.TestCase):
 
     def test_allowlisted_artifact_has_no_vault_source_or_credentials(self):
         paths = [p.relative_to(self.output).as_posix() for p in self.output.rglob('*') if p.is_file()]
-        self.assertEqual(len(paths), 50)
+        self.assertEqual(len(paths), 110)
         self.assertFalse(any(p.startswith(('skills/', 'site/', 'tests/', 'docs/', 'brand-vault/', '.git/')) for p in paths))
         self.assertFalse(any(Path(p).suffix in ['.py', '.env', '.key', '.pem', '.zip', '.png'] for p in paths))
         self.assertEqual((self.output / 'MULAI-DI-SINI.html').read_text(), self.portable)
@@ -221,7 +221,7 @@ class PublicationTests(unittest.TestCase):
         with self.assertRaises(ValueError): web.build_site(ROOT)
 
     def test_media_manifest_is_complete_and_hash_checked(self):
-        manifest = web.validated_public_assets(); self.assertEqual(len(manifest['files']), 33)
+        manifest = web.validated_public_assets(); self.assertEqual(len(manifest['files']), 73)
         sources = {w['id']: w for w in guide.archive_data()}
         for item in manifest['files']:
             if '/prints/' in item['path']:

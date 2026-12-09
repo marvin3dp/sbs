@@ -1,0 +1,159 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "studio-01",
+  "title": "Generate AI Product Shoots",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#241D1A",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/studio-01.jpg",
+  "photo_sha256": "2fce89174ff1bd8980eb711af90c9cccc5236db75d7df18e931deb41e37e0df3",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        512.937,
+        46,
+        54.127,
+        14.5
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 25,
+      "sampled_contrast_p05": 9.708
+    },
+    {
+      "text": "CREATIVE",
+      "role": "metadata",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        491.613,
+        70,
+        96.773,
+        14.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 54,
+      "sampled_contrast_p05": 9.181
+    },
+    {
+      "text": "STUDIO",
+      "role": "metadata",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        503.584,
+        94,
+        72.831,
+        14.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 33,
+      "sampled_contrast_p05": 8.716
+    },
+    {
+      "text": "Generate",
+      "role": "headline",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 148,
+      "box": [
+        245.72,
+        520,
+        588.56,
+        111.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 2501,
+      "sampled_contrast_p05": 8.466
+    },
+    {
+      "text": "AI",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 160,
+      "box": [
+        150,
+        668,
+        136.5,
+        117.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 261,
+      "sampled_contrast_p05": 10.438
+    },
+    {
+      "text": "Product",
+      "role": "headline",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 148,
+      "box": [
+        345,
+        672,
+        502.946,
+        109.5
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 2155,
+      "sampled_contrast_p05": 9.703
+    },
+    {
+      "text": "Shoots",
+      "role": "headline",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 148,
+      "box": [
+        315.123,
+        822,
+        449.755,
+        111.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 2024,
+      "sampled_contrast_p05": 4.166
+    },
+    {
+      "text": "GENERATE SHOOTS WITH AI",
+      "role": "support",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        399.423,
+        1296,
+        281.153,
+        14.5
+      ],
+      "fill": "#241D1A",
+      "contrast_samples": 137,
+      "sampled_contrast_p05": 14.878
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

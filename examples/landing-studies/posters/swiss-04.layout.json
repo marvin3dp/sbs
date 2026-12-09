@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "swiss-04",
+  "title": "Designed to last.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#EAECEF",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/swiss-04.jpg",
+  "photo_sha256": "e157056027f5018a86777e3e59228c3c6002513dec2956ea3d56aae4c129dc97",
+  "photos": [
+    {
+      "box": [
+        64,
+        128,
+        952,
+        740
+      ],
+      "source_crop": [
+        0.0,
+        114.0168,
+        1024.0,
+        795.9664
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA / OBJECTS",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        52,
+        171.5,
+        19.0
+      ],
+      "fill": "#111317",
+      "contrast_samples": 72,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "FORM / AUDIO / GRID",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        783.5,
+        52,
+        232.5,
+        19.0
+      ],
+      "fill": "#111317",
+      "contrast_samples": 94,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "04",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 38,
+      "box": [
+        900,
+        191,
+        46.5,
+        28.0
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 44,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "DESIGNED",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 168,
+      "box": [
+        64,
+        945,
+        732.929,
+        122.0
+      ],
+      "fill": "#111317",
+      "contrast_samples": 3802,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "TO LAST.",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 168,
+      "box": [
+        64,
+        1115,
+        656.14,
+        122.0
+      ],
+      "fill": "#0B3B91",
+      "contrast_samples": 2466,
+      "sampled_contrast_p05": 8.661
+    },
+    {
+      "text": "INDUSTRIAL SPECIFICATION / 2026",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        1370,
+        305.5,
+        14.5
+      ],
+      "fill": "#111317",
+      "contrast_samples": 50,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "SS-04 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        832,
+        1370,
+        115.5,
+        13.0
+      ],
+      "fill": "#111317",
+      "contrast_samples": 29,
+      "sampled_contrast_p05": 15.711
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

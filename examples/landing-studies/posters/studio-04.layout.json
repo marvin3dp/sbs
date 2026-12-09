@@ -1,0 +1,159 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "studio-04",
+  "title": "Brand System Hacks for Creators",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#B65336",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/studio-04.jpg",
+  "photo_sha256": "9dc1050f072a6dea404c2d37cdb9e1f22d7ac3314ff84f384de6441a63a22704",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        512.937,
+        46,
+        54.127,
+        14.5
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 25,
+      "sampled_contrast_p05": 7.33
+    },
+    {
+      "text": "CREATIVE",
+      "role": "metadata",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        491.613,
+        70,
+        96.773,
+        14.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 54,
+      "sampled_contrast_p05": 6.868
+    },
+    {
+      "text": "STUDIO",
+      "role": "metadata",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        503.584,
+        94,
+        72.831,
+        14.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 33,
+      "sampled_contrast_p05": 6.415
+    },
+    {
+      "text": "Brand",
+      "role": "headline",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 150,
+      "box": [
+        64,
+        640,
+        381.398,
+        110.5
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 1778,
+      "sampled_contrast_p05": 8.095
+    },
+    {
+      "text": "System",
+      "role": "headline",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 147,
+      "box": [
+        64,
+        780,
+        478.266,
+        139.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 2079,
+      "sampled_contrast_p05": 5.212
+    },
+    {
+      "text": "Hacks",
+      "role": "headline",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 150,
+      "box": [
+        64,
+        920,
+        404.586,
+        111.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 1828,
+      "sampled_contrast_p05": 8.361
+    },
+    {
+      "text": "for Creators",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 106,
+      "box": [
+        64,
+        1085,
+        444.0,
+        80.5
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 630,
+      "sampled_contrast_p05": 3.449
+    },
+    {
+      "text": "How smart brands scale with intent ->",
+      "role": "support",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 26,
+      "box": [
+        315.0,
+        1340,
+        450.0,
+        21.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 275,
+      "sampled_contrast_p05": 5.128
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

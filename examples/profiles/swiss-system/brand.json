@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "name": "REKA",
+  "industry": "CREATIVE STUDIO",
+  "offering": "Strategi brand, identitas visual, sistem konten, dan arah kreatif.",
+  "positioning": "Membantu ide menjadi komunikasi visual yang terarah; semua klaim dalam contoh bersifat fiktif.",
+  "audience": "Pemilik usaha kreatif dan tim brand yang membutuhkan komunikasi visual konsisten.",
+  "language": "id",
+  "voice": {
+    "traits": [
+      "berani",
+      "ringkas",
+      "editorial"
+    ],
+    "avoid": [
+      "klaim hasil bisnis tanpa bukti",
+      "hiperbola"
+    ],
+    "caption_style": "Ringkas, satu gagasan per caption.",
+    "cta_style": "Ajakan percakapan tanpa hard selling."
+  },
+  "visual": {
+    "palette": {
+      "primary": "#0B3B91",
+      "secondary": "#8AB4FF",
+      "accent": "#0B3B91",
+      "background": "#EAECEF",
+      "text": "#111317"
+    },
+    "route": "swiss-system",
+    "signature": "grid",
+    "photo_mood": [
+      "brutalist concrete geometry",
+      "anodized aluminum objects",
+      "overcast architectural daylight"
+    ],
+    "photo_avoid": [
+      "kulit plastik",
+      "teks acak pada objek"
+    ],
+    "typography": {
+      "display": "bundled:swiss",
+      "body": "bundled:mono",
+      "serif": "bundled:swiss",
+      "license_confirmed": true
+    },
+    "logo_asset": null,
+    "layout_donts": [
+      "mixed reference-family palettes",
+      "same asset repeated across a batch",
+      "tiny headline in a mostly empty post",
+      "signature crosses a face or core headline"
+    ]
+  },
+  "content_pillars": [
+    "Cara berpikir kreatif",
+    "Sistem visual",
+    "Proses studio",
+    "Ajakan kolaborasi"
+  ],
+  "constraints": {
+    "people_policy": "consent-required",
+    "claims_policy": "user-verified-only",
+    "prohibited": []
+  },
+  "defaults": {
+    "format": "portrait-3x4",
+    "publish_method": "manual",
+    "budget": {
+      "max_generation_calls": 0,
+      "max_estimated_usd": 0
+    }
+  },
+  "memory": {
+    "consent": true,
+    "retention": "until-deleted",
+    "store_feedback": true
+  }
+}

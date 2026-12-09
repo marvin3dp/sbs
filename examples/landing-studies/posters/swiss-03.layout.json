@@ -1,0 +1,174 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "swiss-03",
+  "title": "Structure as voice.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#111317",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/swiss-03.jpg",
+  "photo_sha256": "684df368528ef149522a035ff9174c7ed7823432a5a35e6e99b07bf91365bc8d",
+  "photos": [
+    {
+      "box": [
+        540,
+        0,
+        540,
+        1440
+      ],
+      "source_crop": [
+        320.0,
+        0.0,
+        384.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 22,
+      "box": [
+        48,
+        52,
+        54.0,
+        16.0
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 38,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "[ 03 / SYSTEM ]",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        48,
+        130,
+        183.5,
+        21.0
+      ],
+      "fill": "#8AB4FF",
+      "contrast_samples": 69,
+      "sampled_contrast_p05": 8.902
+    },
+    {
+      "text": "STRUC",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        48,
+        250,
+        396.254,
+        96.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 1417,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "TURE",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        48,
+        395,
+        308.882,
+        95.0
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 1156,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "AS",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        48,
+        540,
+        159.067,
+        96.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 606,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "VOICE.",
+      "role": "headline",
+      "font": "SpaceGrotesk-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        48,
+        685,
+        380.197,
+        96.5
+      ],
+      "fill": "#8AB4FF",
+      "contrast_samples": 1312,
+      "sampled_contrast_p05": 8.902
+    },
+    {
+      "text": "MODULAR FACADE",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 21,
+      "box": [
+        48,
+        950,
+        180.0,
+        16.0
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 98,
+      "sampled_contrast_p05": 15.711
+    },
+    {
+      "text": "47.3769° N / 8.5417° E",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        48,
+        988,
+        256.0,
+        18.5
+      ],
+      "fill": "#A7B0BF",
+      "contrast_samples": 87,
+      "sampled_contrast_p05": 8.505
+    },
+    {
+      "text": "SS-03 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        48,
+        1365,
+        143.0,
+        17.5
+      ],
+      "fill": "#EAECEF",
+      "contrast_samples": 29,
+      "sampled_contrast_p05": 15.711
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

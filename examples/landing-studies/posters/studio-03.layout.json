@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "studio-03",
+  "title": "Craft Identity for Agencies",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#154794",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/studio-03.jpg",
+  "photo_sha256": "072a3ac904e765a03e10fafc98357c88f064365ef51ebf8dc1d29805e1838166",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        512.937,
+        46,
+        54.127,
+        14.5
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 25,
+      "sampled_contrast_p05": 10.903
+    },
+    {
+      "text": "CREATIVE",
+      "role": "metadata",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        491.613,
+        70,
+        96.773,
+        14.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 54,
+      "sampled_contrast_p05": 10.759
+    },
+    {
+      "text": "STUDIO",
+      "role": "metadata",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        503.584,
+        94,
+        72.831,
+        14.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 33,
+      "sampled_contrast_p05": 10.595
+    },
+    {
+      "text": "How we craft",
+      "role": "support",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 42,
+      "box": [
+        280,
+        725,
+        241.656,
+        33.5
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 252,
+      "sampled_contrast_p05": 3.484
+    },
+    {
+      "text": "Identity",
+      "role": "headline",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 220,
+      "box": [
+        165,
+        765,
+        693.438,
+        214.0
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 4974,
+      "sampled_contrast_p05": 4.736
+    },
+    {
+      "text": "for Agencies",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 112,
+      "box": [
+        240,
+        985,
+        469.5,
+        108.5
+      ],
+      "fill": "#FFFFFF",
+      "contrast_samples": 725,
+      "sampled_contrast_p05": 5.058
+    },
+    {
+      "text": "HIGHEST ROI WORKFLOWS ->",
+      "role": "support",
+      "font": "InterTight-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        392.702,
+        1296,
+        294.597,
+        14.5
+      ],
+      "fill": "#241D1A",
+      "contrast_samples": 140,
+      "sampled_contrast_p05": 14.878
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

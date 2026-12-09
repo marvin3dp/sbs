@@ -1,0 +1,114 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "emerald-01",
+  "title": "Karakter.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#141613",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/emerald-01.jpg",
+  "photo_sha256": "e6b4c505c112493f05abf1840847130ed27d6007032083295634aab347578684",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "@reka.studio",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 22,
+      "box": [
+        64,
+        52,
+        126.0,
+        18.0
+      ],
+      "fill": "#D9DDD4",
+      "contrast_samples": 36,
+      "sampled_contrast_p05": 6.302
+    },
+    {
+      "text": "STREET JOURNAL",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 22,
+      "box": [
+        839.5,
+        52,
+        176.5,
+        16.0
+      ],
+      "fill": "#D9DDD4",
+      "contrast_samples": 64,
+      "sampled_contrast_p05": 2.456
+    },
+    {
+      "text": "EXPLORE MORE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        870.5,
+        1354,
+        145.5,
+        15.0
+      ],
+      "fill": "#ECEEE8",
+      "contrast_samples": 26,
+      "sampled_contrast_p05": 7.508
+    },
+    {
+      "text": "Gaya punya suara...",
+      "role": "support",
+      "font": "KaushanScript-Regular.ttf",
+      "font_size": 68,
+      "box": [
+        240,
+        1020,
+        540.0,
+        76.0
+      ],
+      "fill": "#1DA857",
+      "contrast_samples": 638,
+      "sampled_contrast_p05": 5.393
+    },
+    {
+      "text": "KARAKTER",
+      "role": "headline",
+      "font": "Arvo-Bold.ttf",
+      "font_size": 148,
+      "box": [
+        100.5,
+        1110,
+        879.0,
+        110.0
+      ],
+      "fill": "#ECEEE8",
+      "contrast_samples": 5452,
+      "sampled_contrast_p05": 13.232
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "posts": [
+    {
+      "id": "p01",
+      "headline": "Create\nAds",
+      "emphasis_lines": [
+        0
+      ],
+      "subhead": "for Brands",
+      "cta": "GENERATE SHOOTS WITH AI",
+      "caption": "DEMO BRAND FIKTIF — style-calibration draft, not an approved client campaign. Ide berani. Arah baru. Mari wujudkan sesuatu yang berarti.",
+      "alt_text": "Poster 3:4 berlatar foto gelap seorang perempuan dewasa fiktif berkacamata hitam di dalam mobil; headline besar IDE BERANI. ARAH BARU. dengan kata ARAH warna lime dan loop besar di bagian bawah.",
+      "list_items": [],
+      "annotation": ""
+    },
+    {
+      "id": "p02",
+      "headline": "REKA",
+      "emphasis_lines": [],
+      "subhead": "Creative\nby nature.",
+      "cta": "GIVE YOUR IDEAS A POINT OF VIEW.",
+      "caption": "DEMO BRAND FIKTIF. Type-led companion planned after the visual pilot is approved.",
+      "alt_text": "Poster tipografi REKA dan Creative by nature. dalam palet profil yang dipilih.",
+      "list_items": []
+    }
+  ]
+}

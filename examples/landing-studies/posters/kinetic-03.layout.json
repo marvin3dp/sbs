@@ -1,0 +1,189 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "kinetic-03",
+  "title": "Social Run Coffee & Party",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#161615",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/kinetic-03.jpg",
+  "photo_sha256": "d8e6576a0d8ac7347922817b6073183a9924568b4d2d7321bca9a0d1902482eb",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "COMMUNITY EVENT",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        52,
+        172.5,
+        14.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 45,
+      "sampled_contrast_p05": 4.338
+    },
+    {
+      "text": "FREE ENTRY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        465,
+        52,
+        112.0,
+        14.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 19,
+      "sampled_contrast_p05": 4.242
+    },
+    {
+      "text": "@REKA.RUNCLUB",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        857.0,
+        52,
+        159.0,
+        16.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 43,
+      "sampled_contrast_p05": 4.66
+    },
+    {
+      "text": "SOCIAL RUN",
+      "role": "headline",
+      "font": "Knewave-Regular.ttf",
+      "font_size": 148,
+      "box": [
+        133.75,
+        370,
+        812.5,
+        130.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 4820,
+      "sampled_contrast_p05": 4.054
+    },
+    {
+      "text": "COFFEE &",
+      "role": "headline",
+      "font": "Knewave-Regular.ttf",
+      "font_size": 138,
+      "box": [
+        254.75,
+        530,
+        570.5,
+        127.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 3830,
+      "sampled_contrast_p05": 10.632
+    },
+    {
+      "text": "PARTY",
+      "role": "headline",
+      "font": "Knewave-Regular.ttf",
+      "font_size": 148,
+      "box": [
+        326.5,
+        670,
+        427.0,
+        132.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 3109,
+      "sampled_contrast_p05": 5.444
+    },
+    {
+      "text": "Morning Garden Café",
+      "role": "support",
+      "font": "BarlowCondensed-Bold.ttf",
+      "font_size": 34,
+      "box": [
+        413.0,
+        965,
+        254.0,
+        32.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 238,
+      "sampled_contrast_p05": 9.626
+    },
+    {
+      "text": "Saturday, 21 November · 06:30 — 09:00 AM",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 24,
+      "box": [
+        323.0,
+        1018,
+        434.0,
+        22.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 147,
+      "sampled_contrast_p05": 8.389
+    },
+    {
+      "text": "5K SOCIAL PACE / ALL LEVELS",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        1370,
+        268.0,
+        14.5
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 45,
+      "sampled_contrast_p05": 16.035
+    },
+    {
+      "text": "KR-03 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        832,
+        1370,
+        116.0,
+        13.0
+      ],
+      "fill": "#F4F2EC",
+      "contrast_samples": 26,
+      "sampled_contrast_p05": 14.988
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

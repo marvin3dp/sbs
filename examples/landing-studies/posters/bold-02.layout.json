@@ -46,8 +46,8 @@
         19.0
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 33,
-      "sampled_contrast_p05": 17.934
+      "contrast_samples": 22,
+      "sampled_contrast_p05": 17.949
     },
     {
       "text": "CREATIVE PRACTICE",
@@ -61,8 +61,8 @@
         14.5
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 59,
-      "sampled_contrast_p05": 13.508
+      "contrast_samples": 31,
+      "sampled_contrast_p05": 12.645
     },
     {
       "text": "2026",
@@ -76,8 +76,8 @@
         14.5
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 10,
-      "sampled_contrast_p05": 16.678
+      "contrast_samples": 12,
+      "sampled_contrast_p05": 16.544
     },
     {
       "text": "BUKAN",
@@ -91,8 +91,8 @@
         174.0
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 4847,
-      "sampled_contrast_p05": 15.861
+      "contrast_samples": 4846,
+      "sampled_contrast_p05": 15.851
     },
     {
       "text": "MAIN",
@@ -106,7 +106,7 @@
         172.0
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 3977,
+      "contrast_samples": 4040,
       "sampled_contrast_p05": 17.949
     },
     {
@@ -121,8 +121,8 @@
         172.0
       ],
       "fill": "#D8FF3E",
-      "contrast_samples": 4486,
-      "sampled_contrast_p05": 15.169
+      "contrast_samples": 4547,
+      "sampled_contrast_p05": 15.221
     },
     {
       "text": "SOME IDEAS NEED",
@@ -136,8 +136,8 @@
         16.5
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 54,
-      "sampled_contrast_p05": 16.028
+      "contrast_samples": 66,
+      "sampled_contrast_p05": 16.232
     },
     {
       "text": "A LITTLE MORE NERVE.",
@@ -151,8 +151,8 @@
         16.5
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 84,
-      "sampled_contrast_p05": 15.913
+      "contrast_samples": 66,
+      "sampled_contrast_p05": 16.037
     },
     {
       "text": "IDEAS / PEOPLE / PURPOSE",
@@ -166,8 +166,8 @@
         14.5
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 69,
-      "sampled_contrast_p05": 17.756
+      "contrast_samples": 44,
+      "sampled_contrast_p05": 17.845
     },
     {
       "text": "BN-02 / STUDY",
@@ -181,8 +181,8 @@
         13.0
       ],
       "fill": "#F3F2E7",
-      "contrast_samples": 28,
-      "sampled_contrast_p05": 2.549
+      "contrast_samples": 26,
+      "sampled_contrast_p05": 1.083
     }
   ],
   "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
