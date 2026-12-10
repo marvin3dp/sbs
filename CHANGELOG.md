@@ -1,5 +1,12 @@
 # Changelog
 
+## Landing 2.6.0 / eight visual families — 2026-12-09
+
+- Expanded visual families from 6 to **8** (**40 concept studies**, 5 per family) by adding **Atelier / Plum** (`atelier-plum`: `#3A1026` / `#D9B26F` / `#FBF6EE`) and **Riso / Lilac** (`riso-lilac`: `#E5DBF7` / `#24163D` / `#FF407D`).
+- Bundled static OFL display fonts `BodoniModa-Bold.ttf` (`bundled:didone`) and `Syne-ExtraBold.ttf` (`bundled:syne`) with full OFL notices (14 bundled OFL fonts total) and added `editorial-atelier-plum` and `editorial-riso-lilac` compositions plus `hairline` and `halftone` signatures across `render.py`, `editorial.py`, schemas, style profiles, and example bundles.
+- Generated 10 new `1024×1024` RGB photos (`atelier-01..05.jpg`, `riso-01..05.jpg`, 38 provenance entries total), composed 10 new `1080×1440` posters, updated `build_public_assets.py` (93 derived files + 8-row `study-index.jpg`), `MULAI-DI-SINI.html` (40 artworks), `_site/` (140 files), 4×2 `.deck-files` selector grid, and bilingual EN/ID locale catalogs (`529` keys each).
+- Verified with all 116 Python `unittest` cases, `examples/demo_run.py`, and all three Playwright Chromium harnesses (`test_guide.cjs`, `test_archive.cjs`, `test_publication.cjs`).
+
 ## Landing 2.4.0 / runtime 2.0.0 — 2026-12-08
 
 - Publication-ready English and Indonesian copy: 449 matching messages each, full 26-question bank, accessible artwork descriptions, and explicit in-place language switching without losing draft/consent/dispatch/gallery state.

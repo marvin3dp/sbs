@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "riso-05",
+  "title": "Open studio.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#E5DBF7",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/riso-05.jpg",
+  "photo_sha256": "d0e2b692e442e42e27d9acc1c821e832ce9b0b592625a5cd568de24f75fb430f",
+  "photos": [
+    {
+      "box": [
+        64,
+        596,
+        952,
+        684
+      ],
+      "source_crop": [
+        0.0,
+        158.5479,
+        1024.0,
+        735.7311
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // SESSION",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        110,
+        58,
+        183.5,
+        19.0
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 85,
+      "sampled_contrast_p05": 12.068
+    },
+    {
+      "text": "44.1 KHZ / MONO",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        832.5,
+        58,
+        183.5,
+        19.0
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 85,
+      "sampled_contrast_p05": 12.103
+    },
+    {
+      "text": "OPEN",
+      "role": "headline",
+      "font": "Syne-ExtraBold.ttf",
+      "font_size": 178,
+      "box": [
+        64,
+        146,
+        859.312,
+        121.5
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 5180,
+      "sampled_contrast_p05": 12.094
+    },
+    {
+      "text": "STUDIO.",
+      "role": "headline",
+      "font": "Syne-ExtraBold.ttf",
+      "font_size": 143,
+      "box": [
+        64,
+        326,
+        945.25,
+        98.0
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 4073,
+      "sampled_contrast_p05": 12.068
+    },
+    {
+      "text": "LATE NIGHT RECORDING / ZINE ARCHIVE NO. 05",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        86,
+        520,
+        488.5,
+        18.5
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 214,
+      "sampled_contrast_p05": 4.997
+    },
+    {
+      "text": "CONDENSER & COBALT LAMP",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        1354,
+        267.5,
+        14.5
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 114,
+      "sampled_contrast_p05": 11.988
+    },
+    {
+      "text": "RL-05 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        873.0,
+        1354,
+        143.0,
+        17.5
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 25,
+      "sampled_contrast_p05": 11.988
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

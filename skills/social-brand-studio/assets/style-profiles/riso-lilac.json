@@ -1,0 +1,47 @@
+{
+  "id": "riso-lilac",
+  "title": "Riso / Lilac",
+  "reference": "eighth visual grammar (Risograph analog zine print, halftone overprint & wide Syne display)",
+  "family": "riso-lilac",
+  "reference_palette_not_brand_default": {
+    "lilac": "#E5DBF7",
+    "violet": "#24163D",
+    "coral": "#FF407D",
+    "lavender": "#9B7CE3"
+  },
+  "typography": {
+    "display": "bundled:syne",
+    "body": "bundled:mono",
+    "serif": "bundled:serif",
+    "case": "wide experimental Syne display headlines layered with risograph monospace zine stamps",
+    "cap_height_leading_ratio": [
+      0.96,
+      1.08
+    ],
+    "headline_coverage": "bold graphic rhythm across lilac paper with offset ink-violet and coral frames"
+  },
+  "photo": [
+    "retro-modern analog synthesizers, vinyl, and studio microphones",
+    "overhead pastel ceramic flat-lays and artisanal bakery props",
+    "translucent coral acrylic prisms and chrome headphones",
+    "uncoated lavender paper stacks and tactile studio objects"
+  ],
+  "signature": [
+    "offset ink-violet and coral drop frames (zero blur)",
+    "halftone dot grids and risograph overprint discs",
+    "corner print registration crosshairs and zine stamps"
+  ],
+  "layout_grammar": [
+    "lilac tactile zine cover with coral overprint disc and offset synth showcase",
+    "deep ink-violet edition frame highlighting overhead bakery still-life",
+    "asymmetric lilac field with coral sunburst emblem and prism audio frame",
+    "fluorescent coral cover anchored by crisp ink-violet zine bar"
+  ],
+  "avoid": [
+    "slick glossy corporate gradients or glassmorphism",
+    "ornate gold luxury hairlines",
+    "muddy warm brown sepia grading",
+    "illegible low-contrast pastel-on-pastel text"
+  ],
+  "pilot_layout": "editorial-riso-lilac"
+}

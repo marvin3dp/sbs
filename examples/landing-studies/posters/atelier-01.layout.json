@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "atelier-01",
+  "title": "Pure form ritual.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#3A1026",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/atelier-01.jpg",
+  "photo_sha256": "bbdb0bf48644263e6e7ca7b1e3ef51783e6498f59fc0ef8130907a7384aee00f",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA / ATELIER",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        68,
+        62,
+        163.0,
+        18.5
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 67,
+      "sampled_contrast_p05": 16.225
+    },
+    {
+      "text": "EDITION NO. 01",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        849.0,
+        62,
+        163.0,
+        14.5
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 84,
+      "sampled_contrast_p05": 8.732
+    },
+    {
+      "text": "PURE",
+      "role": "headline",
+      "font": "BodoniModa-Bold.ttf",
+      "font_size": 134,
+      "box": [
+        68,
+        148,
+        363.53,
+        102.5
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 1000,
+      "sampled_contrast_p05": 16.692
+    },
+    {
+      "text": "FORM.",
+      "role": "headline",
+      "font": "BodoniModa-Bold.ttf",
+      "font_size": 134,
+      "box": [
+        68,
+        282,
+        426.077,
+        103.5
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 1199,
+      "sampled_contrast_p05": 17.306
+    },
+    {
+      "text": "RITUAL.",
+      "role": "headline",
+      "font": "BodoniModa-Bold.ttf",
+      "font_size": 94,
+      "box": [
+        68,
+        416,
+        386.681,
+        73.0
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 590,
+      "sampled_contrast_p05": 9.72
+    },
+    {
+      "text": "BOTANICAL EXTRACTION / TRAVERTINE",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        68,
+        1296,
+        363.5,
+        17.5
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 92,
+      "sampled_contrast_p05": 8.801
+    },
+    {
+      "text": "AP-01 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        869.0,
+        1296,
+        143.0,
+        17.5
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 26,
+      "sampled_contrast_p05": 6.269
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

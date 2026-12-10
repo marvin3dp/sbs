@@ -56,17 +56,17 @@ Installation adds instructions and bundled resources—not vision, image generat
 | **Review** | Gate brand → brief → direction → copy → **actual style pilot** → batch → QA → final. Changed inputs invalidate affected approvals. |
 | **Export** | PNG/JPEG, editable-text SVG, layout JSON, preview, caption/alt, and a final-gated ZIP. No automatic social publishing. |
 
-Seven built-in layout grammars are a starting point, not a promise that every reference is already programmed. The three editorial grammars support portrait **3:4 / 4:5**; four basic layouts also support square/story formats. Complex custom compositions need suitable tools or an extension.
+Built-in layout grammars span **eight editorial visual families** (`3:4 / 4:5` portrait) plus four basic layouts that also support square/story formats. Complex custom compositions need suitable tools or an extension.
 
 [Read the complete workflow →](docs/WORKFLOW.en-US.md) · [Runtime CLI →](skills/social-brand-studio/references/06-runtime-cli.md)
 
-## Two visual families. Ten concept studies.
+## Eight visual families. Forty concept studies.
 
-**Bold / Neon** uses hard photographic contrast, condensed display type, and controlled lime gestures. **Warm / Editorial** uses paper, human-scale photography, deliberate crops, and vermilion accents. Separate systems—not a blended default palette.
+Eight separate visual families—not a blended default palette: **Bold / Neon**, **Warm / Editorial**, **Urban / Emerald**, **Kinetic / Run**, **Studio / Ad**, **Swiss / System**, **Atelier / Plum**, and **Riso / Lilac**.
 
-<img src="assets/readme/study-index.jpg" alt="All ten fictional REKA studies: five black/lime Bold–Neon posters and five paper/vermilion Warm–Editorial posters, each with its own full composition." width="1600">
+<img src="assets/readme/study-index.jpg" alt="All forty fictional REKA studies across eight visual families: Bold–Neon, Warm–Editorial, Urban–Emerald, Kinetic–Run, Studio–Ad, Swiss–System, Atelier–Plum, and Riso–Lilac, five distinct works each." width="1600">
 
-These are **two preserved runtime pilots plus eight landing-only studies**. REKA and the photographed adults are fictional; the photographs are AI-generated. They are not commissioned client work, an approved campaign, or evidence of aesthetic approval. The poster text remains in its original language; the website translates the surrounding descriptions and alt text. Uploaded mood references are not distributed.
+These are **two preserved runtime pilots plus thirty-eight landing studies**. REKA and the photographed adults are fictional; the photographs are AI-generated. They are not commissioned client work, an approved campaign, or evidence of aesthetic approval. The poster text remains in its original language; the website translates the surrounding descriptions and alt text. Uploaded mood references are not distributed.
 
 [Study files and provenance →](examples/landing-studies/README.md) · [Rights and limits →](NOTICE.md)
 

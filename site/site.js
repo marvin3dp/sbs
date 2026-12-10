@@ -9,9 +9,11 @@
   'urban-emerald':{sig:'underline',name:'Urban / Emerald'},
   'kinetic-run':{sig:'underline',name:'Kinetic / Run'},
   'studio-ad':{sig:'pill',name:'Studio / Ad'},
-  'swiss-system':{sig:'grid',name:'Swiss / System'}
+  'swiss-system':{sig:'grid',name:'Swiss / System'},
+  'atelier-plum':{sig:'hairline',name:'Atelier / Plum'},
+  'riso-lilac':{sig:'halftone',name:'Riso / Lilac'}
  };
- const familyToRoute={bold:'editorial-bold',warm:'warm-editorial',emerald:'urban-emerald',kinetic:'kinetic-run',studio:'studio-ad',swiss:'swiss-system'};
+ const familyToRoute={bold:'editorial-bold',warm:'warm-editorial',emerald:'urban-emerald',kinetic:'kinetic-run',studio:'studio-ad',swiss:'swiss-system',atelier:'atelier-plum',riso:'riso-lilac'};
  function useRoute(route){
   const meta=routeMeta[route]||routeMeta['editorial-bold'];
   document.getElementById('f-route').value=route;

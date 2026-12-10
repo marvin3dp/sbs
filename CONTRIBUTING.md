@@ -13,7 +13,7 @@ tools/build_guide.py          stdlib compiler → self-contained Indonesian-defa
 tools/build_site.py           stdlib compiler → English / + Indonesian /id/ in _site/
 tools/build_public_assets.py  optional, maintainer-only image/font/brand asset generation
 assets/                      original SBS branding + reproducible public media
-examples/                    fictional fixtures, two pilots, eight additional studies
+examples/                    fictional fixtures, two pilots, thirty-eight additional studies
 tests/                       Python + optional real-browser regressions
 docs/                        current bilingual guides + clearly historical design records
 ```
@@ -49,7 +49,7 @@ The optional development wrapper commits an npm lockfile for Playwright and its 
 
 This derives thumbnails, WOFF2 fonts, outlined SVG branding, README covers, contact sheet, and social cards from bundled sources. It does **not** request new photos or touch a brand vault. `assets/web/manifest.json` records output and source hashes. Reproduction assumes the same renderer/font-library versions; Pages uses the reviewed, hash-checked committed media and needs only Python's standard library to compile.
 
-The separate `tools/build_landing_studies.py` recreates the eight established poster compositions from the existing photos. Do not run it as an incidental copy/SEO change. Never overwrite the two original pilots or private uploaded references.
+The separate `tools/build_landing_studies.py` recreates the thirty-eight landing study poster compositions across eight visual families from the existing photos. Do not run it as an incidental copy/SEO change. Never overwrite the two original pilots or private uploaded references.
 
 ### Copy and locale changes
 

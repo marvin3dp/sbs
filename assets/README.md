@@ -7,9 +7,9 @@ Original SBS branding uses a condensed **SBS** wordmark inside printer's-registr
 | Folder | Purpose |
 |---|---|
 | `brand/` | Original outlined SVG lockups for light/dark backgrounds; high-contrast favicon. No remote fonts/scripts. |
-| `readme/` | English/Indonesian, light/dark README covers; the ten-study contact sheet. |
+| `readme/` | English/Indonesian, light/dark README covers; the forty-study, eight-family contact sheet. |
 | `social/` | Localized 1200×630 social preview JPEGs, not remote stock placeholders. |
-| `web/prints/` | 320/640px derivatives of the ten unchanged 1080×1440 posters. |
+| `web/prints/` | 320/640px derivatives of the forty unchanged 1080×1440 posters across eight visual families. |
 | `web/fonts/` | WOFF2 format conversions of the bundled Anton, Geist, and Instrument Serif fonts. Glyphs/family names are preserved. |
 | `web/manifest.json` | SHA-256 output/source provenance for the generated publication assets. |
 
@@ -23,7 +23,7 @@ Original code/design composition follows the repository's MIT terms; font files 
 
 Identitas SBS yang orisinal memakai wordmark **SBS** condensed di dalam sudut register cetak: kontrak visual kecil antara kreativitas dan produksi yang disengaja. Kertas/tinta menjadi identitas studio netral; lime dipakai sebagai aksen terkontrol. Studi Warm–Editorial mempertahankan palet kertas/vermilionnya sendiri, bukan diwarnai ulang mengikuti studio.
 
-`brand/` berisi lockup SVG light/dark dan favicon. `readme/` memuat sampul EN/ID untuk dua tema serta contact sheet sepuluh studi. `social/` berisi preview sosial lokal 1200×630. `web/` berisi turunan poster, font WOFF2, serta manifest hash.
+`brand/` berisi lockup SVG light/dark dan favicon. `readme/` memuat sampul EN/ID untuk dua tema serta contact sheet empat puluh studi dalam delapan keluarga visual. `social/` berisi preview sosial lokal 1200×630. `web/` berisi turunan poster, font WOFF2, serta manifest hash.
 
 Aset direproduksi dari source yang sudah ada melalui generator lokal; tidak ada permintaan jaringan, foto baru, upload klien, penulisan vault, atau approval. Hash identik memerlukan versi tool yang sama. Sampul merupakan komposisi lokal poster konsep REKA fiktif, bukan dokumentasi campaign cetak atau klien nyata. Foto bersumber dari generasi AI; unggahan referensi asli tidak dibundel.
 

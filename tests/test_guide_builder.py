@@ -50,7 +50,7 @@ class GuideBuildTests(unittest.TestCase):
     def test_rejects_invalid_color_before_interpolating_into_css(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            for family in ['bold-neon', 'warm-editorial', 'urban-emerald', 'kinetic-run', 'studio-ad', 'swiss-system']:
+            for family in ['bold-neon', 'warm-editorial', 'urban-emerald', 'kinetic-run', 'studio-ad', 'swiss-system', 'atelier-plum', 'riso-lilac']:
                 dest = root / 'examples/profiles' / family / 'brand.json'
                 dest.parent.mkdir(parents=True)
                 profile = json.loads((ROOT / 'examples/profiles' / family / 'brand.json').read_text())

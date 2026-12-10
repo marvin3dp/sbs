@@ -1,0 +1,159 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "atelier-04",
+  "title": "Quiet gold.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#3A1026",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/atelier-04.jpg",
+  "photo_sha256": "00e6295e3674fb47207008c9383d72529dbad10ae10eb3e967998681fd28e167",
+  "photos": [
+    {
+      "box": [
+        420,
+        0,
+        660,
+        1440
+      ],
+      "source_crop": [
+        360.5333,
+        0.0,
+        469.3333,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 22,
+      "box": [
+        48,
+        52,
+        54.0,
+        16.0
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 38,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "NO. 04 / STILLNESS",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        48,
+        118,
+        198.5,
+        17.5
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 49,
+      "sampled_contrast_p05": 8.228
+    },
+    {
+      "text": "QUIET",
+      "role": "headline",
+      "font": "BodoniModa-Bold.ttf",
+      "font_size": 105,
+      "box": [
+        48,
+        290,
+        329.491,
+        106.0
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 708,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "GOLD.",
+      "role": "headline",
+      "font": "BodoniModa-Bold.ttf",
+      "font_size": 107,
+      "box": [
+        48,
+        412,
+        329.26,
+        83.0
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 642,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "crafted in",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 76,
+      "box": [
+        48,
+        558,
+        264.5,
+        57.5
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 278,
+      "sampled_contrast_p05": 8.228
+    },
+    {
+      "text": "stillness.",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 76,
+      "box": [
+        48,
+        642,
+        232.0,
+        57.5
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 244,
+      "sampled_contrast_p05": 8.228
+    },
+    {
+      "text": "CALLA / SILK / BRASS",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        48,
+        1244,
+        220.5,
+        17.5
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 50,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "AP-04 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        48,
+        1360,
+        143.0,
+        17.5
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 29,
+      "sampled_contrast_p05": 8.228
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

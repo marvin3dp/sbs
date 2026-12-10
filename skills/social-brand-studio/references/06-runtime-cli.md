@@ -48,7 +48,7 @@ Untuk versi persis yang diuji, gunakan `requirements-lock.txt`; versi binary whe
 
 `brand-candidate.json` adalah profile saja, bukan hasil wrapper dari `brand show`. `memory.consent=true` harus berdasarkan izin, bukan demi melewati validator. `--by`/`--evidence` adalah catatan audit; command tidak mengautentikasi siapa manusia yang menjawab.
 
-Font bawaan: `bundled:impact` (Anton), `bundled:ui` (Geist), `bundled:serif` (Instrument Serif Italic), `bundled:slab` (Arvo Bold), `bundled:script` (Kaushan Script), `bundled:brush` (Knewave), `bundled:marker` (Caveat Brush), `bundled:tight` (Inter Tight Bold), `bundled:swiss` (Space Grotesk Bold), `bundled:mono` (Space Mono Bold), serta token lama `bundled:condensed`/`bundled:sans` (Barlow). Font custom: impor `--kind font`, lalu pakai `asset:<asset-id>`. Untuk logo, impor `--kind logo`, masukkan asset ID ke `visual.logo_asset`, update/approve profile. Runtime menerima raster PNG/JPEG/WEBP dan font TTF/OTF; rasterisasi logo SVG dengan tool tepercaya bila perlu.
+Font bawaan: `bundled:impact` (Anton), `bundled:ui` (Geist), `bundled:serif` (Instrument Serif Italic), `bundled:slab` (Arvo Bold), `bundled:script` (Kaushan Script), `bundled:brush` (Knewave), `bundled:marker` (Caveat Brush), `bundled:tight` (Inter Tight Bold), `bundled:swiss` (Space Grotesk Bold), `bundled:mono` (Space Mono Bold), `bundled:didone` (Bodoni Moda Bold), `bundled:syne` (Syne ExtraBold), serta token lama `bundled:condensed`/`bundled:sans` (Barlow). Font custom: impor `--kind font`, lalu pakai `asset:<asset-id>`. Untuk logo, impor `--kind logo`, masukkan asset ID ke `visual.logo_asset`, update/approve profile. Runtime menerima raster PNG/JPEG/WEBP dan font TTF/OTF; rasterisasi logo SVG dengan tool tepercaya bila perlu.
 
 ## Job, direction, copy, approvals
 
@@ -61,7 +61,7 @@ Font bawaan: `bundled:impact` (Anton), `bundled:ui` (Geist), `bundled:serif` (In
 "$PY" "$SKILL_DIR/scripts/studio.py" --vault "$VAULT" job approve --brand brand-anda --job campaign-01 --phase copy --by pemilik-brand --evidence 'Persetujuan aktual headline, CTA, caption, fakta dan alt text.'
 ```
 
-IDs post harus p01, p02, dst, berurutan dan sama dengan `brief.count`. `emphasis_lines` zero-based pada baris headline eksplisit; gunakan `\n` untuk mengunci line breaks. Semua warna memakai `#RRGGBB`. `copy.posts[].annotation` opsional saat ini hanya didukung `editorial-warm-collage`; masukkan dan setujui teksnya sebelum render. `brief.style_profile` boleh `bold-neon`, `warm-editorial`, `custom`, atau null. `brief.is_demo` default false; true hanya untuk demo fiktif, bukan campaign pengguna.
+IDs post harus p01, p02, dst, berurutan dan sama dengan `brief.count`. `emphasis_lines` zero-based pada baris headline eksplisit; gunakan `\n` untuk mengunci line breaks. Semua warna memakai `#RRGGBB`. `copy.posts[].annotation` opsional saat ini hanya didukung `editorial-warm-collage`; masukkan dan setujui teksnya sebelum render. `brief.style_profile` boleh `bold-neon`, `warm-editorial`, `urban-emerald`, `kinetic-run`, `studio-ad`, `swiss-system`, `atelier-plum`, `riso-lilac`, `custom`, atau null. `brief.is_demo` default false; true hanya untuk demo fiktif, bukan campaign pengguna.
 
 **Override warna hanya satu campaign:** isi `brief.palette_override`, misalnya `{"accent":"#A83D2B"}`. Token yang tidak disebut tetap dari snapshot brand. Ini perlu approval brief, tidak mengubah brand aktif. Isi `null` untuk tanpa override. Pastikan tidak bertentangan dengan locked elements yang disepakati.
 

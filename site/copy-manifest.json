@@ -1501,6 +1501,96 @@
     },
     "palette.COBALT": {
       "format": "text"
+    },
+    "page.169": {
+      "format": "html"
+    },
+    "page.170": {
+      "format": "html"
+    },
+    "page.171": {
+      "format": "html"
+    },
+    "page.172": {
+      "format": "html"
+    },
+    "page.173": {
+      "format": "html"
+    },
+    "page.174": {
+      "format": "html"
+    },
+    "page.175": {
+      "format": "attr"
+    },
+    "page.176": {
+      "format": "attr"
+    },
+    "page.177": {
+      "format": "attr"
+    },
+    "page.178": {
+      "format": "html"
+    },
+    "page.179": {
+      "format": "html"
+    },
+    "page.180": {
+      "format": "html"
+    },
+    "page.181": {
+      "format": "html"
+    },
+    "page.182": {
+      "format": "html"
+    },
+    "page.183": {
+      "format": "html"
+    },
+    "page.184": {
+      "format": "attr"
+    },
+    "page.185": {
+      "format": "attr"
+    },
+    "page.186": {
+      "format": "attr"
+    },
+    "hero.020": {
+      "format": "html"
+    },
+    "hero.021": {
+      "format": "html"
+    },
+    "form.136": {
+      "format": "html"
+    },
+    "form.137": {
+      "format": "html"
+    },
+    "form.138": {
+      "format": "html"
+    },
+    "form.139": {
+      "format": "html"
+    },
+    "palette.PLUM": {
+      "format": "text"
+    },
+    "palette.GOLD": {
+      "format": "text"
+    },
+    "palette.IVORY": {
+      "format": "text"
+    },
+    "palette.LILAC": {
+      "format": "text"
+    },
+    "palette.VIOLET": {
+      "format": "text"
+    },
+    "palette.CORAL": {
+      "format": "text"
     }
   }
 }
