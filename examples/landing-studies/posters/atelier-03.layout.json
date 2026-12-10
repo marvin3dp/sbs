@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "atelier-03",
+  "title": "Taste without haste.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#FBF6EE",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/atelier-03.jpg",
+  "photo_sha256": "51ab6850901aae25560810c95244c71e23f491eed734cc1ab930286282c41d39",
+  "photos": [
+    {
+      "box": [
+        0,
+        600,
+        1080,
+        840
+      ],
+      "source_crop": [
+        0.0,
+        125.1556,
+        1024.0,
+        796.4444
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA / TABLE",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        52,
+        139.5,
+        18.5
+      ],
+      "fill": "#3A1026",
+      "contrast_samples": 51,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "CULINARY STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        853.0,
+        52,
+        163.0,
+        14.5
+      ],
+      "fill": "#3A1026",
+      "contrast_samples": 74,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "TASTE",
+      "role": "headline",
+      "font": "BodoniModa-Bold.ttf",
+      "font_size": 136,
+      "box": [
+        64,
+        132,
+        445.22,
+        107.0
+      ],
+      "fill": "#3A1026",
+      "contrast_samples": 1019,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "WITHOUT",
+      "role": "headline",
+      "font": "BodoniModa-Bold.ttf",
+      "font_size": 136,
+      "box": [
+        64,
+        266,
+        682.256,
+        105.5
+      ],
+      "fill": "#3A1026",
+      "contrast_samples": 1786,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "HASTE.",
+      "role": "headline",
+      "font": "BodoniModa-Bold.ttf",
+      "font_size": 136,
+      "box": [
+        64,
+        400,
+        492.797,
+        107.0
+      ],
+      "fill": "#3A1026",
+      "contrast_samples": 1245,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "MATTE CERAMIC & BRUSHED BRASS",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1360,
+        319.5,
+        13.0
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 151,
+      "sampled_contrast_p05": 12.669
+    },
+    {
+      "text": "AP-03 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        873.0,
+        1360,
+        143.0,
+        17.5
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 24,
+      "sampled_contrast_p05": 9.235
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

@@ -28,6 +28,8 @@ KINK, KTRACK, KPAPER = '#161615', '#BD391E', '#F4F2EC'
 KSAND = '#E6D17A'
 SINK, STERRA, SPAPER = '#241D1A', '#B65336', '#F6F2EC'
 SWINK, SWBLUE, SWPAPER = '#111317', '#0B3B91', '#EAECEF'
+APLUM, AIVORY, AGOLD, ADEEP = '#3A1026', '#FBF6EE', '#D9B26F', '#240817'
+RLILAC, RVIOLET, RCORAL, RLAV = '#E5DBF7', '#24163D', '#FF407D', '#9B7CE3'
 
 FONT_FILES = {
     'display': 'Anton-Regular.ttf',
@@ -41,6 +43,8 @@ FONT_FILES = {
     'tight': 'InterTight-Bold.ttf',
     'swiss': 'SpaceGrotesk-Bold.ttf',
     'mono': 'SpaceMono-Bold.ttf',
+    'didone': 'BodoniModa-Bold.ttf',
+    'syne': 'Syne-ExtraBold.ttf',
 }
 FONT_NAMES = {
     'display': 'StudyDisplay',
@@ -54,6 +58,8 @@ FONT_NAMES = {
     'tight': 'StudyTight',
     'swiss': 'StudySwiss',
     'mono': 'StudyMono',
+    'didone': 'StudyDidone',
+    'syne': 'StudySyne',
 }
 FONT_OFL = {
     'display': 'anton-OFL.txt',
@@ -67,6 +73,8 @@ FONT_OFL = {
     'tight': 'intertight-OFL.txt',
     'swiss': 'spacegrotesk-OFL.txt',
     'mono': 'spacemono-OFL.txt',
+    'didone': 'bodonimoda-OFL.txt',
+    'syne': 'syne-OFL.txt',
 }
 PILOT = ROOT / 'examples/calibration/bold-neon/p01.jpg'
 ICC = Image.open(PILOT).info.get('icc_profile')
@@ -379,7 +387,7 @@ class Print:
     def footer(self, color=INK, left='IDEAS / PEOPLE / PURPOSE', top=1370):
         self.text(left, 64, top, 20, 'body', color, role='metadata', maxw=640)
         code = self.key.upper()
-        for a, b in [('BOLD', 'BN'), ('WARM', 'WE'), ('EMERALD', 'UE'), ('KINETIC', 'KR'), ('STUDIO', 'SA'), ('SWISS', 'SS')]:
+        for a, b in [('BOLD', 'BN'), ('WARM', 'WE'), ('EMERALD', 'UE'), ('KINETIC', 'KR'), ('STUDIO', 'SA'), ('SWISS', 'SS'), ('ATELIER', 'AP'), ('RISO', 'RL')]:
             code = code.replace(a, b)
         self.text(code + ' / STUDY', 832, top, 18, 'body', color, role='metadata', maxw=184)
 
@@ -881,6 +889,177 @@ def swiss05():
     p.save('Clarity in motion.')
 
 
+# --- New ATELIER / PLUM (atelier-01..05) ---
+
+def atelier01():
+    p = Print('atelier-01', APLUM)
+    p.photo(0, 0, W, H, .5, .58)
+    p.scrim(0, 0, W, 620, APLUM, 220, 'top')
+    p.scrim(0, 1080, W, 360, APLUM, 225, 'bottom')
+    p.rect(36, 36, W - 72, H - 72, None, stroke=AGOLD, width=2)
+    p.text('REKA / ATELIER', 68, 62, 19, 'mono', AIVORY, role='brand', maxw=340)
+    p.text('EDITION NO. 01', 700, 62, 19, 'mono', AGOLD, role='metadata', maxw=312, align='right')
+    p.line([(68, 106), (1012, 106)], AGOLD, 1.5)
+    p.text('PURE', 68, 148, 134, 'didone', AIVORY, maxw=430, tracking=-0.02)
+    p.text('FORM.', 68, 282, 134, 'didone', AIVORY, maxw=430, tracking=-0.02)
+    p.text('RITUAL.', 68, 416, 134, 'didone', AGOLD, maxw=390, tracking=-0.02)
+    p.line([(68, 1265), (1012, 1265)], AGOLD, 1.5)
+    p.text('BOTANICAL EXTRACTION / TRAVERTINE', 68, 1296, 18, 'mono', AIVORY, role='support', maxw=580)
+    p.text('AP-01 / STUDY', 816, 1296, 18, 'mono', AGOLD, role='metadata', maxw=196, align='right')
+    p.save('Pure form ritual.')
+
+
+def atelier02():
+    p = Print('atelier-02', APLUM)
+    p.rect(40, 40, W - 80, H - 80, None, stroke=AGOLD, width=1.5)
+    p.text('REKA / PARFUMERIE', 74, 68, 19, 'mono', AIVORY, role='brand', maxw=360)
+    p.text('SERIES II', 760, 68, 19, 'mono', AGOLD, role='metadata', maxw=246, align='right')
+    p.text('QUIET', 74, 152, 174, 'didone', AIVORY, maxw=932, align='center', tracking=-0.02)
+    p.photo(170, 355, 740, 740, .5, .52, border=AGOLD)
+    p.text('radiance.', 74, 1126, 128, 'serif', AGOLD, maxw=932, align='center')
+    p.line([(74, 1290), (1006, 1290)], AGOLD, 1.5)
+    p.text('CRYSTAL FLACON / BURGUNDY SILK', 74, 1322, 18, 'mono', AIVORY, role='metadata', maxw=560)
+    p.text('AP-02 / STUDY', 810, 1322, 18, 'mono', AGOLD, role='metadata', maxw=196, align='right')
+    p.save('Quiet radiance.')
+
+
+def atelier03():
+    p = Print('atelier-03', AIVORY)
+    p.photo(0, 600, W, 840, .5, .55)
+    p.scrim(0, 1240, W, 200, APLUM, 220, 'bottom')
+    p.rect(0, 0, W, 600, AIVORY)
+    p.text('REKA / TABLE', 64, 52, 19, 'mono', APLUM, role='brand', maxw=320)
+    p.text('CULINARY STUDY', 680, 52, 19, 'mono', APLUM, role='metadata', maxw=336, align='right')
+    p.line([(64, 96), (1016, 96)], APLUM, 1.5)
+    p.text('TASTE', 64, 132, 136, 'didone', APLUM, maxw=952, tracking=-0.025)
+    p.text('WITHOUT', 64, 266, 136, 'didone', APLUM, maxw=952, tracking=-0.025)
+    p.text('HASTE.', 64, 400, 136, 'didone', APLUM, maxw=952, tracking=-0.025)
+    p.line([(64, 560), (1016, 560)], AGOLD, 3)
+    p.text('MATTE CERAMIC & BRUSHED BRASS', 64, 1360, 18, 'mono', AIVORY, role='metadata', maxw=560)
+    p.text('AP-03 / STUDY', 820, 1360, 18, 'mono', AGOLD, role='metadata', maxw=196, align='right')
+    p.save('Taste without haste.')
+
+
+def atelier04():
+    p = Print('atelier-04', APLUM)
+    p.photo(420, 0, 660, H, .65, .55)
+    p.rect(0, 0, 420, H, APLUM)
+    p.line([(420, 0), (420, H)], AGOLD, 2)
+    p.text('REKA', 48, 52, 22, 'mono', AIVORY, role='brand')
+    p.text('NO. 04 / STILLNESS', 48, 118, 18, 'mono', AGOLD, role='metadata', maxw=324)
+    p.text('QUIET', 48, 290, 116, 'didone', AIVORY, maxw=332, tracking=-0.02)
+    p.text('GOLD.', 48, 412, 116, 'didone', AIVORY, maxw=332, tracking=-0.02)
+    p.text('crafted in', 48, 558, 76, 'serif', AGOLD, maxw=332)
+    p.text('stillness.', 48, 642, 76, 'serif', AGOLD, maxw=332)
+    p.line([(48, 1210), (372, 1210)], AGOLD, 1.5)
+    p.text('CALLA / SILK / BRASS', 48, 1244, 18, 'mono', AIVORY, role='support', maxw=324)
+    p.text('AP-04 / STUDY', 48, 1360, 18, 'mono', AGOLD, role='metadata', maxw=324)
+    p.save('Quiet gold.')
+
+
+def atelier05():
+    p = Print('atelier-05', APLUM)
+    p.photo(0, 0, W, H, .5, .45)
+    p.scrim(0, 0, W, 240, APLUM, 185, 'top')
+    p.text('REKA / ARCHITECTURE', 64, 52, 19, 'mono', AIVORY, role='brand', maxw=420)
+    p.text('TRAVERTINE ARCH', 700, 52, 19, 'mono', AGOLD, role='metadata', maxw=316, align='right')
+    p.rect(64, 920, W - 128, 456, AIVORY)
+    p.rect(78, 934, W - 156, 428, None, stroke=AGOLD, width=1.5)
+    p.text('SPACE', 106, 964, 126, 'didone', APLUM, maxw=868, tracking=-0.025)
+    p.text('TO BREATHE.', 106, 1094, 118, 'didone', APLUM, maxw=868, tracking=-0.025)
+    p.line([(106, 1254), (974, 1254)], APLUM, 1.5)
+    p.text('LIMESTONE VAULT / AFTERNOON SUN', 106, 1288, 18, 'mono', APLUM, role='metadata', maxw=560)
+    p.text('AP-05 / STUDY', 778, 1288, 18, 'mono', APLUM, role='metadata', maxw=196, align='right')
+    p.save('Space to breathe.')
+
+
+# --- New RISO / LILAC (riso-01..05) ---
+
+def riso01():
+    p = Print('riso-01', RLILAC)
+    p.grain(7)
+    p.circle(860, 220, 148, fill=RCORAL)
+    for r_i in range(4):
+        for c_i in range(4):
+            p.circle(810 + c_i * 34, 170 + r_i * 34, 4, fill=RVIOLET)
+    p.text('REKA // ZINE', 64, 52, 20, 'mono', RVIOLET, role='brand', maxw=360)
+    p.text('ISSUE 01', 790, 52, 20, 'mono', RVIOLET, role='metadata', maxw=226, align='right')
+    p.text('LOUD', 64, 134, 166, 'syne', RVIOLET, maxw=760, tracking=-0.04)
+    p.text('SIGNAL.', 64, 304, 166, 'syne', RVIOLET, maxw=940, tracking=-0.04)
+    p.rect(80, 540, 936, 700, RCORAL)
+    p.rect(64, 524, 936, 700, RVIOLET)
+    p.photo(72, 532, 920, 684, .5, .62)
+    p.rect(64, 1282, 952, 96, RVIOLET)
+    p.text('ANALOG SYNTHESIS / 240 DPI OVERPRINT', 90, 1316, 19, 'mono', RLILAC, role='support', maxw=640)
+    p.text('RL-01 / STUDY', 794, 1316, 18, 'mono', RCORAL, role='metadata', maxw=196, align='right')
+    p.save('Loud signal.')
+
+
+def riso02():
+    p = Print('riso-02', RVIOLET)
+    p.grain(8)
+    p.text('REKA // PRESS', 64, 52, 20, 'mono', RLILAC, role='brand', maxw=360)
+    p.text('MORNING EDITION', 680, 52, 20, 'mono', RCORAL, role='metadata', maxw=336, align='right')
+    p.rect(80, 148, 936, 710, RCORAL)
+    p.photo(64, 132, 936, 710, .5, .5, border=RLILAC)
+    p.text('FRESH', 64, 898, 166, 'syne', RLILAC, maxw=952, tracking=-0.04)
+    p.text('EDITION.', 64, 1068, 166, 'syne', RCORAL, maxw=952, tracking=-0.04)
+    p.line([(64, 1296), (1016, 1296)], RLILAC, 2)
+    p.text('ARTISAN PASTRY / LILAC TABLE', 64, 1334, 19, 'mono', RLILAC, role='metadata', maxw=560)
+    p.text('RL-02 / STUDY', 820, 1334, 18, 'mono', RCORAL, role='metadata', maxw=196, align='right')
+    p.save('Fresh edition.')
+
+
+def riso03():
+    p = Print('riso-03', RLILAC)
+    p.grain(6)
+    p.circle(235, 310, 168, fill=RCORAL)
+    p.text('REKA // AUDIO', 64, 52, 20, 'mono', RVIOLET, role='brand', maxw=360)
+    p.text('FREQ. 03', 790, 52, 20, 'mono', RVIOLET, role='metadata', maxw=226, align='right')
+    p.text('TACTILE', 64, 166, 144, 'syne', RVIOLET, maxw=952, tracking=-0.04)
+    p.text('FREQ.', 64, 318, 144, 'syne', RVIOLET, maxw=952, tracking=-0.04)
+    p.rect(82, 540, 934, 680, RVIOLET)
+    p.photo(64, 522, 934, 680, .5, .55, border=RVIOLET)
+    p.line([(64, 1292), (1016, 1292)], RVIOLET, 3)
+    p.text('ACRYLIC PRISM & CHROME MONITORING', 64, 1330, 19, 'mono', RVIOLET, role='metadata', maxw=620)
+    p.text('RL-03 / STUDY', 820, 1330, 18, 'mono', RVIOLET, role='metadata', maxw=196, align='right')
+    p.save('Tactile freq.')
+
+
+def riso04():
+    p = Print('riso-04', RCORAL)
+    p.grain(8)
+    p.text('REKA // PAPER', 64, 52, 20, 'mono', RVIOLET, role='brand', maxw=360)
+    p.text('300 GSM UNCOATED', 660, 52, 20, 'mono', RVIOLET, role='metadata', maxw=356, align='right')
+    p.text('INK', 64, 118, 178, 'syne', RVIOLET, maxw=952, tracking=-0.04)
+    p.rect(64, 298, 952, 154, RVIOLET)
+    p.text('ON PAPER.', 88, 324, 118, 'syne', RLILAC, maxw=904, maxh=102, tracking=-0.04)
+    p.rect(80, 514, 936, 720, RVIOLET)
+    p.photo(64, 498, 936, 720, .5, .5, border=RLILAC)
+    p.rect(64, 1278, 952, 98, RVIOLET)
+    p.text('TACTILE STOCK / HANDMADE CERAMIC', 90, 1314, 19, 'mono', RLILAC, role='support', maxw=620)
+    p.text('RL-04 / STUDY', 794, 1314, 18, 'mono', RCORAL, role='metadata', maxw=196, align='right')
+    p.save('Ink on paper.')
+
+
+def riso05():
+    p = Print('riso-05', RLILAC)
+    p.grain(7)
+    p.line([(44, 72), (84, 72)], RVIOLET, 3)
+    p.line([(64, 52), (64, 92)], RVIOLET, 3)
+    p.text('REKA // SESSION', 110, 58, 20, 'mono', RVIOLET, role='brand', maxw=380)
+    p.text('44.1 KHZ / MONO', 680, 58, 20, 'mono', RVIOLET, role='metadata', maxw=336, align='right')
+    p.text('OPEN', 64, 146, 178, 'syne', RVIOLET, maxw=952, tracking=-0.04)
+    p.text('STUDIO.', 64, 326, 152, 'syne', RVIOLET, maxw=952, tracking=-0.04)
+    p.rect(64, 504, 952, 58, RCORAL)
+    p.text('LATE NIGHT RECORDING / ZINE ARCHIVE NO. 05', 86, 520, 19, 'mono', RVIOLET, role='support', maxw=908)
+    p.photo(64, 596, 952, 684, .5, .55, border=RVIOLET)
+    p.line([(64, 1320), (1016, 1320)], RVIOLET, 3)
+    p.text('CONDENSER & COBALT LAMP', 64, 1354, 19, 'mono', RVIOLET, role='metadata', maxw=520)
+    p.text('RL-05 / STUDY', 820, 1354, 18, 'mono', RVIOLET, role='metadata', maxw=196, align='right')
+    p.save('Open studio.')
+
+
 WORKS = [
     ('bold-01', 'bold', 'BN—01', 'Ide berani. Arah baru.', 'Cinematic type / original pilot',
      'Headline dominan, foto fashion gelap, dan satu loop lime yang memegang arah.',
@@ -979,6 +1158,38 @@ WORKS = [
     ('swiss-05', 'swiss', 'SS—05', 'Clarity in motion.', 'Oculus triad / carbon-cobalt bands',
      'Atrium beton spiral diapit pita atas hitam karbon dan pita bawah biru kobalt, menghubungkan arsitektur dengan katalog mono.',
      'Poster atrium beton melingkar dengan pita hitam CLARITY di atas dan pita biru kobalt IN MOTION. di bawah.', None, None, None),
+
+    ('atelier-01', 'atelier', 'AP—01', 'Pure form ritual.', 'Didone botanical / gold hairline',
+     'Foto serum botani amber di atas batu travertine berlatar beludru burgundy gelap; bingkai garis emas tipis dan serif Didone ivory–emas.',
+     'Poster burgundy plum dengan bingkai garis emas, botol serum amber di atas batu travertine, dan tulisan Didone PURE FORM. RITUAL.', None, None, None),
+    ('atelier-02', 'atelier', 'AP—02', 'Quiet radiance.', 'Plum field / framed flacon',
+     'Bidang burgundy plum tenang membingkai flakon kristal dan kuningan di tengah, diapit judul Didone di atas dan italic serif emas di bawah.',
+     'Poster burgundy plum membingkai botol parfum kristal di atas sutra gelap dengan judul QUIET dan radiance. berwarna emas.', None, None, None),
+    ('atelier-03', 'atelier', 'AP—03', 'Taste without haste.', 'Alabaster header / culinary crop',
+     'Separuh atas alabaster ivory menampilkan tiga baris Didone plum kontras tinggi di atas garis emas tebal dan foto tart keramik artisan.',
+     'Poster terbagi alabaster di atas dengan tulisan TASTE WITHOUT HASTE. dan foto tart beri di piring keramik dengan sendok garpu emas di bawah.', None, None, None),
+    ('atelier-04', 'atelier', 'AP—04', 'Quiet gold.', 'Asymmetric rail / floral gold',
+     'Kolom kiri burgundy plum dipisahkan garis vertikal emas dari foto bunga calla lily dan piringan emas, memadukan Didone dan italic.',
+     'Poster dua kolom: sisi kiri burgundy plum bertuliskan QUIET GOLD. crafted in stillness. dan sisi kanan foto bunga calla lily, pita sutra, dan cincin emas.', None, None, None),
+    ('atelier-05', 'atelier', 'AP—05', 'Space to breathe.', 'Travertine vault / ivory editorial band',
+     'Foto lengkungan batu travertine bermandikan cahaya sore menopang kartu editorial ivory bergaris ganda dengan tipografi Didone plum.',
+     'Poster arsitektur lengkungan batu travertine hangat dengan panel editorial ivory bertuliskan SPACE TO BREATHE. di bagian bawah.', None, None, None),
+
+    ('riso-01', 'riso', 'RL—01', 'Loud signal.', 'Lilac zine / coral overprint disc',
+     'Kertas lilac bertekstur grain dengan lingkaran halftone coral, display Syne lebar ink-violet, dan bingkai offset foto synthesizer analog.',
+     'Poster kertas lilac dengan lingkaran coral overprint, tulisan Syne LOUD SIGNAL. dan foto synthesizer analog serta piringan hitam.', None, None, None),
+    ('riso-02', 'riso', 'RL—02', 'Fresh edition.', 'Ink-violet ground / bakery offset',
+     'Latar ink-violet gelap membingkai flat-lay kopi dan croissant berbayangan coral di atas judul Syne dua warna lilac dan coral.',
+     'Poster ink-violet gelap dengan foto croissant dan dua cangkir espresso di atas latar lilac serta tulisan FRESH EDITION.', None, None, None),
+    ('riso-03', 'riso', 'RL—03', 'Tactile freq.', 'Sunburst disc / acrylic audio frame',
+     'Lingkaran coral lembut mengintip di balik tipografi Syne ink-violet, diikuti bingkai offset foto prisma akrilik dan headphone krom.',
+     'Poster lilac dengan lingkaran coral di kiri atas, tulisan TACTILE FREQ. dan foto headphone krom bersama prisma akrilik coral.', None, None, None),
+    ('riso-04', 'riso', 'RL—04', 'Ink on paper.', 'Coral cover / uncoated paper stack',
+     'Sampul coral cerah dengan kontras Syne ink-violet–lilac, menyorot tumpukan kertas riso taktil dan vas keramik lavender.',
+     'Poster coral cerah bertuliskan INK ON PAPER. dengan foto tumpukan kertas bertekstur lilac-coral dan vas keramik lavender.', None, None, None),
+    ('riso-05', 'riso', 'RL—05', 'Open studio.', 'Registration crosshair / night session',
+     'Tanda registrasi cetak di sudut kiri atas, headline Syne bertumpuk di atas pita coral, dan foto mikrofon studio serta lampu kobalt-violet.',
+     'Poster lilac dengan tanda crosshair registrasi, pita coral, tulisan OPEN STUDIO. dan foto mikrofon studio di samping lampu violet.', None, None, None),
 ]
 
 
@@ -1006,12 +1217,12 @@ def write_manifest():
         })
     result = {
         'schema': 'sbs-landing-archive/1',
-        'version': '2.5.0',
-        'scope': '30 unapproved landing studies across 6 visual families: two preserved runtime pilots plus twenty-eight explicitly requested photo-and-poster studies. Not an approved brand feed.',
+        'version': '2.6.0',
+        'scope': '40 unapproved landing studies across 8 visual families: two preserved runtime pilots plus thirty-eight explicitly requested photo-and-poster studies. Not an approved brand feed.',
         'approval': False,
         'writes_to_brand_vault': False,
-        'count': 30,
-        'families': {'bold': 5, 'warm': 5, 'emerald': 5, 'kinetic': 5, 'studio': 5, 'swiss': 5},
+        'count': 40,
+        'families': {'bold': 5, 'warm': 5, 'emerald': 5, 'kinetic': 5, 'studio': 5, 'swiss': 5, 'atelier': 5, 'riso': 5},
         'works': works,
     }
     (OUT / 'manifest.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
@@ -1025,11 +1236,13 @@ def main():
         kinetic01, kinetic02, kinetic03, kinetic04, kinetic05,
         studio01, studio02, studio03, studio04, studio05,
         swiss01, swiss02, swiss03, swiss04, swiss05,
+        atelier01, atelier02, atelier03, atelier04, atelier05,
+        riso01, riso02, riso03, riso04, riso05,
     ]
     for fn in builders:
         fn()
     write_manifest()
-    print('30-work manifest written. No runtime, calibration pilot, approval or brand-vault changes.')
+    print('40-work manifest written. No runtime, calibration pilot, approval or brand-vault changes.')
 
 
 if __name__ == '__main__':

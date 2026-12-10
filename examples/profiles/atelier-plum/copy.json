@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "posts": [
+    {
+      "id": "p01",
+      "headline": "PURE\nFORM.\nRITUAL.",
+      "emphasis_lines": [
+        2
+      ],
+      "subhead": "Quiet craft.",
+      "cta": "NEW EDITORIAL EDITION",
+      "caption": "DEMO BRAND FIKTIF — style-calibration draft, not an approved client campaign.",
+      "alt_text": "Poster 3:4 bergaya Atelier Plum dengan botol serum amber di atas batu travertine, headline Didone PURE FORM. RITUAL. dan garis tipis emas.",
+      "list_items": [],
+      "annotation": ""
+    },
+    {
+      "id": "p02",
+      "headline": "REKA",
+      "emphasis_lines": [],
+      "subhead": "Creative\nby nature.",
+      "cta": "GIVE YOUR IDEAS A POINT OF VIEW.",
+      "caption": "DEMO BRAND FIKTIF. Type-led companion planned after the visual pilot is approved.",
+      "alt_text": "Poster tipografi REKA dalam palet Atelier Plum.",
+      "list_items": []
+    }
+  ]
+}

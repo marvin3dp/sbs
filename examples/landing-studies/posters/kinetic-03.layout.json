@@ -47,7 +47,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 45,
-      "sampled_contrast_p05": 4.338
+      "sampled_contrast_p05": 4.327
     },
     {
       "text": "FREE ENTRY",
@@ -62,7 +62,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 19,
-      "sampled_contrast_p05": 4.242
+      "sampled_contrast_p05": 4.366
     },
     {
       "text": "@REKA.RUNCLUB",
@@ -77,7 +77,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 43,
-      "sampled_contrast_p05": 4.66
+      "sampled_contrast_p05": 4.61
     },
     {
       "text": "SOCIAL RUN",
@@ -92,7 +92,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 4820,
-      "sampled_contrast_p05": 4.054
+      "sampled_contrast_p05": 4.039
     },
     {
       "text": "COFFEE &",
@@ -107,7 +107,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 3830,
-      "sampled_contrast_p05": 10.632
+      "sampled_contrast_p05": 10.623
     },
     {
       "text": "PARTY",
@@ -122,7 +122,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 3109,
-      "sampled_contrast_p05": 5.444
+      "sampled_contrast_p05": 5.413
     },
     {
       "text": "Morning Garden Café",
@@ -137,7 +137,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 238,
-      "sampled_contrast_p05": 9.626
+      "sampled_contrast_p05": 9.762
     },
     {
       "text": "Saturday, 21 November · 06:30 — 09:00 AM",
@@ -167,7 +167,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 45,
-      "sampled_contrast_p05": 16.035
+      "sampled_contrast_p05": 15.984
     },
     {
       "text": "KR-03 / STUDY",
@@ -182,7 +182,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 26,
-      "sampled_contrast_p05": 14.988
+      "sampled_contrast_p05": 15.049
     }
   ],
   "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."

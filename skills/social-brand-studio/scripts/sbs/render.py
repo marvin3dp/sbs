@@ -22,7 +22,8 @@ BUNDLED = {'bundled:condensed': 'BarlowCondensed-Bold.ttf', 'bundled:sans': 'Bar
            'bundled:slab': 'Arvo-Bold.ttf', 'bundled:script': 'KaushanScript-Regular.ttf',
            'bundled:brush': 'Knewave-Regular.ttf', 'bundled:marker': 'CaveatBrush-Regular.ttf',
            'bundled:tight': 'InterTight-Bold.ttf', 'bundled:swiss': 'SpaceGrotesk-Bold.ttf',
-           'bundled:mono': 'SpaceMono-Bold.ttf'}
+           'bundled:mono': 'SpaceMono-Bold.ttf', 'bundled:didone': 'BodoniModa-Bold.ttf',
+           'bundled:syne': 'Syne-ExtraBold.ttf'}
 SRGB = ImageCms.ImageCmsProfile(ImageCms.createProfile('sRGB')).tobytes()
 
 
@@ -112,6 +113,17 @@ class Scene:
             draw.line((cx - r, cy, cx + r, cy), fill=color, width=4)
             draw.line((cx, cy - r, cx, cy + r), fill=color, width=4)
             self.svg_ops.append(f'<line x1="{cx-r}" y1="{cy}" x2="{cx+r}" y2="{cy}" stroke="{color}" stroke-width="4"/><line x1="{cx}" y1="{cy-r}" x2="{cx}" y2="{cy+r}" stroke="{color}" stroke-width="4"/>')
+        elif kind == 'hairline':
+            x1, x2 = round(self.w * .06), round(self.w * .94)
+            draw.line((x1, round(y), x2, round(y)), fill=color, width=2)
+            self.svg_ops.append(f'<line x1="{x1}" y1="{round(y)}" x2="{x2}" y2="{round(y)}" stroke="{color}" stroke-width="2"/>')
+        elif kind == 'halftone':
+            cx, cy = round(self.w * .88), round(y)
+            for row in range(-1, 2):
+                for col in range(-1, 2):
+                    px, py = cx + col * 20, cy + row * 20
+                    draw.ellipse((px - 5, py - 5, px + 5, py + 5), fill=color)
+                    self.svg_ops.append(f'<circle cx="{px}" cy="{py}" r="5" fill="{color}"/>')
         self.operations.append({'op': 'signature', 'kind': kind, 'color': color, 'y': y})
 
     def font(self, token, size):

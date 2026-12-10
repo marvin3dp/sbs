@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "alternatives": [
+    {
+      "id": "a",
+      "title": "Riso / Lilac",
+      "summary": "Kertas lilac bertekstur, display Syne lebar, dan bingkai offset coral overprint."
+    },
+    {
+      "id": "b",
+      "title": "Atelier / Plum",
+      "summary": "Burgundy plum dalam, Didone serif kontras tinggi, dan garis tipis emas."
+    }
+  ],
+  "selected_id": "a",
+  "rationale": "Synthetic reference-profile demonstration, not a user preference or approval.",
+  "palette_strategy": "Use the dedicated riso-lilac palette; never merge visual families.",
+  "photo_direction": "Tactile studio hardware and pastel still life framed inside sharp ink-violet borders.",
+  "posts": [
+    {
+      "id": "p01",
+      "layout": "editorial-riso-lilac",
+      "variant": "light",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.5,
+        0.65
+      ],
+      "photo_intent": "Retro analog synthesizer and vinyl disc on matte lilac paper."
+    },
+    {
+      "id": "p02",
+      "layout": "editorial-type",
+      "variant": "light",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "photo_intent": "Type-led companion in lilac, ink violet, and coral."
+    }
+  ]
+}

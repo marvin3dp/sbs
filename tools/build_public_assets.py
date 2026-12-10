@@ -107,6 +107,8 @@ def study_index(works):
         ('kinetic', 'D / KINETIC—RUN', '#F4F2EC', '#161615', '#BD391E'),
         ('studio', 'E / STUDIO—AD', '#241D1A', '#F6F2EC', '#D9785C'),
         ('swiss', 'F / SWISS—SYSTEM', '#EAECEF', '#111317', '#0B3B91'),
+        ('atelier', 'G / ATELIER—PLUM', '#3A1026', '#FBF6EE', '#D9B26F'),
+        ('riso', 'H / RISO—LILAC', '#E5DBF7', '#24163D', '#FF407D'),
     ]
     im = Image.new('RGB', (1600, 580 * len(families)), PAPER); d = ImageDraw.Draw(im)
     ui = font('Geist[wght].ttf', 20); big = font('Anton-Regular.ttf', 38)

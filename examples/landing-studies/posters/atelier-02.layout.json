@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "atelier-02",
+  "title": "Quiet radiance.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#3A1026",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/atelier-02.jpg",
+  "photo_sha256": "a68892a4104178104b344567ddea1b80023f57b9f91051c3889f02913a67aab7",
+  "photos": [
+    {
+      "box": [
+        170,
+        355,
+        740,
+        740
+      ],
+      "source_crop": [
+        0.0,
+        0.0,
+        1024.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA / PARFUMERIE",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        74,
+        68,
+        197.5,
+        18.5
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 85,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "SERIES II",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        901.5,
+        68,
+        104.5,
+        14.5
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 47,
+      "sampled_contrast_p05": 8.228
+    },
+    {
+      "text": "QUIET",
+      "role": "headline",
+      "font": "BodoniModa-Bold.ttf",
+      "font_size": 174,
+      "box": [
+        266.991,
+        152,
+        546.017,
+        176.5
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 1920,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "radiance.",
+      "role": "headline",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 128,
+      "box": [
+        316.0,
+        1126,
+        448.0,
+        97.0
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 776,
+      "sampled_contrast_p05": 8.228
+    },
+    {
+      "text": "CRYSTAL FLACON / BURGUNDY SILK",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        74,
+        1322,
+        330.5,
+        17.5
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 94,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "AP-02 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        863.0,
+        1322,
+        143.0,
+        17.5
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 25,
+      "sampled_contrast_p05": 8.228
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

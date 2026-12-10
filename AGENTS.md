@@ -24,5 +24,5 @@ This repository packages one portable Agent Skill and its optional local Python 
 - Language is presentation only: preserve form values, brand language, consents, candidate bytes, panel, agent/mode, and artwork state. Preserve native modality, focus, swipe intent, reduced motion and particle behavior.
 - Rebuild `MULAI-DI-SINI.html` and `_site/` after site changes; run Python and all three browser suites. Do not commit `_site/`, browser artifacts, credentials, or private assets.
 - Pages uses only an allowlisted public artifact with local assets, not the whole source tree. Publishing the website never grants client-brand/style/final approval or social-account publishing permission.
-- Preserve the 52 runtime resources and original ten study artworks during landing-only changes; renderer/provider/schema changes need their own review.
+- Preserve the bundled runtime resources (`skills/social-brand-studio/`) and the forty study artworks across eight visual families during landing-only changes; renderer/provider/schema changes need their own review.
 - See `CONTRIBUTING.md` and `docs/README.md` for source/build/language rules.

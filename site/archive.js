@@ -1,4 +1,4 @@
-// SBS Studio Index + 30-work Study Room. Original native UI, no autoplay/network/storage.
+// SBS Studio Index + 40-work Study Room. Original native UI, no autoplay/network/storage.
 (()=>{
  'use strict';
  const $=id=>document.getElementById(id);
@@ -7,9 +7,9 @@
  const works=JSON.parse($('archiveData').textContent).map(w=>({...w,...L.artwork(w.id)}));
  const studies=JSON.parse($('studyData').textContent);
  const reduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
- const names={bold:'Bold / Neon',warm:'Warm / Editorial',emerald:'Urban / Emerald',kinetic:'Kinetic / Run',studio:'Studio / Ad',swiss:'Swiss / System'};
- const familyLetters={bold:'A',warm:'B',emerald:'C',kinetic:'D',studio:'E',swiss:'F'};
- const zoomLabelKeys={bold:'page.123',warm:'page.126',emerald:'page.139',kinetic:'page.148',studio:'page.157',swiss:'page.166'};
+ const names={bold:'Bold / Neon',warm:'Warm / Editorial',emerald:'Urban / Emerald',kinetic:'Kinetic / Run',studio:'Studio / Ad',swiss:'Swiss / System',atelier:'Atelier / Plum',riso:'Riso / Lilac'};
+ const familyLetters={bold:'A',warm:'B',emerald:'C',kinetic:'D',studio:'E',swiss:'F',atelier:'G',riso:'H'};
+ const zoomLabelKeys={bold:'page.123',warm:'page.126',emerald:'page.139',kinetic:'page.148',studio:'page.157',swiss:'page.166',atelier:'page.175',riso:'page.184'};
  const familyWorks=family=>works.filter(w=>w.family===family);
  const position=id=>works.findIndex(w=>w.id===id);
  const normalize=value=>position(value)>=0?value:(familyWorks(value)[0]||works[0]).id;
@@ -83,7 +83,7 @@
 
  // All ten works share one embedded image table. Rear cards never blend the two families.
  const deck=$('workDeck'),hero=$('heroArchive');let active=0;
- const remembered={bold:0,warm:5,emerald:10,kinetic:15,studio:20,swiss:25};
+ const remembered={bold:0,warm:5,emerald:10,kinetic:15,studio:20,swiss:25,atelier:30,riso:35};
  function setPickers(attribute,work){
   document.querySelectorAll('['+attribute+']').forEach(button=>{
    const w=byId(button.getAttribute(attribute)),selected=w.id===work.id;
@@ -152,7 +152,7 @@
  swipe(deck,delta=>show(active+delta));
 
  const dialog=$('artDialog'),dialogImg=$('dialogImage');let gallery=0,dialogFamily='bold';
- const galleryRemembered={bold:0,warm:5,emerald:10,kinetic:15,studio:20,swiss:25};modalBehavior(dialog);
+ const galleryRemembered={bold:0,warm:5,emerald:10,kinetic:15,studio:20,swiss:25,atelier:30,riso:35};modalBehavior(dialog);
  function renderGallery(index,loadImage=false){
   gallery=(index+works.length)%works.length;const work=works[gallery];dialogFamily=work.family;galleryRemembered[work.family]=gallery;
   dialog.dataset.family=work.family;dialog.dataset.work=work.id;

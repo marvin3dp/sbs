@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "riso-02",
+  "title": "Fresh edition.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#24163D",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/riso-02.jpg",
+  "photo_sha256": "d1ec47632190688a0bf14ab8bc34bdc58922d13d5afd4d1e7a66a3c364651879",
+  "photos": [
+    {
+      "box": [
+        64,
+        132,
+        936,
+        710
+      ],
+      "source_crop": [
+        0.0,
+        123.6239,
+        1024.0,
+        776.7521
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // PRESS",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        52,
+        159.0,
+        19.0
+      ],
+      "fill": "#E5DBF7",
+      "contrast_samples": 73,
+      "sampled_contrast_p05": 11.945
+    },
+    {
+      "text": "MORNING EDITION",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        832.5,
+        52,
+        183.5,
+        15.5
+      ],
+      "fill": "#FF407D",
+      "contrast_samples": 107,
+      "sampled_contrast_p05": 4.732
+    },
+    {
+      "text": "FRESH",
+      "role": "headline",
+      "font": "Syne-ExtraBold.ttf",
+      "font_size": 166,
+      "box": [
+        64,
+        898,
+        942.245,
+        113.0
+      ],
+      "fill": "#E5DBF7",
+      "contrast_samples": 5222,
+      "sampled_contrast_p05": 11.909
+    },
+    {
+      "text": "EDITION.",
+      "role": "headline",
+      "font": "Syne-ExtraBold.ttf",
+      "font_size": 134,
+      "box": [
+        64,
+        1068,
+        949.589,
+        91.0
+      ],
+      "fill": "#FF407D",
+      "contrast_samples": 3890,
+      "sampled_contrast_p05": 4.732
+    },
+    {
+      "text": "ARTISAN PASTRY / LILAC TABLE",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        1334,
+        325.5,
+        18.5
+      ],
+      "fill": "#E5DBF7",
+      "contrast_samples": 130,
+      "sampled_contrast_p05": 11.945
+    },
+    {
+      "text": "RL-02 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        873.0,
+        1334,
+        143.0,
+        17.5
+      ],
+      "fill": "#FF407D",
+      "contrast_samples": 25,
+      "sampled_contrast_p05": 4.732
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

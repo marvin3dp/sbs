@@ -65,13 +65,15 @@
 .index-footer a{display:flex;align-items:center;gap:28px;font-size:12px;border-bottom:1px solid currentColor;padding-block:8px;min-height:44px}
 .index-footer a .icon{width:19px;height:19px}
 .index-edition{font-size:8px;letter-spacing:1px}
-/* Hero / one family on the light table, with all thirty works reachable manually. */
+/* Hero / one family on the light table, with all forty works reachable manually. */
 .hero-work{--archive-accent:var(--bold-accent);--archive-orbit-ink:var(--bold-ink)}
 .hero-work[data-family="warm"]{--archive-accent:var(--warm-accent);--archive-orbit-ink:var(--warm-paper)}
 .hero-work[data-family="emerald"]{--archive-accent:var(--emerald-accent);--archive-orbit-ink:var(--emerald-ink)}
 .hero-work[data-family="kinetic"]{--archive-accent:var(--kinetic-accent);--archive-orbit-ink:var(--kinetic-paper)}
 .hero-work[data-family="studio"]{--archive-accent:var(--studio-accent);--archive-orbit-ink:var(--studio-paper)}
 .hero-work[data-family="swiss"]{--archive-accent:var(--swiss-accent);--archive-orbit-ink:var(--swiss-paper)}
+.hero-work[data-family="atelier"]{--archive-accent:var(--atelier-accent);--archive-orbit-ink:var(--atelier-ink)}
+.hero-work[data-family="riso"]{--archive-accent:var(--riso-accent);--archive-orbit-ink:var(--riso-ink)}
 .deck-archive{height:430px}
 .deck-archive .deck-orbit{top:8%;left:16%;width:68%;background:var(--archive-accent);transition:background .25s}
 .deck-archive .deck-orbit>span{right:14%;top:8%;font-size:8px;color:var(--archive-orbit-ink)}
@@ -82,6 +84,8 @@
 .deck-archive .poster-card[data-family="kinetic"]{background:var(--kinetic-ink)}
 .deck-archive .poster-card[data-family="studio"]{background:var(--studio-ink)}
 .deck-archive .poster-card[data-family="swiss"]{background:var(--swiss-paper)}
+.deck-archive .poster-card[data-family="atelier"]{background:var(--atelier-ink)}
+.deck-archive .poster-card[data-family="riso"]{background:var(--riso-paper)}
 .deck-archive .poster-card[data-depth="0"]{transform:translate(calc(-50% + 22px),-48%) rotate(5deg);z-index:3}
 .deck-archive .poster-card[data-depth="1"]{transform:translate(calc(-50% - 42px),-54%) rotate(-10deg);z-index:2}
 .deck-archive .poster-card[data-depth="2"]{transform:translate(calc(-50% + 58px),-54%) rotate(13deg);z-index:1}
@@ -97,9 +101,9 @@
 .hero-work #deckDetail{font-size:10px;line-height:1.45;display:block;margin-top:3px;color:var(--muted)}
 .hero-work .deck-controls{gap:7px}
 .hero-work .deck-controls .icon-button{width:42px;height:42px}
-.deck-files{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:14px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.deck-files button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:42px;padding:8px 10px;background:transparent;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:7.5px;font-weight:550;line-height:1.35;letter-spacing:.4px;text-align:left;transition:background .2s,color .2s}
-.deck-files small{font-size:8.5px;font-weight:400;letter-spacing:0;opacity:.75}
+.deck-files{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:14px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.deck-files button{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:42px;padding:7px 8px;background:transparent;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:6.8px;font-weight:550;line-height:1.35;letter-spacing:.3px;text-align:left;transition:background .2s,color .2s}
+.deck-files small{font-size:8px;font-weight:400;letter-spacing:0;opacity:.75}
 .deck-files [aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .deck-files [data-deck-family="bold"][aria-pressed="true"]{background:var(--bold-ink);color:var(--bold-accent)}
 .deck-files [data-deck-family="warm"][aria-pressed="true"]{background:var(--warm-accent);color:var(--warm-paper)}
@@ -107,6 +111,8 @@
 .deck-files [data-deck-family="kinetic"][aria-pressed="true"]{background:var(--kinetic-accent);color:var(--kinetic-paper)}
 .deck-files [data-deck-family="studio"][aria-pressed="true"]{background:var(--studio-ink);color:var(--studio-paper)}
 .deck-files [data-deck-family="swiss"][aria-pressed="true"]{background:var(--swiss-accent);color:var(--swiss-paper)}
+.deck-files [data-deck-family="atelier"][aria-pressed="true"]{background:var(--atelier-ink);color:var(--atelier-accent)}
+.deck-files [data-deck-family="riso"][aria-pressed="true"]{background:var(--riso-ink);color:var(--riso-accent)}
 .archive-picks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding-top:11px}
 .archive-pick{position:relative;display:grid;grid-template-columns:28px 1fr;align-items:center;gap:6px;min-height:48px;padding:4px;border:1px solid transparent;border-bottom-color:var(--line);background:transparent;min-width:0;text-align:left;transition:border-color .2s,background .2s}
 .archive-pick img{width:28px;aspect-ratio:3/4;object-fit:contain}
@@ -125,7 +131,7 @@
 .study-print>span{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-top:9px;font-size:7px;line-height:1.3;letter-spacing:.3px;min-height:14px}
 .study-print>span::after{content:"+";font-size:13px;line-height:1}
 .study-print:hover img{transform:translateY(-5px) rotate(-2deg)}
-.study-warm .study-print:hover img,.study-kinetic .study-print:hover img,.study-swiss .study-print:hover img{transform:translateY(-5px) rotate(2deg)}
+.study-warm .study-print:hover img,.study-kinetic .study-print:hover img,.study-swiss .study-print:hover img,.study-riso .study-print:hover img{transform:translateY(-5px) rotate(2deg)}
 /* The Study Room / image, manual controls, a real contact sheet and art direction. */
 #artDialog{--dialog-bg:var(--bold-ink);--dialog-fg:var(--bold-paper);--dialog-accent:var(--bold-accent);width:min(1200px,calc(100% - 48px));max-height:calc(100dvh - 48px);margin:auto;padding:0;border:1px solid color-mix(in srgb,var(--dialog-fg) 28%,transparent);border-radius:0;background:var(--dialog-bg);color:var(--dialog-fg);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
 #artDialog[data-family="warm"]{--dialog-bg:var(--warm-paper);--dialog-fg:var(--warm-ink);--dialog-accent:var(--warm-accent)}
@@ -133,6 +139,8 @@
 #artDialog[data-family="kinetic"]{--dialog-bg:var(--kinetic-paper);--dialog-fg:var(--kinetic-ink);--dialog-accent:var(--kinetic-accent)}
 #artDialog[data-family="studio"]{--dialog-bg:var(--studio-paper);--dialog-fg:var(--studio-ink);--dialog-accent:var(--studio-accent)}
 #artDialog[data-family="swiss"]{--dialog-bg:var(--swiss-accent);--dialog-fg:var(--swiss-paper);--dialog-accent:var(--swiss-paper)}
+#artDialog[data-family="atelier"]{--dialog-bg:var(--atelier-ink);--dialog-fg:var(--atelier-paper);--dialog-accent:var(--atelier-accent)}
+#artDialog[data-family="riso"]{--dialog-bg:var(--riso-paper);--dialog-fg:var(--riso-ink);--dialog-accent:var(--riso-accent)}
 #artDialog:not([open]){display:none}
 #artDialog::backdrop{background:rgba(16,17,15,.86);backdrop-filter:blur(7px)}
 .dialog-top{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:minmax(0,1fr) auto auto 44px;align-items:center;gap:16px;padding:15px 26px;background:var(--dialog-bg);border-bottom:1px solid color-mix(in srgb,var(--dialog-fg) 24%,transparent)}
@@ -143,6 +151,7 @@
 #closeDialog:hover{background:var(--dialog-accent);color:var(--dialog-bg);border-color:var(--dialog-accent)}
 #artDialog[data-family="warm"] #closeDialog:hover,#artDialog[data-family="kinetic"] #closeDialog:hover,#artDialog[data-family="studio"] #closeDialog:hover{color:var(--dialog-bg)}
 #artDialog[data-family="swiss"] #closeDialog:hover{color:var(--swiss-ink);background:var(--swiss-paper)}
+#artDialog[data-family="riso"] #closeDialog:hover{color:var(--riso-ink)}
 .dialog-family-select{position:relative;display:inline-flex;align-items:center;min-height:44px;border:1px solid color-mix(in srgb,var(--dialog-fg) 38%,transparent);background:color-mix(in srgb,var(--dialog-fg) 4%,transparent);transition:border-color .2s,background .2s}
 .dialog-family-select:hover,.dialog-family-select:focus-within{border-color:var(--dialog-accent);background:color-mix(in srgb,var(--dialog-fg) 8%,transparent)}
 .dialog-family-swatch{position:absolute;left:13px;width:9px;height:9px;background:var(--dialog-accent);border:1px solid color-mix(in srgb,var(--dialog-fg) 28%,transparent);pointer-events:none}

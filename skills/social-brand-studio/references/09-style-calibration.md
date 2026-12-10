@@ -50,6 +50,8 @@ Jangan mengganti analisis ini dengan lima kata sifat seperti “modern, premium,
 | `editorial-kinetic-run` | Motion/track/charcoal grain + headline brush ekspresif, tag aksen & strip jadwal |
 | `editorial-studio-ad` | Studio/outdoor bersih + grotesque rapat & italic serif, tajuk tengah & pil CTA |
 | `editorial-swiss-grid` | Grid modular beraturan + display geometris & telemetry monospasi |
+| `editorial-atelier-plum` | Bingkai hairline emas + serif Didone kontras tinggi pada latar burgundy plum |
+| `editorial-riso-lilac` | Kertas lilac bertekstur + bingkai offset coral & display Syne lebar |
 | `editorial-type` | Display sangat besar + italic serif, kontras bidang warna, signature yang mengikuti brand |
 
 Ketujuh grammar mendukung 1080×1440 dan 1080×1350 saja. Layout standar tetap tersedia untuk square/story. Jika crop, jumlah aset, logo, atau isi tidak cocok, buat komposisi custom menggunakan tool yang tersedia; jangan memaksanya masuk template.

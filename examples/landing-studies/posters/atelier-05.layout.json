@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "atelier-05",
+  "title": "Space to breathe.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#3A1026",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/atelier-05.jpg",
+  "photo_sha256": "40a6d15505fc5aae0d566d8bf0e6a6781ddba3afd4b2c1125db731a9a55a7ebd",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA / ARCHITECTURE",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        52,
+        221.0,
+        18.5
+      ],
+      "fill": "#FBF6EE",
+      "contrast_samples": 92,
+      "sampled_contrast_p05": 15.022
+    },
+    {
+      "text": "TRAVERTINE ARCH",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        841.5,
+        52,
+        174.5,
+        14.5
+      ],
+      "fill": "#D9B26F",
+      "contrast_samples": 87,
+      "sampled_contrast_p05": 5.907
+    },
+    {
+      "text": "SPACE",
+      "role": "headline",
+      "font": "BodoniModa-Bold.ttf",
+      "font_size": 126,
+      "box": [
+        106,
+        964,
+        414.603,
+        99.5
+      ],
+      "fill": "#3A1026",
+      "contrast_samples": 929,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "TO BREATHE.",
+      "role": "headline",
+      "font": "BodoniModa-Bold.ttf",
+      "font_size": 118,
+      "box": [
+        106,
+        1094,
+        786.414,
+        91.5
+      ],
+      "fill": "#3A1026",
+      "contrast_samples": 1864,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "LIMESTONE VAULT / AFTERNOON SUN",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        106,
+        1288,
+        341.5,
+        17.5
+      ],
+      "fill": "#3A1026",
+      "contrast_samples": 103,
+      "sampled_contrast_p05": 15.225
+    },
+    {
+      "text": "AP-05 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        831.0,
+        1288,
+        143.0,
+        17.5
+      ],
+      "fill": "#3A1026",
+      "contrast_samples": 25,
+      "sampled_contrast_p05": 15.225
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

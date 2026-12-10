@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "riso-04",
+  "title": "Ink on paper.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#FF407D",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/riso-04.jpg",
+  "photo_sha256": "658c45ab138b6372e5d5b6387eaa960a90018dbd0792afefddd45a9988c1fa68",
+  "photos": [
+    {
+      "box": [
+        64,
+        498,
+        936,
+        720
+      ],
+      "source_crop": [
+        0.0,
+        118.1538,
+        1024.0,
+        787.6923
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // PAPER",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        52,
+        159.0,
+        19.0
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 72,
+      "sampled_contrast_p05": 4.822
+    },
+    {
+      "text": "300 GSM UNCOATED",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        820.0,
+        52,
+        196.0,
+        15.5
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 106,
+      "sampled_contrast_p05": 4.789
+    },
+    {
+      "text": "INK",
+      "role": "headline",
+      "font": "Syne-ExtraBold.ttf",
+      "font_size": 178,
+      "box": [
+        64,
+        118,
+        508.416,
+        114.0
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 2722,
+      "sampled_contrast_p05": 4.793
+    },
+    {
+      "text": "ON PAPER.",
+      "role": "headline",
+      "font": "Syne-ExtraBold.ttf",
+      "font_size": 102,
+      "box": [
+        88,
+        324,
+        903.61,
+        69.5
+      ],
+      "fill": "#E5DBF7",
+      "contrast_samples": 2726,
+      "sampled_contrast_p05": 12.574
+    },
+    {
+      "text": "TACTILE STOCK / HANDMADE CERAMIC",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        90,
+        1314,
+        372.0,
+        18.5
+      ],
+      "fill": "#E5DBF7",
+      "contrast_samples": 170,
+      "sampled_contrast_p05": 12.574
+    },
+    {
+      "text": "RL-04 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        847.0,
+        1314,
+        143.0,
+        17.5
+      ],
+      "fill": "#FF407D",
+      "contrast_samples": 29,
+      "sampled_contrast_p05": 4.997
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

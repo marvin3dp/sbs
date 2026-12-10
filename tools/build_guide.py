@@ -32,6 +32,8 @@ FAMILY_DEFS = [
     ('kinetic', 'kinetic-run', 'Kinetic / Run', [('paper', 'PAPER'), ('ink', 'INK'), ('accent', 'TRACK')], {'ink', 'accent'}),
     ('studio', 'studio-ad', 'Studio / Ad', [('paper', 'PAPER'), ('ink', 'INK'), ('accent', 'TERRACOTTA')], {'ink', 'accent'}),
     ('swiss', 'swiss-system', 'Swiss / System', [('paper', 'PAPER'), ('ink', 'INK'), ('accent', 'COBALT')], {'ink', 'accent'}),
+    ('atelier', 'atelier-plum', 'Atelier / Plum', [('ink', 'PLUM'), ('accent', 'GOLD'), ('paper', 'IVORY')], {'ink'}),
+    ('riso', 'riso-lilac', 'Riso / Lilac', [('paper', 'LILAC'), ('ink', 'VIOLET'), ('accent', 'CORAL')], {'ink'}),
 ]
 FAMILIES = [f[0] for f in FAMILY_DEFS]
 FAMILY_NAMES = {f[0]: f[2] for f in FAMILY_DEFS}
@@ -80,7 +82,7 @@ def archive_data():
     works = manifest['works']
     wanted = [f'{family}-{i:02d}' for family in FAMILIES for i in range(1, 6)]
     if [w.get('id') for w in works] != wanted:
-        raise ValueError('Archive must contain thirty ordered, unique artwork IDs')
+        raise ValueError('Archive must contain forty ordered, unique artwork IDs')
     if manifest.get('approval') is not False or manifest.get('writes_to_brand_vault') is not False:
         raise ValueError('Landing studies are never brand approval or vault writes')
     for w in works:
@@ -345,6 +347,7 @@ def render_page(locale='id-ID', mode='portable'):
         '__BOLD_REGISTER__': localized_register(works, 'bold', catalog), '__WARM_REGISTER__': localized_register(works, 'warm', catalog),
         '__EMERALD_REGISTER__': localized_register(works, 'emerald', catalog), '__KINETIC_REGISTER__': localized_register(works, 'kinetic', catalog),
         '__STUDIO_REGISTER__': localized_register(works, 'studio', catalog), '__SWISS_REGISTER__': localized_register(works, 'swiss', catalog),
+        '__ATELIER_REGISTER__': localized_register(works, 'atelier', catalog), '__RISO_REGISTER__': localized_register(works, 'riso', catalog),
         '__FONTS__': font_css(mode, config), '__STUDY_TOKENS__': tokens,
         '__CSS__': (SITE / 'site.css').read_text(), '__DESK_CSS__': (SITE / 'desk.css').read_text(),
         '__ARCHIVE_CSS__': (SITE / 'archive.css').read_text(), '__PUBLICATION_CSS__': (SITE / 'publication.css').read_text(), '__FORM__': (SITE / 'brand-form.html').read_text(),
@@ -354,6 +357,7 @@ def render_page(locale='id-ID', mode='portable'):
         '__BOLD_SWATCHES__': swatches(studies['bold']), '__WARM_SWATCHES__': swatches(studies['warm']),
         '__EMERALD_SWATCHES__': swatches(studies['emerald']), '__KINETIC_SWATCHES__': swatches(studies['kinetic']),
         '__STUDIO_SWATCHES__': swatches(studies['studio']), '__SWISS_SWATCHES__': swatches(studies['swiss']),
+        '__ATELIER_SWATCHES__': swatches(studies['atelier']), '__RISO_SWATCHES__': swatches(studies['riso']),
         '__BRAND__': safe_json(json.loads((ROOT / 'examples/profiles/bold-neon/brand.json').read_text())),
         '__COPY_DATA__': safe_json(payload),
     }
@@ -373,7 +377,7 @@ def main():
     page = render_page()
     out = ROOT / 'MULAI-DI-SINI.html'
     out.write_text(page)
-    print(str(out.relative_to(ROOT)) + ' / ' + format(out.stat().st_size, ',') + ' bytes / en-US + id-ID / 30 artworks / 26 questions / zero remote runtime assets')
+    print(str(out.relative_to(ROOT)) + ' / ' + format(out.stat().st_size, ',') + ' bytes / en-US + id-ID / 40 artworks / 26 questions / zero remote runtime assets')
 
 
 if __name__ == '__main__':

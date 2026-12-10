@@ -1,0 +1,47 @@
+{
+  "id": "atelier-plum",
+  "title": "Atelier / Plum",
+  "reference": "seventh visual grammar (New Editorial high-contrast Didone serif & gold hairline discipline)",
+  "family": "atelier-plum",
+  "reference_palette_not_brand_default": {
+    "plum": "#3A1026",
+    "ivory": "#FBF6EE",
+    "gold": "#D9B26F",
+    "mulberry": "#5E203E"
+  },
+  "typography": {
+    "display": "bundled:didone",
+    "body": "bundled:mono",
+    "serif": "bundled:serif",
+    "case": "high-contrast Didone serif headlines paired with hairline gold rules and tabular monospace metadata",
+    "cap_height_leading_ratio": [
+      1.02,
+      1.14
+    ],
+    "headline_coverage": "generous editorial breathing room anchored by fine gold borders"
+  },
+  "photo": [
+    "botanical glass flacons, travertine plinths, and brushed brass objects",
+    "velvet burgundy drapery and warm directional afternoon light",
+    "artisanal patisserie or tactile stone architectural arches",
+    "rich deep wine shadows without harsh neon flash"
+  ],
+  "signature": [
+    "1-2px brushed gold hairline borders and dividers",
+    "vertical editorial issue markers",
+    "calm ivory typographic bands over dark plum stills"
+  ],
+  "layout_grammar": [
+    "deep plum full-bleed still with gold hairline frame and towering Didone headline",
+    "sculptural centered perfume frame in burgundy field with italic serif whisper",
+    "alabaster ivory upper typographic field over warm culinary photograph",
+    "asymmetric plum index rail beside golden still-life composition"
+  ],
+  "avoid": [
+    "heavy neon strokes or cartoon brush markers",
+    "cluttered multi-sticker collages",
+    "high-saturation cyan or lime accents",
+    "tightly boxed brutalist shadows"
+  ],
+  "pilot_layout": "editorial-atelier-plum"
+}

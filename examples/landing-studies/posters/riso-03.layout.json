@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "riso-03",
+  "title": "Tactile freq.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#E5DBF7",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/riso-03.jpg",
+  "photo_sha256": "f8c8e97c6a10e20789c5d58d55473de646e77a161de99c4d7c05b2f4dba9b5d9",
+  "photos": [
+    {
+      "box": [
+        64,
+        522,
+        934,
+        680
+      ],
+      "source_crop": [
+        0.0,
+        153.1615,
+        1024.0,
+        745.5246
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // AUDIO",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        52,
+        159.0,
+        19.0
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 67,
+      "sampled_contrast_p05": 11.988
+    },
+    {
+      "text": "FREQ. 03",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        918.0,
+        52,
+        98.0,
+        18.5
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 42,
+      "sampled_contrast_p05": 12.22
+    },
+    {
+      "text": "TACTILE",
+      "role": "headline",
+      "font": "Syne-ExtraBold.ttf",
+      "font_size": 137,
+      "box": [
+        64,
+        166,
+        950.464,
+        93.5
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 3664,
+      "sampled_contrast_p05": 4.997
+    },
+    {
+      "text": "FREQ.",
+      "role": "headline",
+      "font": "Syne-ExtraBold.ttf",
+      "font_size": 144,
+      "box": [
+        64,
+        318,
+        723.476,
+        124.5
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 3432,
+      "sampled_contrast_p05": 4.997
+    },
+    {
+      "text": "ACRYLIC PRISM & CHROME MONITORING",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        1330,
+        383.5,
+        14.5
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 191,
+      "sampled_contrast_p05": 12.094
+    },
+    {
+      "text": "RL-03 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        873.0,
+        1330,
+        143.0,
+        17.5
+      ],
+      "fill": "#24163D",
+      "contrast_samples": 24,
+      "sampled_contrast_p05": 12.094
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

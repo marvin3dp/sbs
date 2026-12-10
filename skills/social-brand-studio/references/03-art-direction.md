@@ -83,6 +83,8 @@ Grid preview runtime menempatkan `p01` di kiri atas secara urutan desain. Feed n
 - `editorial-kinetic-run`: foto motion/trail/track, headline brush ekspresif, tag aksen, dan strip jadwal atletik.
 - `editorial-studio-ad`: foto studio/outdoor bersih, tipografi grotesque rapat berpadu italic serif, dan pil aksi membulat.
 - `editorial-swiss-grid`: kertas/kobalt/karbon dengan modul garis tegas, display geometris, dan katalog monospasi.
+- `editorial-atelier-plum`: burgundy plum dalam dengan hairline emas, serif Didone kontras tinggi, dan ruang editorial tenang.
+- `editorial-riso-lilac`: kertas lilac bertekstur dengan bingkai offset ink-violet/coral, display Syne lebar, dan titik halftone.
 - `editorial-type`: headline sangat besar + kontras italic serif.
 
 Tujuh grammar editorial hanya mendukung portrait 3:4/4:5. `detail_crop` adalah koordinat relatif 0..1, bukan crop piksel hardcoded untuk semua foto. Annotation adalah copy yang perlu disetujui, bukan slogan dekoratif bawaan.

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "alternatives": [
+    {
+      "id": "a",
+      "title": "Atelier / Plum",
+      "summary": "Burgundy plum dalam, Didone serif kontras tinggi, dan bingkai garis tipis emas."
+    },
+    {
+      "id": "b",
+      "title": "Riso / Lilac",
+      "summary": "Kertas lilac bertekstur, display Syne lebar, dan aksen coral overprint."
+    }
+  ],
+  "selected_id": "a",
+  "rationale": "Synthetic reference-profile demonstration, not a user preference or approval.",
+  "palette_strategy": "Use the dedicated atelier-plum palette; never merge visual families.",
+  "photo_direction": "Tactile botanical luxury still life with burgundy shadows and clean top negative space.",
+  "posts": [
+    {
+      "id": "p01",
+      "layout": "editorial-atelier-plum",
+      "variant": "dark",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.5,
+        0.55
+      ],
+      "photo_intent": "Amber botanical serum on travertine plinth against deep burgundy velvet."
+    },
+    {
+      "id": "p02",
+      "layout": "editorial-type",
+      "variant": "dark",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "photo_intent": "Type-led companion in plum and alabaster."
+    }
+  ]
+}

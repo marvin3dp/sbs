@@ -502,5 +502,185 @@
     "photo_sha256": "38c035e505684ec3586faca93544aa560cca3af79ffd94e1cc8ed1c55171344f",
     "new_photo": true,
     "approved": false
+  },
+  {
+    "id": "atelier-01",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "bbdb0bf48644263e6e7ca7b1e3ef51783e6498f59fc0ef8130907a7384aee00f",
+    "included_photo": "examples/landing-studies/photos/atelier-01.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "bbdb0bf48644263e6e7ca7b1e3ef51783e6498f59fc0ef8130907a7384aee00f",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "atelier-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "a68892a4104178104b344567ddea1b80023f57b9f91051c3889f02913a67aab7",
+    "included_photo": "examples/landing-studies/photos/atelier-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "a68892a4104178104b344567ddea1b80023f57b9f91051c3889f02913a67aab7",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "atelier-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "51ab6850901aae25560810c95244c71e23f491eed734cc1ab930286282c41d39",
+    "included_photo": "examples/landing-studies/photos/atelier-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "51ab6850901aae25560810c95244c71e23f491eed734cc1ab930286282c41d39",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "atelier-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "00e6295e3674fb47207008c9383d72529dbad10ae10eb3e967998681fd28e167",
+    "included_photo": "examples/landing-studies/photos/atelier-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "00e6295e3674fb47207008c9383d72529dbad10ae10eb3e967998681fd28e167",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "atelier-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "40a6d15505fc5aae0d566d8bf0e6a6781ddba3afd4b2c1125db731a9a55a7ebd",
+    "included_photo": "examples/landing-studies/photos/atelier-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "40a6d15505fc5aae0d566d8bf0e6a6781ddba3afd4b2c1125db731a9a55a7ebd",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "riso-01",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "c714dda03621703be169e5ea651762aae0e1ff04ce5cf695911d7d1c7180f368",
+    "included_photo": "examples/landing-studies/photos/riso-01.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "c714dda03621703be169e5ea651762aae0e1ff04ce5cf695911d7d1c7180f368",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "riso-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "d1ec47632190688a0bf14ab8bc34bdc58922d13d5afd4d1e7a66a3c364651879",
+    "included_photo": "examples/landing-studies/photos/riso-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "d1ec47632190688a0bf14ab8bc34bdc58922d13d5afd4d1e7a66a3c364651879",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "riso-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "f8c8e97c6a10e20789c5d58d55473de646e77a161de99c4d7c05b2f4dba9b5d9",
+    "included_photo": "examples/landing-studies/photos/riso-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "f8c8e97c6a10e20789c5d58d55473de646e77a161de99c4d7c05b2f4dba9b5d9",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "riso-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "658c45ab138b6372e5d5b6387eaa960a90018dbd0792afefddd45a9988c1fa68",
+    "included_photo": "examples/landing-studies/photos/riso-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "658c45ab138b6372e5d5b6387eaa960a90018dbd0792afefddd45a9988c1fa68",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "riso-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "d0e2b692e442e42e27d9acc1c821e832ce9b0b592625a5cd568de24f75fb430f",
+    "included_photo": "examples/landing-studies/photos/riso-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "d0e2b692e442e42e27d9acc1c821e832ce9b0b592625a5cd568de24f75fb430f",
+    "new_photo": true,
+    "approved": false
   }
 ]

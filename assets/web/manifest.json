@@ -186,62 +186,62 @@
     {
       "path": "assets/web/prints/kinetic-01-320.jpg",
       "width": 320,
-      "source_sha256": "e0fcc804af28f6f00d256915d9cc8ff3d9eda6df754bbacd1a7ca182624778d7",
-      "sha256": "80be40deebbba504ac8b5e3203d08fe73c73f4bb235738376feac25a9e601af5"
+      "source_sha256": "ae231ab32ff433a41398e0ec34600d551058f8d1299f66d306ba0d23bb9f4e6b",
+      "sha256": "10ba804c9c9a45b0657a42c2a1d6947902609800ee9909af23861d8674dc109c"
     },
     {
       "path": "assets/web/prints/kinetic-01-640.jpg",
       "width": 640,
-      "source_sha256": "e0fcc804af28f6f00d256915d9cc8ff3d9eda6df754bbacd1a7ca182624778d7",
-      "sha256": "90a542ec951c735429a91647d2b9fe43c345d46acc6a319b5d3917a8ebf6984f"
+      "source_sha256": "ae231ab32ff433a41398e0ec34600d551058f8d1299f66d306ba0d23bb9f4e6b",
+      "sha256": "849571ff1dae579d5bfc4093b53e0bc6dde2ec77f597c2412101c6e3a16f9db9"
     },
     {
       "path": "assets/web/prints/kinetic-02-320.jpg",
       "width": 320,
-      "source_sha256": "ad6961cfec3565383cca2150d37b574e3bd64125969fc213ac2dd98c4e46f1fa",
-      "sha256": "c6eb4cf992a0b493e1b6c16cd6d491e99f5a96b21305afc9454578dd3d168c92"
+      "source_sha256": "a3d6726961685faa61456536c65f473cb28c15af0b9209efcd7e4342b3dcb651",
+      "sha256": "3730b223b629f0404a647b96ea55ca766bfb8bc24588fcb411c0999ab77198e8"
     },
     {
       "path": "assets/web/prints/kinetic-02-640.jpg",
       "width": 640,
-      "source_sha256": "ad6961cfec3565383cca2150d37b574e3bd64125969fc213ac2dd98c4e46f1fa",
-      "sha256": "44ded8d4af1f4c50e025aa6e87085017b1859db4d8fdd1a8d9ce69eb13b62e06"
+      "source_sha256": "a3d6726961685faa61456536c65f473cb28c15af0b9209efcd7e4342b3dcb651",
+      "sha256": "8029b8a93662a1a8b77cbd2021e60172fb254cdcfdcf042bdf60b9e12f80a755"
     },
     {
       "path": "assets/web/prints/kinetic-03-320.jpg",
       "width": 320,
-      "source_sha256": "5eb0842ba40eed76bc4cea9a1cdf6534548a9c912938e097c176ecd2e7f21ff7",
-      "sha256": "ea1ebba8fa7cf576a6e637d0b61f1f738d4c1f5dd47d03e540513e740dae0392"
+      "source_sha256": "e2149c60d3f42d9b45b744c4d3975acfda5f343efa7583904806ef1e24c6d44a",
+      "sha256": "5434377beede490bf8b57d3251af68cabd11c03c1814f02b6d7a58e32dbc23bd"
     },
     {
       "path": "assets/web/prints/kinetic-03-640.jpg",
       "width": 640,
-      "source_sha256": "5eb0842ba40eed76bc4cea9a1cdf6534548a9c912938e097c176ecd2e7f21ff7",
-      "sha256": "0281f8ce4733e2182722582a91722c295a153867f092e4df031034387d0b26ff"
+      "source_sha256": "e2149c60d3f42d9b45b744c4d3975acfda5f343efa7583904806ef1e24c6d44a",
+      "sha256": "ec26cdce9664eaa43d01c91c936989c79594b4807b399db62d8cbca88cc2ffbc"
     },
     {
       "path": "assets/web/prints/kinetic-04-320.jpg",
       "width": 320,
-      "source_sha256": "1b15202022abef609ef40d4e35554933441eedcb64e6980410093c13820f616d",
-      "sha256": "8b30f55a65d8f1d6d849d9467d8f43444e346b00d93ebd3d8ab261ffc40ff79d"
+      "source_sha256": "1a9629f2b3aa1abb570145a52062fe26a75c1a2ce2d1a50d26d9383095be4458",
+      "sha256": "e80e5ee560707157f47c867e6c2c19ed516cfbeead9813973cd6a86ac9483e8a"
     },
     {
       "path": "assets/web/prints/kinetic-04-640.jpg",
       "width": 640,
-      "source_sha256": "1b15202022abef609ef40d4e35554933441eedcb64e6980410093c13820f616d",
-      "sha256": "db2234348ce6da2adcdf4c28f0a81e45896bf512f24c9515d07c6bd664f8792b"
+      "source_sha256": "1a9629f2b3aa1abb570145a52062fe26a75c1a2ce2d1a50d26d9383095be4458",
+      "sha256": "9519305534d1aa43d664dfa577410c590874ec3157e1cf49d90385f08a72f5ac"
     },
     {
       "path": "assets/web/prints/kinetic-05-320.jpg",
       "width": 320,
-      "source_sha256": "623673053b9d9890a672db7f347efb2f98e2999f384a4a3383fc4bef8589a90b",
-      "sha256": "052e9e7e6f8c7929071c9507d352de9a7597cad3f37c113e1db85d92b405f88a"
+      "source_sha256": "5545f0ec0e3871a18c0c0633353ebb5a10f85b9cc79e434ee22e8ff2a3386523",
+      "sha256": "e0a99da6578265efe37bb9385a0661770bc80f3cb04e5f19e7e221561d2aaabf"
     },
     {
       "path": "assets/web/prints/kinetic-05-640.jpg",
       "width": 640,
-      "source_sha256": "623673053b9d9890a672db7f347efb2f98e2999f384a4a3383fc4bef8589a90b",
-      "sha256": "3dd8edace2c3bd15383fab6cca271c1aaeeaf317cd88c321cd9e6c13c1425eed"
+      "source_sha256": "5545f0ec0e3871a18c0c0633353ebb5a10f85b9cc79e434ee22e8ff2a3386523",
+      "sha256": "1d4132de679ebf933b3a9ebbdc55bddff197ec0bd4c70b349932b7b9e67006f8"
     },
     {
       "path": "assets/web/prints/studio-01-320.jpg",
@@ -364,6 +364,126 @@
       "sha256": "b67224cf7a14306771937af5ea2c7d67dba7cf3fa69add99dd4c21c47b85b6e1"
     },
     {
+      "path": "assets/web/prints/atelier-01-320.jpg",
+      "width": 320,
+      "source_sha256": "403c45c39abf0fa87bf87d622dc0b3b46de05b5422358077897c02e7d7beface",
+      "sha256": "5aba89e0325952920609186c17d37c10ec0be094152b0c4e42b38315127ed51c"
+    },
+    {
+      "path": "assets/web/prints/atelier-01-640.jpg",
+      "width": 640,
+      "source_sha256": "403c45c39abf0fa87bf87d622dc0b3b46de05b5422358077897c02e7d7beface",
+      "sha256": "9fdc9be9507340f1d32f3b6452b33586e16ec095d948784286f692229fe359b4"
+    },
+    {
+      "path": "assets/web/prints/atelier-02-320.jpg",
+      "width": 320,
+      "source_sha256": "bcfe61dacb21da58dce43e2dcb32b4695eccec69c2b311b2308ef4cc61be7bcf",
+      "sha256": "1a221f0ce80af1fad15fd5c5bdcc97741490fa5270ff11d1e71685412f907a25"
+    },
+    {
+      "path": "assets/web/prints/atelier-02-640.jpg",
+      "width": 640,
+      "source_sha256": "bcfe61dacb21da58dce43e2dcb32b4695eccec69c2b311b2308ef4cc61be7bcf",
+      "sha256": "7cce5f8461c87d52eb0553bbb80bc2b68209c45a87514e46bd133d27f1f96fbc"
+    },
+    {
+      "path": "assets/web/prints/atelier-03-320.jpg",
+      "width": 320,
+      "source_sha256": "13321b52e65ca8dc5215c55998282a434082cc711ee9751a7266e4b7fabaf399",
+      "sha256": "601b3abee2a55f6815f5dbb58858943f559b27874627dee05fd4ae2d306edb95"
+    },
+    {
+      "path": "assets/web/prints/atelier-03-640.jpg",
+      "width": 640,
+      "source_sha256": "13321b52e65ca8dc5215c55998282a434082cc711ee9751a7266e4b7fabaf399",
+      "sha256": "3b2d2800db344886163d4a074d7b5cab2600121a65aa0f069c886fe9c0241226"
+    },
+    {
+      "path": "assets/web/prints/atelier-04-320.jpg",
+      "width": 320,
+      "source_sha256": "43f5c6654ade6139207851be369254c15855fe9c8aaa2baf8d805215ce8059f5",
+      "sha256": "748918b06acda0c0708e7022973d2efdbc9703f18fdfa1089a7fead40dfc0164"
+    },
+    {
+      "path": "assets/web/prints/atelier-04-640.jpg",
+      "width": 640,
+      "source_sha256": "43f5c6654ade6139207851be369254c15855fe9c8aaa2baf8d805215ce8059f5",
+      "sha256": "93206107632ce1aa40580d0643f9c3aaa5707e85ae7182153c4bbc2bacd21a49"
+    },
+    {
+      "path": "assets/web/prints/atelier-05-320.jpg",
+      "width": 320,
+      "source_sha256": "a3b528165ccce4e453fcca3a94df277163e2f3e97088ce33d621e299816eb036",
+      "sha256": "7186a24980bd0eadeb4086ce98f044135eccab34d4e68f09e5fddbffc53b6430"
+    },
+    {
+      "path": "assets/web/prints/atelier-05-640.jpg",
+      "width": 640,
+      "source_sha256": "a3b528165ccce4e453fcca3a94df277163e2f3e97088ce33d621e299816eb036",
+      "sha256": "f842fc20d03d14c841b770af6656fbe947666376d1af6b1f9576ec7d092bc6c5"
+    },
+    {
+      "path": "assets/web/prints/riso-01-320.jpg",
+      "width": 320,
+      "source_sha256": "609e7d3478b201fccfa7019c4afb0e6ac69e1bfb35fd5c1685092c12301a9e17",
+      "sha256": "ee923bf8242091dcf368c9f2fca69b77c675c0c040feba24de890673053d6abf"
+    },
+    {
+      "path": "assets/web/prints/riso-01-640.jpg",
+      "width": 640,
+      "source_sha256": "609e7d3478b201fccfa7019c4afb0e6ac69e1bfb35fd5c1685092c12301a9e17",
+      "sha256": "8b3dea24a47e18439c958420f7abecb4100c33400e0366b2762947b1f0608b00"
+    },
+    {
+      "path": "assets/web/prints/riso-02-320.jpg",
+      "width": 320,
+      "source_sha256": "e7099bae08b96f468b27b4eb5d723516dec6d9b6b1daff74204620f46a5e4272",
+      "sha256": "edcf1c8ee02042f70daa1a9d2b7af718137f59c00f2dc6ccfa61d04ac687a4cb"
+    },
+    {
+      "path": "assets/web/prints/riso-02-640.jpg",
+      "width": 640,
+      "source_sha256": "e7099bae08b96f468b27b4eb5d723516dec6d9b6b1daff74204620f46a5e4272",
+      "sha256": "32e5589c5e8168c02cf33846062ac942c5724607000ff3d4ef6d949172f0138d"
+    },
+    {
+      "path": "assets/web/prints/riso-03-320.jpg",
+      "width": 320,
+      "source_sha256": "ae90eb5fab7f3e64f0d3ef567a3c94ad44e0e91b8e132da0a7229983f0698986",
+      "sha256": "7a0171bc95c35df91a15bc20fd0d060a440d2053601ab475212a39f660d2ae37"
+    },
+    {
+      "path": "assets/web/prints/riso-03-640.jpg",
+      "width": 640,
+      "source_sha256": "ae90eb5fab7f3e64f0d3ef567a3c94ad44e0e91b8e132da0a7229983f0698986",
+      "sha256": "d5b36ccd3406939661a77fbcf9d5992b2f69abbfb710932a926e8095308f7a28"
+    },
+    {
+      "path": "assets/web/prints/riso-04-320.jpg",
+      "width": 320,
+      "source_sha256": "e9bfacded76e942c37eabca6f20f5dbd4352618895ce477b136da991fdc94ed2",
+      "sha256": "1c4ff7a3ad588e6004eda46a84441562d62dc0d077bf57d1a78f08efc3e6a80c"
+    },
+    {
+      "path": "assets/web/prints/riso-04-640.jpg",
+      "width": 640,
+      "source_sha256": "e9bfacded76e942c37eabca6f20f5dbd4352618895ce477b136da991fdc94ed2",
+      "sha256": "f0d0a49bae47331ce4ca1ef612827a02bc42bba4bb72206b1f5e63d0b1e7936b"
+    },
+    {
+      "path": "assets/web/prints/riso-05-320.jpg",
+      "width": 320,
+      "source_sha256": "ba806666cd4743caf45cde4f867691570aacfd08e583c180843861043c9250a6",
+      "sha256": "e4a60f90ce71ec198a2c6a72d618e201cf1b7a19bf6f713d25ee97323b6efbc8"
+    },
+    {
+      "path": "assets/web/prints/riso-05-640.jpg",
+      "width": 640,
+      "source_sha256": "ba806666cd4743caf45cde4f867691570aacfd08e583c180843861043c9250a6",
+      "sha256": "83e5fb87c9d7237826d3d6e815fd33540fbfa4491a5aa47777f423128fc5c75b"
+    },
+    {
       "path": "assets/web/fonts/Anton-Regular.woff2",
       "source_sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
       "sha256": "e261fbadf359b1387d3685b865818c2b7f650517e13016d77d21e1eb7ab7fae4"
@@ -404,7 +524,7 @@
     },
     {
       "path": "assets/readme/study-index.jpg",
-      "sha256": "d7681e86a9879a9df738654edad68d21e43a03cc9ff47f3b841865182197a4d8"
+      "sha256": "e16b91678f677789412bd6e9f32be689651b663899aa992c8891edeb2ec442b3"
     },
     {
       "path": "assets/brand/favicon.svg",

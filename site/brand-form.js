@@ -6,8 +6,8 @@ const demo=JSON.parse($('demoData').textContent);
 const colorKeys=['primary','secondary','accent','background','text'];
 const colorDefaults=['#D0D1C7','#D0D1C7','#D0D1C7','#D0D1C7','#D0D1C7'];
 const hexRE=/^#[0-9a-fA-F]{6}$/;
-const routeNames={'editorial-bold':'Bold editorial','warm-editorial':'Warm editorial','urban-emerald':'Urban emerald','kinetic-run':'Kinetic run','studio-ad':'Studio ad','swiss-system':'Swiss system'};
-const routeTypography={'editorial-bold':{display:'bundled:impact',body:'bundled:ui',serif:'bundled:serif'},'warm-editorial':{display:'bundled:impact',body:'bundled:ui',serif:'bundled:serif'},'urban-emerald':{display:'bundled:slab',body:'bundled:ui',serif:'bundled:script'},'kinetic-run':{display:'bundled:brush',body:'bundled:condensed',serif:'bundled:marker'},'studio-ad':{display:'bundled:tight',body:'bundled:ui',serif:'bundled:serif'},'swiss-system':{display:'bundled:swiss',body:'bundled:mono',serif:'bundled:swiss'}};
+const routeNames={'editorial-bold':'Bold editorial','warm-editorial':'Warm editorial','urban-emerald':'Urban emerald','kinetic-run':'Kinetic run','studio-ad':'Studio ad','swiss-system':'Swiss system','atelier-plum':'Atelier plum','riso-lilac':'Riso lilac'};
+const routeTypography={'editorial-bold':{display:'bundled:impact',body:'bundled:ui',serif:'bundled:serif'},'warm-editorial':{display:'bundled:impact',body:'bundled:ui',serif:'bundled:serif'},'urban-emerald':{display:'bundled:slab',body:'bundled:ui',serif:'bundled:script'},'kinetic-run':{display:'bundled:brush',body:'bundled:condensed',serif:'bundled:marker'},'studio-ad':{display:'bundled:tight',body:'bundled:ui',serif:'bundled:serif'},'swiss-system':{display:'bundled:swiss',body:'bundled:mono',serif:'bundled:swiss'},'atelier-plum':{display:'bundled:didone',body:'bundled:mono',serif:'bundled:serif'},'riso-lilac':{display:'bundled:syne',body:'bundled:mono',serif:'bundled:serif'}};
 let step=0,currentCandidate=null,copyOperation=0;
 let statusState={key:'form.067',kind:'',params:{}};
 function status(key,kind='',params={}){statusState={key,kind,params};renderStatus();}

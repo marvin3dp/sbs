@@ -47,7 +47,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 2430,
-      "sampled_contrast_p05": 3.233
+      "sampled_contrast_p05": 3.227
     },
     {
       "text": "5KM",
@@ -62,7 +62,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 1432,
-      "sampled_contrast_p05": 6.519
+      "sampled_contrast_p05": 6.571
     },
     {
       "text": "SATURDAY,",
@@ -77,7 +77,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 185,
-      "sampled_contrast_p05": 6.863
+      "sampled_contrast_p05": 7.191
     },
     {
       "text": "19 DECEMBER",
@@ -92,7 +92,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 223,
-      "sampled_contrast_p05": 8.3
+      "sampled_contrast_p05": 8.297
     },
     {
       "text": "2026",
@@ -107,7 +107,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 84,
-      "sampled_contrast_p05": 13.184
+      "sampled_contrast_p05": 13.13
     },
     {
       "text": "at Pine Ridge City Park",
@@ -137,7 +137,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 74,
-      "sampled_contrast_p05": 14.218
+      "sampled_contrast_p05": 14.148
     },
     {
       "text": "KR-04 / STUDY",
@@ -152,7 +152,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 27,
-      "sampled_contrast_p05": 13.18
+      "sampled_contrast_p05": 13.103
     }
   ],
   "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."

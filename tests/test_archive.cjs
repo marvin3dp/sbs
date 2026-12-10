@@ -13,17 +13,17 @@ async function loopFocus(page,dialog){
 (async()=>{
  const browser=await chromium.launch({headless:true,args:['--no-sandbox']});const context=await browser.newContext({viewport:{width:1440,height:1000}});const page=await context.newPage();monitor(page);await page.goto(URL);await ready(page);
  const works=JSON.parse(await page.locator('#archiveData').textContent()),images=JSON.parse(await page.locator('#artData').textContent());
- check('archive exposes exactly thirty stable, unique works',works.length===30&&new Set(works.map(w=>w.id)).size===30);
- check('families remain five each across six families, without approval',['bold','warm','emerald','kinetic','studio','swiss'].every(f=>works.filter(w=>w.family===f).length===5)&&works.every(w=>w.approved===false));
- for(let i=0;i<30;i++){
+ check('archive exposes exactly forty stable, unique works',works.length===40&&new Set(works.map(w=>w.id)).size===40);
+ check('families remain five each across eight families, without approval',['bold','warm','emerald','kinetic','studio','swiss','atelier','riso'].every(f=>works.filter(w=>w.family===f).length===5)&&works.every(w=>w.approved===false));
+ for(let i=0;i<40;i++){
   const w=works[i];check('hero reaches '+w.id,(await page.locator('#workDeck').getAttribute('data-active'))===w.id);
   check('hero uses actual poster bytes '+w.id,(await page.locator('[data-deck-slot="current"] img').getAttribute('src'))===images[w.id]);
   check('rear cards stay inside '+w.family+' for '+w.id,(await page.locator('#workDeck .poster-card').evaluateAll(es=>new Set(es.map(e=>e.dataset.family)).size))===1);
   await page.locator('#deckNext').click();
  }
- check('thirty next steps wrap exactly to the first work',(await page.locator('#deckCount').innerText())==='01 / 30');
+ check('forty next steps wrap exactly to the first work',(await page.locator('#deckCount').innerText())==='01 / 40');
  await page.waitForTimeout(700);check('hero does not autoplay',(await page.locator('#workDeck').getAttribute('data-active'))==='bold-01');
- await page.locator('[data-deck-slot="current"]').focus();await page.keyboard.press('End');check('hero End reaches work thirty',(await page.locator('#workDeck').getAttribute('data-active'))==='swiss-05');await page.keyboard.press('Home');
+ await page.locator('[data-deck-slot="current"]').focus();await page.keyboard.press('End');check('hero End reaches work forty',(await page.locator('#workDeck').getAttribute('data-active'))==='riso-05');await page.keyboard.press('Home');
  check('hero Home and focused control are stable',(await page.locator('#workDeck').getAttribute('data-active'))==='bold-01'&&(await page.evaluate(()=>document.activeElement.dataset.deckSlot))==='current');
  await page.locator('[data-deck-pick="bold-03"]').click();await page.keyboard.press('ArrowRight');
  check('hero thumbnails have real roving arrow navigation',(await page.locator('#workDeck').getAttribute('data-active'))==='bold-04'&&(await page.evaluate(()=>document.activeElement.dataset.deckPick))==='bold-04');
@@ -41,7 +41,7 @@ async function loopFocus(page,dialog){
   await page.locator('#closeDialog').click();check('popup returns focus to register '+w.id,(await page.evaluate(()=>document.activeElement.dataset.zoom))===w.id);
  }
  await page.locator('[data-zoom="bold-01"]').click();
- for(let i=0;i<30;i++){
+ for(let i=0;i<40;i++){
   check('popup manual sequence reaches '+works[i].id,(await page.locator('#artDialog').getAttribute('data-work'))===works[i].id);
   await page.locator('#dialogNext').click();check('next keeps its focused control '+i,(await page.evaluate(()=>document.activeElement.id))==='dialogNext');
  }
@@ -75,7 +75,7 @@ async function loopFocus(page,dialog){
  await page.setViewportSize({width:1024,height:900});await page.locator('#menuButton').click();await page.setViewportSize({width:1440,height:900});await page.waitForFunction(()=>!document.getElementById('navigationDialog').open);
  check('tablet-to-desktop resize never leaves a hidden modal lock',(await page.evaluate(()=>document.body.style.overflow))===''&&(await page.locator('#menuButton').getAttribute('aria-expanded'))==='false');
  await page.emulateMedia({reducedMotion:'reduce'});await page.locator('[data-deck-slot="current"]').focus();await page.keyboard.press('End');
- check('reduced-motion archive remains fully usable',(await page.locator('#workDeck').getAttribute('data-active'))==='swiss-05'&&await page.locator('.poster-card').first().evaluate(e=>getComputedStyle(e).transitionDuration==='0s'));
+ check('reduced-motion archive remains fully usable',(await page.locator('#workDeck').getAttribute('data-active'))==='riso-05'&&await page.locator('.poster-card').first().evaluate(e=>getComputedStyle(e).transitionDuration==='0s'));
  // Real Chromium touch input, not just changing a dataset or calling click().
  const mobile=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2});const phone=await mobile.newPage();monitor(phone);await phone.goto(URL);await ready(phone);
  await phone.locator('#workDeck').evaluate(e=>e.scrollIntoView({behavior:'instant',block:'center'}));const area=await phone.locator('#workDeck').boundingBox();const cdp=await mobile.newCDPSession(phone);const x=area.x+area.width*.72,y=area.y+area.height*.55;
@@ -84,7 +84,7 @@ async function loopFocus(page,dialog){
  check('swipe does not accidentally open the enlargement',!(await phone.locator('#artDialog').isVisible()));
  // A horizontal swipe must not eat the next genuine navigation tap.
  await phone.locator('#menuButton').tap();check('real touch opens the full-screen index',await phone.locator('#navigationDialog').isVisible());await phone.locator('#closeNavigation').tap();
- await phone.locator('[data-zoom="swiss-05"]').tap();
+ await phone.locator('[data-zoom="riso-05"]').tap();
  const photo=await phone.locator('.dialog-image').boundingBox(),px=photo.x+photo.width*.7,py=photo.y+photo.height*.5;
  await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:px,y:py}]});await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:px-75,y:py+1}]});await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
  check('real touch swipe also reaches the next poster in the popup',(await phone.locator('#artDialog').getAttribute('data-work'))==='bold-01');
@@ -95,12 +95,12 @@ async function loopFocus(page,dialog){
  await phone.waitForFunction(y=>scrollY!==y,beforeScroll);
  check('vertical touch still scrolls the page without changing artwork',(await phone.locator('#workDeck').getAttribute('data-active'))==='bold-01');
  await mobile.close();
- // Opaque-origin viewer: both native dialogs and all thirty inline images stay local.
+ // Opaque-origin viewer: both native dialogs and all forty inline images stay local.
  const host=await context.newPage();monitor(host);await host.setViewportSize({width:768,height:900});await host.setContent('<style>body{margin:0}iframe{border:0;width:100vw;height:100vh}</style><iframe sandbox="allow-scripts"></iframe>');await host.locator('iframe').evaluate((e,html)=>e.srcdoc=html,fs.readFileSync(path.join(ROOT,'MULAI-DI-SINI.html'),'utf8'));
  const frame=await (await host.locator('iframe').elementHandle()).contentFrame();await frame.waitForSelector('#hero-title');await frame.evaluate(()=>document.fonts.ready);
  await frame.locator('#menuButton').click();check('tablet index works in opaque-origin allow-scripts viewer',await frame.locator('#navigationDialog').isVisible());await frame.locator('#closeNavigation').click();
- await frame.locator('[data-deck-slot="current"]').focus();await host.keyboard.press('End');check('all thirty works remain reachable in sandbox',(await frame.locator('#workDeck').getAttribute('data-active'))==='swiss-05');
- await frame.locator('[data-zoom="swiss-05"]').click();check('new-poster enlargement works in sandbox',(await frame.locator('#artDialog').getAttribute('data-work'))==='swiss-05');await frame.locator('#closeDialog').click();
+ await frame.locator('[data-deck-slot="current"]').focus();await host.keyboard.press('End');check('all forty works remain reachable in sandbox',(await frame.locator('#workDeck').getAttribute('data-active'))==='riso-05');
+ await frame.locator('[data-zoom="riso-05"]').click();check('new-poster enlargement works in sandbox',(await frame.locator('#artDialog').getAttribute('data-work'))==='riso-05');await frame.locator('#closeDialog').click();
  check('archive makes zero external HTTP(S) requests',remote.length===0);check('archive and index produce zero page errors',errors.length===0);
- const report={landingVersion:'2.4.0',scope:'Studio Index and thirty unapproved landing studies',engine:'Playwright Chromium',assertionCount:checks.length,assertions:checks,viewports:dimensions,realTouchSwipe:true,opaqueOriginSandbox:true,remoteRequests:remote.length,pageErrors:errors,notVisualApproval:true};fs.writeFileSync(path.join(ROOT,'.test-artifacts','archive-report.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));await browser.close();
+ const report={landingVersion:'2.6.0',scope:'Studio Index and forty unapproved landing studies',engine:'Playwright Chromium',assertionCount:checks.length,assertions:checks,viewports:dimensions,realTouchSwipe:true,opaqueOriginSandbox:true,remoteRequests:remote.length,pageErrors:errors,notVisualApproval:true};fs.writeFileSync(path.join(ROOT,'.test-artifacts','archive-report.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));await browser.close();
 })().catch(e=>{console.error(e);process.exit(1)});
