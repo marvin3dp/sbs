@@ -68,4 +68,4 @@ Deliver actual files when tools permit. Mark prompt-only work as not rendered, n
 
 ## About the examples
 
-The two REKA pilots and thirty-eight landing studies demonstrate eight isolated visual families. Setup approvals are fictional fixtures; user aesthetic/style/final approval is still pending. They are not an approved client campaign. [Provenance and rights](../NOTICE.md)
+The two REKA pilots and fifty-eight landing studies demonstrate twelve isolated visual families. Setup approvals are fictional fixtures; user aesthetic/style/final approval is still pending. They are not an approved client campaign. [Provenance and rights](../NOTICE.md)

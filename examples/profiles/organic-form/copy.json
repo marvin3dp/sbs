@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "posts": [
+    {
+      "id": "p01",
+      "headline": "Living\nClay & Form.",
+      "emphasis_lines": [
+        1
+      ],
+      "subhead": "Shaped by hand.",
+      "cta": "BIOPHILIC CRAFT ARCHIVE",
+      "caption": "DEMO BRAND FIKTIF — style-calibration draft, not an approved client campaign.",
+      "alt_text": "Poster 3:4 bergaya Organic Form dengan vas tanah liat berbintik dan ranting zaitun di atas linen gandum, headline Fraunces Living Clay & Form.",
+      "list_items": [],
+      "annotation": ""
+    },
+    {
+      "id": "p02",
+      "headline": "REKA",
+      "emphasis_lines": [],
+      "subhead": "Rooted\nin craft.",
+      "cta": "GIVE YOUR IDEAS A POINT OF VIEW.",
+      "caption": "DEMO BRAND FIKTIF. Type-led companion planned after the visual pilot is approved.",
+      "alt_text": "Poster tipografi REKA dalam palet Organic Form.",
+      "list_items": []
+    }
+  ]
+}

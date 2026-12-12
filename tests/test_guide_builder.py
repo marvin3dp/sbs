@@ -39,18 +39,32 @@ class GuideBuildTests(unittest.TestCase):
             self.assertEqual(profile['colors'], {
                 'ink': palette['text'], 'paper': palette['background'], 'accent': palette['primary'],
             })
-            self.assertEqual(len(profile['swatches']), 3)
+            self.assertEqual(len(profile['swatches']), 5)
 
-    def test_unused_bold_pink_and_violet_are_not_presented_as_pilot_colors(self):
-        bold = builder.study_data()['bold']
-        colors = {s['hex'] for s in bold['swatches']}
-        self.assertEqual(colors, {'#10110F', '#D8FF3E', '#F3F2E7'})
-        self.assertTrue(colors.isdisjoint({'#FF75B8', '#7939ED'}))
+    def test_all_twelve_profiles_expose_five_distinct_palette_swatches(self):
+        for family, profile in builder.study_data().items():
+            brand = json.loads((ROOT / 'examples/profiles' / profile['family'] / 'brand.json').read_text())
+            palette = brand['visual']['palette']
+            colors = {s['hex'] for s in profile['swatches']}
+            expected = {v.upper() for v in palette.values()}
+            self.assertEqual(len(expected), 5, family)
+            self.assertEqual(colors, expected, family)
+            for s in profile['swatches']:
+                self.assertEqual(s['label'], s['label'].upper(), family)
+                self.assertNotIn(s['label'], {'INK', 'PAPER'}, family)
+
+    def test_all_palette_translations_are_uppercase_color_names(self):
+        _, catalogs, _ = builder.load_publication()
+        for locale, catalog in catalogs.items():
+            for key, value in catalog['messages'].items():
+                if key.startswith('palette.'):
+                    self.assertEqual(value, value.upper(), f'{locale}:{key}')
+                    self.assertNotIn(value, {'INK', 'PAPER', 'TINTA', 'KERTAS'}, f'{locale}:{key}')
 
     def test_rejects_invalid_color_before_interpolating_into_css(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            for family in ['bold-neon', 'warm-editorial', 'urban-emerald', 'kinetic-run', 'studio-ad', 'swiss-system', 'atelier-plum', 'riso-lilac']:
+            for family in ['bold-neon', 'warm-editorial', 'urban-emerald', 'kinetic-run', 'studio-ad', 'swiss-system', 'atelier-plum', 'riso-lilac', 'quiet-luxe', 'organic-form', 'y2k-pop', 'bauhaus-mod']:
                 dest = root / 'examples/profiles' / family / 'brand.json'
                 dest.parent.mkdir(parents=True)
                 profile = json.loads((ROOT / 'examples/profiles' / family / 'brand.json').read_text())

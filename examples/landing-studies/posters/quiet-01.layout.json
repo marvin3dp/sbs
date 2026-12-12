@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "quiet-01",
+  "title": "Quiet form.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#F4F1EA",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/quiet-01.jpg",
+  "photo_sha256": "6602e5a87c9004ae8b3aea990bc11fa4332ad74ceeba1d9a440a260380ab4c52",
+  "photos": [
+    {
+      "box": [
+        88,
+        146,
+        904,
+        760
+      ],
+      "source_crop": [
+        0.0,
+        84.8198,
+        1024.0,
+        860.885
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // GALLERY",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        56,
+        185.17,
+        13.5
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 34,
+      "sampled_contrast_p05": 14.838
+    },
+    {
+      "text": "EDITION 09",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 19,
+      "box": [
+        898.974,
+        56,
+        117.026,
+        13.5
+      ],
+      "fill": "#5C544B",
+      "contrast_samples": 15,
+      "sampled_contrast_p05": 6.416
+    },
+    {
+      "text": "QUIET",
+      "role": "headline",
+      "font": "CormorantGaramond-SemiBold.ttf",
+      "font_size": 136,
+      "box": [
+        64,
+        962,
+        407.0,
+        123.5
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 747,
+      "sampled_contrast_p05": 14.829
+    },
+    {
+      "text": "FORM.",
+      "role": "headline",
+      "font": "CormorantGaramond-SemiBold.ttf",
+      "font_size": 136,
+      "box": [
+        64,
+        1094,
+        411.5,
+        88.5
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 765,
+      "sampled_contrast_p05": 14.829
+    },
+    {
+      "text": "Stillness speaks.",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 54,
+      "box": [
+        64,
+        1236,
+        305.0,
+        51.5
+      ],
+      "fill": "#5C544B",
+      "contrast_samples": 230,
+      "sampled_contrast_p05": 6.416
+    },
+    {
+      "text": "TRAVERTINE & BOUCLE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1348,
+        220.416,
+        13.0
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 55,
+      "sampled_contrast_p05": 14.838
+    },
+    {
+      "text": "QL-01 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        905.0,
+        1348,
+        111.0,
+        15.0
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 26,
+      "sampled_contrast_p05": 14.829
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

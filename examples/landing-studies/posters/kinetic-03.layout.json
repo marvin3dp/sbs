@@ -47,7 +47,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 45,
-      "sampled_contrast_p05": 4.327
+      "sampled_contrast_p05": 4.292
     },
     {
       "text": "FREE ENTRY",
@@ -62,7 +62,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 19,
-      "sampled_contrast_p05": 4.366
+      "sampled_contrast_p05": 4.355
     },
     {
       "text": "@REKA.RUNCLUB",
@@ -77,7 +77,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 43,
-      "sampled_contrast_p05": 4.61
+      "sampled_contrast_p05": 4.633
     },
     {
       "text": "SOCIAL RUN",
@@ -92,7 +92,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 4820,
-      "sampled_contrast_p05": 4.039
+      "sampled_contrast_p05": 4.046
     },
     {
       "text": "COFFEE &",
@@ -107,7 +107,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 3830,
-      "sampled_contrast_p05": 10.623
+      "sampled_contrast_p05": 10.636
     },
     {
       "text": "PARTY",
@@ -122,7 +122,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 3109,
-      "sampled_contrast_p05": 5.413
+      "sampled_contrast_p05": 5.428
     },
     {
       "text": "Morning Garden Café",
@@ -137,7 +137,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 238,
-      "sampled_contrast_p05": 9.762
+      "sampled_contrast_p05": 9.842
     },
     {
       "text": "Saturday, 21 November · 06:30 — 09:00 AM",
@@ -152,7 +152,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 147,
-      "sampled_contrast_p05": 8.389
+      "sampled_contrast_p05": 8.368
     },
     {
       "text": "5K SOCIAL PACE / ALL LEVELS",
@@ -167,7 +167,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 45,
-      "sampled_contrast_p05": 15.984
+      "sampled_contrast_p05": 15.913
     },
     {
       "text": "KR-03 / STUDY",
@@ -182,7 +182,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 26,
-      "sampled_contrast_p05": 15.049
+      "sampled_contrast_p05": 15.032
     }
   ],
   "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."

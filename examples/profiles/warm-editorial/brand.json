@@ -22,8 +22,8 @@
   "visual": {
     "palette": {
       "primary": "#B92A1E",
-      "secondary": "#EFEADB",
-      "accent": "#B92A1E",
+      "secondary": "#B9A590",
+      "accent": "#7B5841",
       "background": "#EFEADB",
       "text": "#11110F"
     },

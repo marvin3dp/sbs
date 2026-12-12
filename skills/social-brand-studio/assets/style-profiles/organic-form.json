@@ -1,0 +1,47 @@
+{
+  "id": "organic-form",
+  "title": "Organic / Form",
+  "reference": "tenth visual grammar (biophilic wabi-sabi craft, rounded pebble apertures & warm Fraunces serif)",
+  "family": "organic-form",
+  "reference_palette_not_brand_default": {
+    "oat": "#F4EFE4",
+    "moss": "#232B1E",
+    "olive": "#5B7048",
+    "clay": "#C67D53"
+  },
+  "typography": {
+    "display": "bundled:fraunces",
+    "body": "bundled:sans",
+    "serif": "bundled:serif",
+    "case": "soft-terminal Fraunces display typography paired with warm botanical Barlow metadata",
+    "cap_height_leading_ratio": [
+      1.0,
+      1.12
+    ],
+    "headline_coverage": "earthy expressive curves over oat linen or moss grounds with gentle breathing room"
+  },
+  "photo": [
+    "hand-thrown speckled clay vessels and dried botanical branches",
+    "stoneware matcha chawan bowls and bamboo tools on dark walnut",
+    "sun-warmed sandstone with olive oil glass and woven raffia",
+    "dappled leaf shadows across natural oak and raw hemp textiles"
+  ],
+  "signature": [
+    "soft rounded arch and pebble photo masks",
+    "gentle botanical arc strokes in moss or olive",
+    "natural material badges without sharp industrial corners"
+  ],
+  "layout_grammar": [
+    "oat linen cover with soft Fraunces headline above rounded clay vessel aperture",
+    "deep moss ground cradling overhead matcha still-life with sage typography",
+    "arched sandstone olive-oil study with clay accent pill",
+    "dappled sourdough and honey study framed with curved corners"
+  ],
+  "avoid": [
+    "rigid cyber grids, chrome bevels, or sharp fluorescent cyan",
+    "cold sterile clinical blue lighting",
+    "harsh 0px brutalist sticker stacking",
+    "over-sharpened HDR texture"
+  ],
+  "pilot_layout": "editorial-organic-form"
+}

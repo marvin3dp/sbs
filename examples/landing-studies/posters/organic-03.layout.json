@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "organic-03",
+  "title": "Pressed from earth.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#5B7048",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/organic-03.jpg",
+  "photo_sha256": "944746dd189a860c4217fa483801f78a4d3f352b0ce6d2db15418fbdab262aa1",
+  "photos": [
+    {
+      "box": [
+        84,
+        132,
+        912,
+        740
+      ],
+      "source_crop": [
+        0.0,
+        100.4239,
+        1024.0,
+        830.8772
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "reka // harvest",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        64,
+        54,
+        133.5,
+        15.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 31,
+      "sampled_contrast_p05": 4.541
+    },
+    {
+      "text": "03 / OLIVE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        921.5,
+        54,
+        94.5,
+        15.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 14,
+      "sampled_contrast_p05": 4.596
+    },
+    {
+      "text": "Pressed",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        64,
+        914,
+        490.0,
+        101.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 1601,
+      "sampled_contrast_p05": 4.596
+    },
+    {
+      "text": "from Earth.",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        64,
+        1046,
+        719.5,
+        101.5
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 2226,
+      "sampled_contrast_p05": 4.596
+    },
+    {
+      "text": "SUN-WARMED SANDSTONE",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 19,
+      "box": [
+        94,
+        1234,
+        226.0,
+        13.5
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 53,
+      "sampled_contrast_p05": 12.755
+    },
+    {
+      "text": "OF-03 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        901.5,
+        1352,
+        114.5,
+        13.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 28,
+      "sampled_contrast_p05": 4.608
+    },
+    {
+      "text": "COLD-PRESSED BOTANICALS",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1352,
+        231.5,
+        13.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 61,
+      "sampled_contrast_p05": 4.596
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "alternatives": [
+    {
+      "id": "a",
+      "title": "Organic / Form",
+      "summary": "Linen gandum lembut, Fraunces organik hangat, dan bingkai sudut melengkung."
+    },
+    {
+      "id": "b",
+      "title": "Urban / Emerald",
+      "summary": "Street tone abu-emerald dengan slab outline tegas dan brush script."
+    }
+  ],
+  "selected_id": "a",
+  "rationale": "Synthetic reference-profile demonstration, not a user preference or approval.",
+  "palette_strategy": "Use the dedicated organic-form palette; never merge visual families.",
+  "photo_direction": "Hand-thrown clay ceramic vessel with olive stems under warm dappled morning shadows.",
+  "posts": [
+    {
+      "id": "p01",
+      "layout": "editorial-organic-form",
+      "variant": "light",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.5,
+        0.55
+      ],
+      "photo_intent": "Asymmetric speckled ochre clay vase on oat linen with dappled leaf shadow."
+    },
+    {
+      "id": "p02",
+      "layout": "editorial-type",
+      "variant": "dark",
+      "heading_style": "display",
+      "signature": false,
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "photo_intent": "Type-led companion in moss and oat."
+    }
+  ]
+}

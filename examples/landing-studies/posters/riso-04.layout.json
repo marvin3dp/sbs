@@ -47,7 +47,7 @@
       ],
       "fill": "#24163D",
       "contrast_samples": 72,
-      "sampled_contrast_p05": 4.822
+      "sampled_contrast_p05": 4.759
     },
     {
       "text": "300 GSM UNCOATED",
@@ -62,7 +62,7 @@
       ],
       "fill": "#24163D",
       "contrast_samples": 106,
-      "sampled_contrast_p05": 4.789
+      "sampled_contrast_p05": 4.81
     },
     {
       "text": "INK",

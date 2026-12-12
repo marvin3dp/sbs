@@ -1,0 +1,159 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "bauhaus-04",
+  "title": "Analog rhythm.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#FBF6EA",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/bauhaus-04.jpg",
+  "photo_sha256": "035c43db5cdd8f5fb0b1912445010498fb5ef2abc8cf0e06ed94949ec456fee9",
+  "photos": [
+    {
+      "box": [
+        64,
+        184,
+        952,
+        720
+      ],
+      "source_crop": [
+        0.0,
+        129.764,
+        1024.0,
+        774.4538
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // AUDIO",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        54,
+        147.044,
+        14.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 24,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "33 RPM / EDITION",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        86,
+        157.475,
+        13.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 29,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "ANALOG",
+      "role": "headline",
+      "font": "BricolageGrotesque-ExtraBold.ttf",
+      "font_size": 140,
+      "box": [
+        64,
+        976,
+        508.609,
+        96.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 2165,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "RHYTHM.",
+      "role": "headline",
+      "font": "BricolageGrotesque-ExtraBold.ttf",
+      "font_size": 140,
+      "box": [
+        64,
+        1112,
+        544.378,
+        94.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 2322,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "YELLOW VINYL",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 24,
+      "box": [
+        776,
+        1168,
+        175.723,
+        17.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 36,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "Brushed aluminum & walnut hi-fi.",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 40,
+      "box": [
+        64,
+        1256,
+        509.0,
+        30.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 244,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "BM-04 / INDUSTRIAL DESIGN",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1344,
+        261.357,
+        13.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 61,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "STYLE STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        892.373,
+        1344,
+        123.627,
+        13.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 24,
+      "sampled_contrast_p05": 17.037
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

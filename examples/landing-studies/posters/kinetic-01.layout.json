@@ -62,7 +62,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 48,
-      "sampled_contrast_p05": 6.815
+      "sampled_contrast_p05": 6.884
     },
     {
       "text": "• BUILD ENDURANCE",
@@ -77,7 +77,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 75,
-      "sampled_contrast_p05": 5.244
+      "sampled_contrast_p05": 5.197
     },
     {
       "text": "SATURDAY",
@@ -92,7 +92,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 34,
-      "sampled_contrast_p05": 10.316
+      "sampled_contrast_p05": 10.525
     },
     {
       "text": "Easy Run",
@@ -122,7 +122,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 30,
-      "sampled_contrast_p05": 15.883
+      "sampled_contrast_p05": 16.014
     },
     {
       "text": "CENTRAL PARK LOOP · 06:30 AM",
@@ -137,7 +137,7 @@
       ],
       "fill": "#F4F2EC",
       "contrast_samples": 62,
-      "sampled_contrast_p05": 15.839
+      "sampled_contrast_p05": 15.849
     }
   ],
   "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."

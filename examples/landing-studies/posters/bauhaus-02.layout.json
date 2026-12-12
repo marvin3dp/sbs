@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "bauhaus-02",
+  "title": "Primary shapes.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#161412",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/bauhaus-02.jpg",
+  "photo_sha256": "664c1bf48271da5904d0a1a6a8032adf49466986ee90094b7366b4b29d2554d9",
+  "photos": [
+    {
+      "box": [
+        84,
+        128,
+        912,
+        720
+      ],
+      "source_crop": [
+        0.0,
+        107.7895,
+        1024.0,
+        808.4211
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // STUDY 12",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        52,
+        177.93,
+        14.5
+      ],
+      "fill": "#FBF6EA",
+      "contrast_samples": 18,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "VOLUME / COLOR",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        843.888,
+        52,
+        172.112,
+        14.5
+      ],
+      "fill": "#F2B705",
+      "contrast_samples": 42,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "PRIMARY",
+      "role": "headline",
+      "font": "BricolageGrotesque-ExtraBold.ttf",
+      "font_size": 138,
+      "box": [
+        64,
+        912,
+        546.176,
+        92.0
+      ],
+      "fill": "#F2B705",
+      "contrast_samples": 2428,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "SHAPES.",
+      "role": "headline",
+      "font": "BricolageGrotesque-ExtraBold.ttf",
+      "font_size": 138,
+      "box": [
+        64,
+        1044,
+        504.855,
+        95.0
+      ],
+      "fill": "#FBF6EA",
+      "contrast_samples": 2242,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "Sphere, cylinder, cube on travertine.",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 42,
+      "box": [
+        64,
+        1215,
+        542.5,
+        40.0
+      ],
+      "fill": "#FBF6EA",
+      "contrast_samples": 270,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "BM-02 / OBJECT STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1344,
+        214.915,
+        13.0
+      ],
+      "fill": "#FBF6EA",
+      "contrast_samples": 45,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "MATTE PIGMENT & LIGHT",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        789.161,
+        1344,
+        226.839,
+        13.0
+      ],
+      "fill": "#F2B705",
+      "contrast_samples": 40,
+      "sampled_contrast_p05": 10.107
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

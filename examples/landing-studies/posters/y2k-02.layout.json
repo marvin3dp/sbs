@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "y2k-02",
+  "title": "Hyper motion.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#0B0F2E",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/y2k-02.jpg",
+  "photo_sha256": "99ab55cf3712254a4fc1c28469e8f6e603eae1c6f2e40f191243a8c32e5ca267",
+  "photos": [
+    {
+      "box": [
+        64,
+        502,
+        952,
+        740
+      ],
+      "source_crop": [
+        0.0,
+        118.5775,
+        1024.0,
+        795.9664
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // CHROME.EXE",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        72,
+        60,
+        220.5,
+        19.0
+      ],
+      "fill": "#00D4FF",
+      "contrast_samples": 99,
+      "sampled_contrast_p05": 10.572
+    },
+    {
+      "text": "[ 02 / RUN ]",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        845.0,
+        60,
+        147.0,
+        21.0
+      ],
+      "fill": "#EEF4FF",
+      "contrast_samples": 60,
+      "sampled_contrast_p05": 16.951
+    },
+    {
+      "text": "HYPER",
+      "role": "headline",
+      "font": "ChakraPetch-Bold.ttf",
+      "font_size": 168,
+      "box": [
+        64,
+        136,
+        547.5,
+        117.5
+      ],
+      "fill": "#EEF4FF",
+      "contrast_samples": 2458,
+      "sampled_contrast_p05": 16.951
+    },
+    {
+      "text": "MOTION.",
+      "role": "headline",
+      "font": "ChakraPetch-Bold.ttf",
+      "font_size": 168,
+      "box": [
+        64,
+        304,
+        669.0,
+        117.5
+      ],
+      "fill": "#00D4FF",
+      "contrast_samples": 2951,
+      "sampled_contrast_p05": 10.572
+    },
+    {
+      "text": "LIQUID SILVER SNEAKER STUDY",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        86,
+        1280,
+        314.0,
+        17.5
+      ],
+      "fill": "#0B0F2E",
+      "contrast_samples": 151,
+      "sampled_contrast_p05": 10.572
+    },
+    {
+      "text": "YK-02 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        873.0,
+        1280,
+        143.0,
+        17.5
+      ],
+      "fill": "#EEF4FF",
+      "contrast_samples": 26,
+      "sampled_contrast_p05": 16.951
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

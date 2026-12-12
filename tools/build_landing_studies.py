@@ -30,6 +30,10 @@ SINK, STERRA, SPAPER = '#241D1A', '#B65336', '#F6F2EC'
 SWINK, SWBLUE, SWPAPER = '#111317', '#0B3B91', '#EAECEF'
 APLUM, AIVORY, AGOLD, ADEEP = '#3A1026', '#FBF6EE', '#D9B26F', '#240817'
 RLILAC, RVIOLET, RCORAL, RLAV = '#E5DBF7', '#24163D', '#FF407D', '#9B7CE3'
+QPAPER, QINK, QBRONZE, QTAUPE = '#F4F1EA', '#1D1B18', '#B59461', '#5C544B'
+OPAPER, OINK, OOLIVE, OCLAY, OSAGE = '#F4EFE4', '#232B1E', '#5B7048', '#C67D53', '#B7C99E'
+YPAPER, YINK, YCYAN, YPINK = '#EEF4FF', '#0B0F2E', '#00D4FF', '#FF2E93'
+BPAPER, BINK, BOCHRE, BVERM = '#FBF6EA', '#161412', '#F2B705', '#D63B27'
 
 FONT_FILES = {
     'display': 'Anton-Regular.ttf',
@@ -45,6 +49,10 @@ FONT_FILES = {
     'mono': 'SpaceMono-Bold.ttf',
     'didone': 'BodoniModa-Bold.ttf',
     'syne': 'Syne-ExtraBold.ttf',
+    'cormorant': 'CormorantGaramond-SemiBold.ttf',
+    'fraunces': 'Fraunces-Bold.ttf',
+    'chakra': 'ChakraPetch-Bold.ttf',
+    'bricolage': 'BricolageGrotesque-ExtraBold.ttf',
 }
 FONT_NAMES = {
     'display': 'StudyDisplay',
@@ -60,6 +68,10 @@ FONT_NAMES = {
     'mono': 'StudyMono',
     'didone': 'StudyDidone',
     'syne': 'StudySyne',
+    'cormorant': 'StudyCormorant',
+    'fraunces': 'StudyFraunces',
+    'chakra': 'StudyChakra',
+    'bricolage': 'StudyBricolage',
 }
 FONT_OFL = {
     'display': 'anton-OFL.txt',
@@ -75,6 +87,10 @@ FONT_OFL = {
     'mono': 'spacemono-OFL.txt',
     'didone': 'bodonimoda-OFL.txt',
     'syne': 'syne-OFL.txt',
+    'cormorant': 'cormorantgaramond-OFL.txt',
+    'fraunces': 'fraunces-OFL.txt',
+    'chakra': 'chakrapetch-OFL.txt',
+    'bricolage': 'bricolagegrotesque-OFL.txt',
 }
 PILOT = ROOT / 'examples/calibration/bold-neon/p01.jpg'
 ICC = Image.open(PILOT).info.get('icc_profile')
@@ -214,7 +230,7 @@ class Print:
             self.draw.ellipse((x * S - rad, y * S - rad, x * S + rad, y * S + rad), fill=color)
         self.svg.append(f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round"/>')
 
-    def photo(self, x, y, w, h, cx=.5, cy=.5, border=None, zoom=1, bw=False, contrast_boost=1.0):
+    def photo(self, x, y, w, h, cx=.5, cy=.5, border=None, zoom=1, bw=False, contrast_boost=1.0, radius=0):
         sw, sh = self.source.size
         scale = max(w / sw, h / sh) * zoom
         cw, ch = w / scale, h / scale
@@ -225,17 +241,30 @@ class Print:
         if contrast_boost != 1.0:
             from PIL import ImageEnhance
             crop = ImageEnhance.Contrast(crop).enhance(contrast_boost)
-        self.im.paste(crop.resize((round(w * S), round(h * S)), Image.Resampling.LANCZOS),
-                      (round(x * S), round(y * S)))
+        resized = crop.resize((round(w * S), round(h * S)), Image.Resampling.LANCZOS)
+        if radius:
+            mask = Image.new('L', resized.size, 0)
+            ImageDraw.Draw(mask).rounded_rectangle((0, 0, resized.width, resized.height), round(radius * S), fill=255)
+            rgba = resized.convert('RGBA')
+            rgba.putalpha(mask)
+            self.im.paste(rgba, (round(x * S), round(y * S)), rgba)
+        else:
+            self.im.paste(resized, (round(x * S), round(y * S)))
         self.draw = ImageDraw.Draw(self.im)
         self.serial += 1
         clip = 'crop' + str(self.serial)
-        self.clips.append(f'<clipPath id="{clip}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath>')
+        rx_attr = f' rx="{radius}"' if radius else ''
+        self.clips.append(f'<clipPath id="{clip}"><rect x="{x}" y="{y}" width="{w}" height="{h}"{rx_attr}/></clipPath>')
         self.svg.append(f'<g clip-path="url(#{clip})"><use href="#photograph" transform="translate({x - left * scale:.6f} {y - top * scale:.6f}) scale({scale:.9f})"/></g>')
         if border:
-            self.draw.rectangle((round(x * S), round(y * S), round((x + w) * S), round((y + h) * S)),
-                                outline=border, width=2 * S)
-            self.svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="none" stroke="{border}" stroke-width="2"/>')
+            if radius:
+                self.draw.rounded_rectangle((round(x * S), round(y * S), round((x + w) * S), round((y + h) * S)),
+                                            round(radius * S), outline=border, width=2 * S)
+                self.svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="none" stroke="{border}" stroke-width="2"/>')
+            else:
+                self.draw.rectangle((round(x * S), round(y * S), round((x + w) * S), round((y + h) * S)),
+                                    outline=border, width=2 * S)
+                self.svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="none" stroke="{border}" stroke-width="2"/>')
         self.photos.append({'box': [x, y, w, h], 'source_crop': [round(a, 4) for a in (left, top, cw, ch)],
                             'source_size': [sw, sh], 'aspect_preserved': True})
 
@@ -1060,6 +1089,384 @@ def riso05():
     p.save('Open studio.')
 
 
+# --- New Family I: QUIET / LUXE (quiet-01..05) ---
+
+def _quiet_brackets(p, x, y, w, h, color, tick=18):
+    for pts in (
+        [(x, y + tick), (x, y), (x + tick, y)],
+        [(x + w - tick, y), (x + w, y), (x + w, y + tick)],
+        [(x, y + h - tick), (x, y + h), (x + tick, y + h)],
+        [(x + w - tick, y + h), (x + w, y + h), (x + w, y + h - tick)],
+    ):
+        p.line(pts, color, 2)
+
+
+def quiet01():
+    p = Print('quiet-01', QPAPER)
+    p.grain(4)
+    p.text('REKA // GALLERY', 64, 56, 19, 'body', QINK, role='brand', maxw=320, tracking=0.14)
+    p.text('EDITION 09', 720, 56, 19, 'body', QTAUPE, role='metadata', maxw=296, align='right', tracking=0.14)
+    p.line([(64, 102), (1016, 102)], QBRONZE, 1.5)
+    p.photo(88, 146, 904, 760, .5, .52)
+    _quiet_brackets(p, 74, 132, 932, 788, QBRONZE, 20)
+    p.text('QUIET', 64, 962, 136, 'cormorant', QINK, maxw=952)
+    p.text('FORM.', 64, 1094, 136, 'cormorant', QINK, maxw=952)
+    p.text('Stillness speaks.', 64, 1236, 54, 'serif', QTAUPE, role='support', maxw=540)
+    p.line([(64, 1318), (1016, 1318)], QINK, 1)
+    p.text('TRAVERTINE & BOUCLE', 64, 1348, 18, 'body', QINK, role='metadata', maxw=540, tracking=0.10)
+    p.text('QL-01 / STUDY', 820, 1348, 18, 'body', QINK, role='metadata', maxw=196, align='right')
+    p.save('Quiet form.')
+
+
+def quiet02():
+    p = Print('quiet-02', QPAPER)
+    p.photo(0, 0, W, H, .55, .48)
+    p.scrim(0, 0, W, 540, QPAPER, max_alpha=245, direction='top')
+    p.scrim(0, 1140, W, 300, QINK, max_alpha=215, direction='bottom')
+    p.text('REKA // ATELIER', 64, 52, 19, 'body', QINK, role='brand', maxw=320, tracking=0.14)
+    p.text('CASHMERE', 720, 52, 19, 'body', QINK, role='metadata', maxw=296, align='right', tracking=0.14)
+    p.line([(64, 96), (1016, 96)], QBRONZE, 1.5)
+    p.text('LESS NOISE.', 64, 132, 118, 'cormorant', QINK, maxw=952)
+    p.text('MORE PRESENCE.', 64, 246, 106, 'cormorant', QINK, maxw=952)
+    p.text('Tailored calm on limestone.', 64, 368, 44, 'serif', QTAUPE, role='support', maxw=680)
+    p.line([(64, 1320), (1016, 1320)], QBRONZE, 1.5)
+    p.text('CALFSKIN & WOOL ARCHIVE', 64, 1350, 18, 'body', QPAPER, role='metadata', maxw=520, tracking=0.08)
+    p.text('QL-02 / STUDY', 820, 1350, 18, 'body', QPAPER, role='metadata', maxw=196, align='right')
+    p.save('Less noise.')
+
+
+def quiet03():
+    p = Print('quiet-03', QINK)
+    p.grain(4)
+    p.text('REKA // TABLE', 64, 56, 19, 'body', QPAPER, role='brand', maxw=320, tracking=0.14)
+    p.text('MORNING LIGHT', 700, 56, 19, 'body', QBRONZE, role='metadata', maxw=316, align='right', tracking=0.14)
+    p.line([(64, 104), (1016, 104)], QBRONZE, 1.5)
+    p.text('TASTE IN', 64, 134, 128, 'cormorant', QPAPER, maxw=952)
+    p.text('SILENCE.', 64, 260, 128, 'cormorant', QBRONZE, maxw=952)
+    p.photo(64, 434, 952, 836, .5, .55, border=QBRONZE)
+    p.line([(64, 1318), (1016, 1318)], QBRONZE, 1.5)
+    p.text('MATTE STONEWARE & BELGIAN LINEN', 64, 1350, 18, 'body', QPAPER, role='metadata', maxw=640, tracking=0.08)
+    p.text('QL-03 / STUDY', 820, 1350, 18, 'body', QPAPER, role='metadata', maxw=196, align='right')
+    p.save('Taste in silence.')
+
+
+def quiet04():
+    p = Print('quiet-04', QINK)
+    p.photo(0, 0, W, H, .5, .32)
+    p.scrim(0, 0, W, 200, QINK, max_alpha=185, direction='top')
+    p.scrim(0, 680, W, 760, QINK, max_alpha=245, direction='bottom')
+    p.text('REKA // OBJECTS', 64, 56, 19, 'body', QPAPER, role='brand', maxw=340, tracking=0.14)
+    p.text('CHRONO', 740, 56, 19, 'body', QBRONZE, role='metadata', maxw=276, align='right', tracking=0.14)
+    p.line([(64, 836), (1016, 836)], QBRONZE, 1.5)
+    p.text('MEASURED', 64, 874, 122, 'cormorant', QPAPER, maxw=952)
+    p.text('TIME.', 64, 1004, 136, 'cormorant', QBRONZE, maxw=952)
+    p.text('Brushed titanium on basalt.', 64, 1172, 48, 'serif', QPAPER, role='support', maxw=680)
+    p.line([(64, 1318), (1016, 1318)], QBRONZE, 1.2)
+    p.text('RESTRAINED FORM / NO. 04', 64, 1350, 18, 'body', QPAPER, role='metadata', maxw=540, tracking=0.08)
+    p.text('QL-04 / STUDY', 820, 1350, 18, 'body', QPAPER, role='metadata', maxw=196, align='right')
+    p.save('Measured time.')
+
+
+def quiet05():
+    p = Print('quiet-05', QPAPER)
+    p.grain(4)
+    p.text('REKA // BOTANIC', 64, 56, 19, 'body', QINK, role='brand', maxw=320, tracking=0.12)
+    p.text('05 / ESSENCE', 720, 56, 19, 'body', QTAUPE, role='metadata', maxw=296, align='right', tracking=0.12)
+    p.line([(64, 104), (1016, 104)], QBRONZE, 1.5)
+    p.line([(292, 104), (292, 920)], QBRONZE, 1.5)
+    p.text('AMBER', 64, 146, 18, 'body', QINK, role='metadata', maxw=196, tracking=0.10)
+    p.text('GLASS', 64, 182, 18, 'body', QTAUPE, role='metadata', maxw=196, tracking=0.10)
+    p.text('TRAVERTINE', 64, 218, 18, 'body', QTAUPE, role='metadata', maxw=196, tracking=0.10)
+    p.text('QUIET', 64, 720, 18, 'body', QINK, role='metadata', maxw=196, tracking=0.12)
+    p.text('BOTANICAL', 64, 756, 18, 'body', QTAUPE, role='metadata', maxw=196, tracking=0.12)
+    p.photo(328, 138, 688, 760, .5, .5)
+    p.line([(64, 920), (1016, 920)], QBRONZE, 1.5)
+    p.text('PURE ESSENCE.', 64, 962, 118, 'cormorant', QINK, maxw=952)
+    p.text('Warm light on unlabelled glass.', 64, 1122, 48, 'serif', QTAUPE, role='support', maxw=780)
+    p.line([(64, 1318), (1016, 1318)], QINK, 1)
+    p.text('LIMESTONE MONOGRAPH', 64, 1350, 18, 'body', QINK, role='metadata', maxw=520, tracking=0.08)
+    p.text('QL-05 / STUDY', 820, 1350, 18, 'body', QINK, role='metadata', maxw=196, align='right')
+    p.save('Pure essence.')
+
+
+# --- New Family J: ORGANIC / FORM (organic-01..05) ---
+
+def organic01():
+    p = Print('organic-01', OPAPER)
+    p.grain(6)
+    p.text('reka // living craft', 64, 54, 21, 'body', OINK, role='brand', maxw=360)
+    p.text('01 / CLAY', 740, 54, 21, 'body', OOLIVE, role='metadata', maxw=276, align='right')
+    p.text('Living Clay', 64, 118, 132, 'fraunces', OINK, maxw=952)
+    p.text('& Form.', 64, 260, 132, 'fraunces', OOLIVE, maxw=952)
+    p.photo(64, 446, 952, 740, .5, .56, radius=74)
+    p.text('Shaped by hand.', 64, 1226, 52, 'serif', OINK, role='support', maxw=520)
+    p.curve((740, 1272), [((820, 1222), (915, 1222), (1004, 1272))], OOLIVE, 6)
+    p.line([(64, 1322), (1016, 1322)], OOLIVE, 2)
+    p.text('SPECKLED STONEWARE & OAT LINEN', 64, 1352, 18, 'body', OINK, role='metadata', maxw=600)
+    p.text('OF-01 / STUDY', 820, 1352, 18, 'body', OOLIVE, role='metadata', maxw=196, align='right')
+    p.save('Living clay & form.')
+
+
+def organic02():
+    p = Print('organic-02', OINK)
+    p.photo(0, 0, W, H, .55, .48)
+    p.scrim(0, 0, W, 200, OINK, max_alpha=185, direction='top')
+    p.scrim(0, 620, W, 820, OINK, max_alpha=242, direction='bottom')
+    p.text('reka // tea studio', 64, 54, 21, 'body', OPAPER, role='brand', maxw=360)
+    p.text('02 / MATCHA', 740, 54, 21, 'body', OSAGE, role='metadata', maxw=276, align='right')
+    p.text('Slow', 64, 830, 152, 'fraunces', OPAPER, maxw=952)
+    p.text('Ritual.', 64, 976, 152, 'fraunces', OSAGE, maxw=952)
+    p.rect(64, 1170, 396, 56, OOLIVE, radius=28)
+    p.text('STONEWARE & BAMBOO', 96, 1188, 20, 'body', OPAPER, role='support', maxw=332)
+    p.line([(64, 1318), (1016, 1318)], OSAGE, 1.5)
+    p.text('HANDMADE CHAWAN & WHISK', 64, 1348, 18, 'body', OPAPER, role='metadata', maxw=560)
+    p.text('OF-02 / STUDY', 820, 1348, 18, 'body', OSAGE, role='metadata', maxw=196, align='right')
+    p.save('Slow ritual.')
+
+
+def organic03():
+    p = Print('organic-03', OOLIVE)
+    p.grain(6)
+    p.text('reka // harvest', 64, 54, 21, 'body', OPAPER, role='brand', maxw=360)
+    p.text('03 / OLIVE', 740, 54, 21, 'body', OPAPER, role='metadata', maxw=276, align='right')
+    p.photo(84, 132, 912, 740, .5, .52, radius=180, border=OPAPER)
+    p.text('Pressed', 64, 914, 132, 'fraunces', OPAPER, maxw=952)
+    p.text('from Earth.', 64, 1046, 132, 'fraunces', OPAPER, maxw=952)
+    p.rect(64, 1216, 360, 56, OINK, radius=28)
+    p.text('SUN-WARMED SANDSTONE', 94, 1234, 19, 'body', OPAPER, role='support', maxw=300)
+    p.text('OF-03 / STUDY', 820, 1352, 18, 'body', OPAPER, role='metadata', maxw=196, align='right')
+    p.text('COLD-PRESSED BOTANICALS', 64, 1352, 18, 'body', OPAPER, role='metadata', maxw=520)
+    p.save('Pressed from earth.')
+
+
+def organic04():
+    p = Print('organic-04', OPAPER)
+    p.grain(6)
+    p.text('reka // pantry', 64, 54, 21, 'body', OINK, role='brand', maxw=360)
+    p.text('04 / GRAIN', 740, 54, 21, 'body', OOLIVE, role='metadata', maxw=276, align='right')
+    p.photo(360, 136, 656, 860, .48, .55, radius=64)
+    p.rect(64, 136, 260, 860, OINK, radius=48)
+    p.text('Wild', 92, 224, 92, 'fraunces', OPAPER, maxw=204)
+    p.text('Grain', 92, 324, 92, 'fraunces', OSAGE, maxw=204)
+    p.text('& Gold.', 92, 424, 82, 'fraunces', OPAPER, maxw=204)
+    p.text('Dappled', 92, 850, 38, 'serif', OPAPER, role='support', maxw=204)
+    p.text('oak light.', 92, 896, 38, 'serif', OSAGE, role='support', maxw=204)
+    p.text('Fermented loaf & raw honey.', 64, 1068, 102, 'fraunces', OINK, maxw=952)
+    p.line([(64, 1320), (1016, 1320)], OOLIVE, 2)
+    p.text('RUSTIC OAK & LEAF SHADOW', 64, 1350, 18, 'body', OINK, role='metadata', maxw=520)
+    p.text('OF-04 / STUDY', 820, 1350, 18, 'body', OOLIVE, role='metadata', maxw=196, align='right')
+    p.save('Wild grain & gold.')
+
+
+def organic05():
+    p = Print('organic-05', OPAPER)
+    p.photo(0, 0, W, 940, .5, .5)
+    p.scrim(0, 0, W, 200, OINK, max_alpha=155, direction='top')
+    p.text('reka // textiles', 64, 54, 21, 'body', OPAPER, role='brand', maxw=360)
+    p.text('05 / FIBER', 740, 54, 21, 'body', OPAPER, role='metadata', maxw=276, align='right')
+    p.rect(36, 840, W - 72, 560, OINK, radius=54)
+    p.text('Woven', 78, 892, 136, 'fraunces', OPAPER, maxw=920)
+    p.text('Stillness.', 78, 1032, 136, 'fraunces', OSAGE, maxw=920)
+    p.curve((720, 1060), [((810, 995), (900, 995), (984, 1060))], OCLAY, 7)
+    p.text('Undyed hemp & woven raffia.', 78, 1214, 48, 'serif', OPAPER, role='support', maxw=760)
+    p.line([(78, 1308), (W - 78, 1308)], OOLIVE, 1.5)
+    p.text('SLOW CRAFT ARCHIVE', 78, 1334, 18, 'body', OPAPER, role='metadata', maxw=460)
+    p.text('OF-05 / STUDY', 780, 1334, 18, 'body', OSAGE, role='metadata', maxw=222, align='right')
+    p.save('Woven stillness.')
+
+
+# --- New Family K: Y2K / DIGITAL POP (y2k-01..05) ---
+
+def _y2k_star(p, cx, cy, r, color):
+    # Four-point Y2K chrome starburst built with polygon-like triangles/lines
+    for dx, dy in ((0, -r), (r, 0), (0, r), (-r, 0)):
+        p.line([(cx, cy), (cx + dx, cy + dy)], color, 4)
+    r2 = round(r * 0.42)
+    for dx, dy in ((r2, -r2), (r2, r2), (-r2, r2), (-r2, -r2)):
+        p.line([(cx, cy), (cx + dx, cy + dy)], color, 3)
+
+
+def y2k01():
+    p = Print('y2k-01', YINK)
+    p.photo(0, 0, W, H, .5, .52)
+    p.scrim(0, 0, W, 560, YINK, max_alpha=225, direction='top')
+    p.scrim(0, 980, W, 460, YINK, max_alpha=240, direction='bottom')
+    p.rect(44, 44, W - 88, 3, YCYAN)
+    p.text('REKA.OS // 01', 64, 70, 20, 'mono', YCYAN, role='brand', maxw=380)
+    p.text('NODE: 2000+', 680, 70, 20, 'mono', YPAPER, role='metadata', maxw=336, align='right')
+    p.text('CYBER', 64, 142, 168, 'chakra', YPAPER, maxw=952)
+    p.text('POP // 01', 64, 312, 152, 'chakra', YCYAN, maxw=952)
+    _y2k_star(p, 964, 212, 34, YCYAN)
+    p.rect(64, 1184, 540, 62, YCYAN, radius=14)
+    p.text('CHROME SIGNAL ONLINE', 92, 1200, 24, 'mono', YINK, role='support', maxw=484)
+    p.line([(64, 1304), (1016, 1304)], YCYAN, 2)
+    p.text('FROSTED COBALT & CHROME BUDS', 64, 1340, 19, 'mono', YPAPER, role='metadata', maxw=600)
+    p.text('YK-01 / STUDY', 810, 1340, 18, 'mono', YCYAN, role='metadata', maxw=206, align='right')
+    p.save('Cyber pop 01.')
+
+
+def y2k02():
+    p = Print('y2k-02', YINK)
+    p.rect(48, 44, W - 96, 56, YINK, stroke=YCYAN, width=2)
+    p.text('REKA // CHROME.EXE', 72, 60, 20, 'mono', YCYAN, role='brand', maxw=440)
+    p.text('[ 02 / RUN ]', 740, 60, 20, 'mono', YPAPER, role='metadata', maxw=252, align='right')
+    p.text('HYPER', 64, 136, 168, 'chakra', YPAPER, maxw=952)
+    p.text('MOTION.', 64, 304, 168, 'chakra', YCYAN, maxw=952)
+    _y2k_star(p, 960, 204, 36, YPINK)
+    p.photo(64, 502, 952, 740, .5, .52, border=YCYAN)
+    p.rect(64, 1266, 480, 52, YCYAN, radius=10)
+    p.text('LIQUID SILVER SNEAKER STUDY', 86, 1280, 19, 'mono', YINK, role='support', maxw=436)
+    p.text('YK-02 / STUDY', 810, 1280, 18, 'mono', YPAPER, role='metadata', maxw=206, align='right')
+    p.save('Hyper motion.')
+
+
+def y2k03():
+    p = Print('y2k-03', YPAPER)
+    p.rect(52, 52, W - 104, H - 104, YPAPER, stroke=YINK, width=4)
+    p.rect(52, 52, W - 104, 68, YINK)
+    p.text('REKA_POP.SYS', 80, 74, 20, 'mono', YCYAN, role='brand', maxw=400)
+    p.circle(920, 86, 10, fill=YCYAN)
+    p.circle(956, 86, 10, fill=YPINK)
+    p.circle(992, 86, 10, fill=YPAPER)
+    p.text('MIRROR', 82, 152, 148, 'chakra', YINK, maxw=916)
+    p.text('GLOSS.', 82, 298, 148, 'chakra', YINK, maxw=916)
+    _y2k_star(p, 944, 224, 32, YPINK)
+    p.photo(82, 474, 916, 680, .5, .55, border=YINK)
+    p.rect(82, 1188, 916, 92, YINK)
+    p.text('HOLOGRAPHIC FOIL & NEON VISOR', 108, 1222, 21, 'mono', YCYAN, role='support', maxw=640)
+    p.text('YK-03 / STUDY', 780, 1222, 18, 'mono', YPAPER, role='metadata', maxw=192, align='right')
+    p.save('Mirror gloss.')
+
+
+def y2k04():
+    p = Print('y2k-04', YPAPER)
+    p.text('REKA // CRT-04', 64, 54, 20, 'mono', YINK, role='brand', maxw=380)
+    p.text('60 HZ / ICE', 700, 54, 20, 'mono', YINK, role='metadata', maxw=316, align='right')
+    p.photo(64, 110, 952, 740, .5, .48, border=YINK)
+    p.rect(64, 882, 952, 496, YINK)
+    p.rect(64, 882, 952, 8, YCYAN)
+    p.text('FUTURE', 96, 928, 152, 'chakra', YPAPER, maxw=888)
+    p.text('ONLINE.', 96, 1082, 152, 'chakra', YCYAN, maxw=888)
+    _y2k_star(p, 938, 980, 32, YCYAN)
+    p.line([(96, 1266), (984, 1266)], YCYAN, 2)
+    p.text('TRANSLUCENT CRT & CYBER AUDIO', 96, 1304, 19, 'mono', YPAPER, role='metadata', maxw=600)
+    p.text('YK-04 / STUDY', 780, 1304, 18, 'mono', YCYAN, role='metadata', maxw=204, align='right')
+    p.save('Future online.')
+
+
+def y2k05():
+    p = Print('y2k-05', YINK)
+    p.photo(0, 0, W, H, .5, .48)
+    p.scrim(0, 0, W, 520, YINK, max_alpha=215, direction='top')
+    p.scrim(0, 1100, W, 340, YINK, max_alpha=235, direction='bottom')
+    p.text('REKA // VISOR', 64, 54, 20, 'mono', YCYAN, role='brand', maxw=380)
+    p.text('CHROME // 05', 700, 54, 20, 'mono', YPAPER, role='metadata', maxw=316, align='right')
+    p.text('CHROME', 64, 122, 162, 'chakra', YPAPER, maxw=952)
+    p.text('VISION.', 64, 286, 162, 'chakra', YCYAN, maxw=952)
+    _y2k_star(p, 962, 198, 34, YPINK)
+    p.rect(64, 1218, 600, 62, YCYAN, radius=10)
+    p.text('NEXT GEN ARCHIVE // POP', 92, 1236, 22, 'mono', YINK, role='support', maxw=544)
+    p.text('YK-05 / STUDY', 810, 1346, 18, 'mono', YPAPER, role='metadata', maxw=206, align='right')
+    p.text('METALLIC PUFFER & REFLECTIVE SHIELD', 64, 1346, 18, 'mono', YCYAN, role='metadata', maxw=660)
+    p.save('Chrome vision.')
+
+
+# --- New Family L: BAUHAUS / MOD (bauhaus-01..05) ---
+
+def _bauhaus_circle(p, cx, cy, r, color):
+    p.draw.ellipse((round((cx - r) * S), round((cy - r) * S), round((cx + r) * S), round((cy + r) * S)), fill=color)
+    p.svg.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{color}"/>')
+
+
+def bauhaus01():
+    p = Print('bauhaus-01', BPAPER)
+    p.rect(0, 0, W, 520, BOCHRE)
+    p.text('REKA // MOD 12', 64, 52, 20, 'body', BINK, role='brand', maxw=380, tracking=0.08)
+    p.text('BAUHAUS ARCHIVE', 680, 52, 20, 'body', BINK, role='metadata', maxw=336, align='right', tracking=0.06)
+    p.line([(64, 96), (1016, 96)], BINK, 3)
+    p.text('FORM', 64, 128, 138, 'bricolage', BINK, maxw=740, tracking=-0.03)
+    p.text('PLAYS BOLD.', 64, 266, 132, 'bricolage', BINK, maxw=952, tracking=-0.03)
+    p.text('Geometry in warm daylight.', 64, 424, 44, 'serif', BINK, role='support', maxw=740)
+    _bauhaus_circle(p, 948, 200, 48, BINK)
+    _bauhaus_circle(p, 948, 200, 18, BOCHRE)
+    p.photo(64, 554, W - 128, 720, .5, .52)
+    p.line([(64, 1316), (1016, 1316)], BINK, 3)
+    p.text('BM-01 / TUBULAR STEEL', 64, 1344, 18, 'body', BINK, role='metadata', maxw=460, tracking=0.08)
+    p.text('STYLE STUDY · UNAPPROVED', 600, 1344, 18, 'body', BINK, role='metadata', maxw=416, align='right', tracking=0.08)
+    p.save('Form plays bold.')
+
+
+def bauhaus02():
+    p = Print('bauhaus-02', BINK)
+    p.text('REKA // STUDY 12', 64, 52, 20, 'body', BPAPER, role='brand', maxw=380, tracking=0.08)
+    p.text('VOLUME / COLOR', 700, 52, 20, 'body', BOCHRE, role='metadata', maxw=316, align='right', tracking=0.08)
+    p.rect(64, 108, W - 128, 760, BPAPER)
+    p.photo(84, 128, W - 168, 720, .5, .5)
+    p.text('PRIMARY', 64, 912, 138, 'bricolage', BOCHRE, maxw=952, tracking=-0.03)
+    p.text('SHAPES.', 64, 1044, 138, 'bricolage', BPAPER, maxw=740, tracking=-0.03)
+    _bauhaus_circle(p, 938, 1115, 52, BVERM)
+    p.text('Sphere, cylinder, cube on travertine.', 64, 1215, 42, 'serif', BPAPER, role='support', maxw=860)
+    p.line([(64, 1316), (1016, 1316)], BOCHRE, 2)
+    p.text('BM-02 / OBJECT STUDY', 64, 1344, 18, 'body', BPAPER, role='metadata', maxw=440, tracking=0.08)
+    p.text('MATTE PIGMENT & LIGHT', 580, 1344, 18, 'body', BOCHRE, role='metadata', maxw=436, align='right', tracking=0.08)
+    p.save('Primary shapes.')
+
+
+def bauhaus03():
+    p = Print('bauhaus-03', BPAPER)
+    p.rect(0, 0, 490, H, BOCHRE)
+    p.photo(490, 0, W - 490, H, .46, .5)
+    p.rect(490, 0, 4, H, BINK)
+    p.text('REKA // MOD', 48, 56, 20, 'body', BINK, role='brand', maxw=390, tracking=0.08)
+    _bauhaus_circle(p, 118, 224, 54, BINK)
+    _bauhaus_circle(p, 152, 224, 22, BPAPER)
+    p.text('SOLAR', 48, 360, 108, 'bricolage', BINK, maxw=410, tracking=-0.03)
+    p.text('CURVE.', 48, 474, 108, 'bricolage', BINK, maxw=410, tracking=-0.03)
+    p.text('Ascent in warm', 48, 634, 42, 'serif', BINK, role='support', maxw=390)
+    p.text('ochre concrete.', 48, 682, 42, 'serif', BINK, role='support', maxw=390)
+    p.rect(48, 1080, 390, 62, BINK)
+    p.text('SPIRAL STAIR STUDY', 72, 1098, 22, 'body', BOCHRE, role='support', maxw=342, tracking=0.06)
+    p.line([(48, 1316), (442, 1316)], BINK, 2.5)
+    p.text('BM-03 / ARCHITECTURE', 48, 1344, 18, 'body', BINK, role='metadata', maxw=394, tracking=0.06)
+    p.save('Solar curve.')
+
+
+def bauhaus04():
+    p = Print('bauhaus-04', BPAPER)
+    _bauhaus_circle(p, 916, 178, 92, BOCHRE)
+    _bauhaus_circle(p, 916, 178, 26, BINK)
+    p.text('REKA // AUDIO', 64, 54, 20, 'body', BINK, role='brand', maxw=420, tracking=0.08)
+    p.text('33 RPM / EDITION', 64, 86, 18, 'body', BINK, role='metadata', maxw=420, tracking=0.08)
+    p.photo(64, 184, W - 128, 720, .5, .52, radius=32)
+    p.line([(64, 944), (1016, 944)], BINK, 3)
+    p.text('ANALOG', 64, 976, 140, 'bricolage', BINK, maxw=952, tracking=-0.03)
+    p.text('RHYTHM.', 64, 1112, 140, 'bricolage', BINK, maxw=760, tracking=-0.03)
+    p.rect(748, 1148, 268, 68, BOCHRE)
+    p.text('YELLOW VINYL', 776, 1168, 24, 'body', BINK, role='support', maxw=212, tracking=0.06)
+    p.text('Brushed aluminum & walnut hi-fi.', 64, 1256, 40, 'serif', BINK, role='support', maxw=720)
+    p.line([(64, 1318), (1016, 1318)], BINK, 2)
+    p.text('BM-04 / INDUSTRIAL DESIGN', 64, 1344, 18, 'body', BINK, role='metadata', maxw=520, tracking=0.08)
+    p.text('STYLE STUDY', 800, 1344, 18, 'body', BINK, role='metadata', maxw=216, align='right', tracking=0.08)
+    p.save('Analog rhythm.')
+
+
+def bauhaus05():
+    p = Print('bauhaus-05', BOCHRE)
+    p.rect(48, 48, W - 96, 770, BINK)
+    p.photo(64, 64, W - 128, 738, .5, .52)
+    p.text('REKA // PORTAL', 64, 846, 20, 'body', BINK, role='brand', maxw=400, tracking=0.08)
+    p.text('BM-05 / 2026', 760, 846, 20, 'body', BINK, role='metadata', maxw=256, align='right', tracking=0.08)
+    p.line([(64, 886), (1016, 886)], BINK, 3)
+    p.text('OPEN', 64, 916, 152, 'bricolage', BINK, maxw=680, tracking=-0.03)
+    p.text('SPACE.', 64, 1066, 152, 'bricolage', BINK, maxw=680, tracking=-0.03)
+    _bauhaus_circle(p, 910, 1030, 84, BINK)
+    _bauhaus_circle(p, 910, 1030, 32, BPAPER)
+    p.rect(64, 1234, 410, 56, BPAPER)
+    p.text('MODERNIST COURTYARD', 88, 1249, 22, 'body', BINK, role='support', maxw=362, tracking=0.06)
+    p.text('GEOMETRY IN STILLNESS', 640, 1344, 18, 'body', BINK, role='metadata', maxw=376, align='right', tracking=0.08)
+    p.save('Open space.')
+
+
 WORKS = [
     ('bold-01', 'bold', 'BN—01', 'Ide berani. Arah baru.', 'Cinematic type / original pilot',
      'Headline dominan, foto fashion gelap, dan satu loop lime yang memegang arah.',
@@ -1190,6 +1597,70 @@ WORKS = [
     ('riso-05', 'riso', 'RL—05', 'Open studio.', 'Registration crosshair / night session',
      'Tanda registrasi cetak di sudut kiri atas, headline Syne bertumpuk di atas pita coral, dan foto mikrofon studio serta lampu kobalt-violet.',
      'Poster lilac dengan tanda crosshair registrasi, pita coral, tulisan OPEN STUDIO. dan foto mikrofon studio di samping lampu violet.', None, None, None),
+
+    ('quiet-01', 'quiet', 'QL—01', 'Quiet form.', 'Limestone gallery / corner brackets',
+     'Bingkai batu limestone hangat dengan siku perunggu tipis, kursi boucle di samping plinth travertine, dan headline Cormorant Garamond.',
+     'Poster limestone dengan foto kursi boucle krem dan travertine, siku hairline perunggu, serta tulisan Cormorant QUIET FORM.', None, None, None),
+    ('quiet-02', 'quiet', 'QL—02', 'Less noise.', 'Architectural calm / cashmere drape',
+     'Mantel cashmere camel dan tas kulit espresso di atas bangku batu limestone dengan tipografi Cormorant tenang di ruang atas.',
+     'Poster quiet luxury berfoto mantel cashmere camel dan tas espresso dengan tulisan LESS NOISE. MORE PRESENCE. di atas.', None, None, None),
+    ('quiet-03', 'quiet', 'QL—03', 'Taste in silence.', 'Espresso header / stoneware table',
+     'Kepala halaman espresso gelap memadukan Cormorant ivory dan perunggu di atas foto teko keramik matte dan linen Belgia.',
+     'Poster espresso gelap bertuliskan TASTE IN SILENCE. membingkai foto carafe keramik gelap dan linen di meja kayu.', None, None, None),
+    ('quiet-04', 'quiet', 'QL—04', 'Measured time.', 'Horology study / basalt chiaroscuro',
+     'Jam tangan titanium minimalis di atas batu basalt gelap dengan aturan garis perunggu dan tipografi Cormorant di bagian bawah.',
+     'Poster gelap berfoto jam tangan titanium minimalis di batu basalt dengan tulisan MEASURED TIME. warna ivory dan perunggu.', None, None, None),
+    ('quiet-05', 'quiet', 'QL—05', 'Pure essence.', 'Vertical index rail / botanical glass',
+     'Kolom indeks vertikal di kiri dipisahkan garis perunggu tipis dari foto botol serum amber dan bayangan daun di dinding limestone.',
+     'Poster arsitektur limestone dengan kolom metadata kiri, foto botol serum amber, dan judul Cormorant PURE ESSENCE.', None, None, None),
+
+    ('organic-01', 'organic', 'OF—01', 'Living clay & form.', 'Oat linen / rounded clay aperture',
+     'Kertas linen gandum dengan tipografi Fraunces organik di atas jendela foto sudut melengkung vas tanah liat dan ranting zaitun.',
+     'Poster linen gandum bertuliskan Living Clay & Form. dengan jendela foto melengkung vas tanah liat dan bayangan daun.', None, None, None),
+    ('organic-02', 'organic', 'OF—02', 'Slow ritual.', 'Deep moss ground / matcha still life',
+     'Latar hijau lumut dalam menyelimuti mangkuk keramik matcha dan pengocok bambu dengan headline Fraunces linen–sage serta pil zaitun.',
+     'Poster gelap berfoto mangkuk matcha keramik dan pengocok bambu di kayu gelap dengan tulisan Fraunces Slow Ritual.', None, None, None),
+    ('organic-03', 'organic', 'OF—03', 'Pressed from earth.', 'Olive field / arched sandstone crop',
+     'Bidang hijau zaitun penuh mengapit jendela foto melengkung botol minyak zaitun di batu pasir hangat dan tipografi Fraunces linen.',
+     'Poster hijau zaitun dengan foto melengkung botol kaca hijau zaitun di batu pasir dan judul Pressed from Earth.', None, None, None),
+    ('organic-04', 'organic', 'OF—04', 'Wild grain & gold.', 'Split moss rail / dappled bakery',
+     'Kolom kiri hijau lumut gelap bersanding dengan foto roti sourdough dan madu berbingkai lembut di bawah cahaya daun sore.',
+     'Poster dua kolom linen gandum dan panel lumut bertuliskan Wild Grain & Gold. di samping foto roti sourdough dan madu.', None, None, None),
+    ('organic-05', 'organic', 'OF—05', 'Woven stillness.', 'Curved moss card / raw fiber study',
+     'Foto keranjang rafia anyaman dan kain linen mentah di bagian atas disambut kartu lumut membulat dengan lengkung tanah liat hangat.',
+     'Poster berfoto keranjang rafia dan tekstil linen dengan panel bawah hijau lumut bertuliskan Woven Stillness.', None, None, None),
+
+    ('y2k-01', 'y2k', 'YK—01', 'Cyber pop 01.', 'Indigo bezel / frosted flip gadget',
+     'Layar indigo gelap membingkai ponsel lipat biru transparan dan earbud krom dengan headline Chakra Petch cyan serta starburst empat titik.',
+     'Poster indigo Y2K berfoto ponsel lipat biru transparan dan earbud krom dengan tulisan CYBER POP // 01 warna cyan.', None, None, None),
+    ('y2k-02', 'y2k', 'YK—02', 'Hyper motion.', 'OS bar / metallic silver sneaker',
+     'Bilah atas ala sistem operasi tahun 2000-an, tipografi Chakra Petch bertumpuk putih-cyan, dan foto sneaker krom bercahaya studio.',
+     'Poster indigo dengan bilah REKA // CHROME.EXE, tulisan HYPER MOTION., dan foto sneaker metalik perak-cyan.', None, None, None),
+    ('y2k-03', 'y2k', 'YK—03', 'Mirror gloss.', 'Ice silver dialog / holographic foil',
+     'Bingkai jendela dialog perak es dengan bilah judul indigo dan titik status warna pop di atas foto cermin holografik dan kacamata pink.',
+     'Poster jendela dialog perak es bertuliskan MIRROR GLOSS. dengan foto cermin holografik dan kacamata neon pink di nampan krom.', None, None, None),
+    ('y2k-04', 'y2k', 'YK—04', 'Future online.', 'Retro CRT deck / ice-indigo split',
+     'Foto monitor CRT biru es dan headphone krom di bagian atas berpadu dek indigo di bawah dengan tipografi Chakra Petch menyala cyan.',
+     'Poster terbagi perak es dan indigo berfoto monitor CRT biru es dan headphone perak dengan tulisan FUTURE ONLINE.', None, None, None),
+    ('y2k-05', 'y2k', 'YK—05', 'Chrome vision.', 'Pop flash / metallic puffer visor',
+     'Foto kilat studio rompi puffer perak dan kacamata visor krom di latar biru indigo, ditandai tipografi Chakra Petch serta pil status cyan.',
+     'Poster indigo Y2K berfoto rompi perak metalik dan kacamata visor krom dengan tulisan besar CHROME VISION.', None, None, None),
+
+    ('bauhaus-01', 'bauhaus', 'BM—01', 'Form plays bold.', 'Ochre header / tubular steel study',
+     'Kepala halaman ochre Bauhaus dengan tipografi Bricolage Grotesque, lencana lingkaran ganda hitam, dan kursi besi tubular di atas batu kapur.',
+     'Poster Bauhaus ochre keemasan dan kertas tulang bertuliskan FORM PLAYS BOLD. di atas foto kursi besi tubular hitam.', None, None, None),
+    ('bauhaus-02', 'bauhaus', 'BM—02', 'Primary shapes.', 'Charcoal frame / geometric still life',
+     'Bingkai hitam arang membingkai bola kobalt, silinder ochre, dan kubus terakota di batu travertine dengan tipografi ochre–tulang dan titik vermilion.',
+     'Poster hitam arang membingkai studi geometri bola biru, silinder kuning, dan kubus terakota dengan tulisan PRIMARY SHAPES.', None, None, None),
+    ('bauhaus-03', 'bauhaus', 'BM—03', 'Solar curve.', '50-50 ochre split / spiral concrete',
+     'Pembagian vertikal kolom ochre di kiri melawan foto tangga spiral beton berlapis di kanan, disatukan lingkaran ganda hitam.',
+     'Poster terbagi vertikal ochre dan foto tangga spiral beton dengan tulisan SOLAR CURVE.', None, None, None),
+    ('bauhaus-04', 'bauhaus', 'BM—04', 'Analog rhythm.', 'Bone paper / yellow vinyl turntable',
+     'Kertas tulang lapang membingkai pemutar piringan hitam kuning dan walnut dengan aksen cakram ochre serta tipografi Bricolage Grotesque.',
+     'Poster kertas tulang dengan foto pemutar piringan hitam kuning dan tulisan ANALOG RHYTHM.', None, None, None),
+    ('bauhaus-05', 'bauhaus', 'BM—05', 'Open space.', 'Ochre monolith / courtyard portal',
+     'Portal arsitektur gelap membuka ke halaman dalam ochre bermandikan matahari di atas dek Bauhaus ochre dengan tipografi Bricolage Grotesque.',
+     'Poster ochre Bauhaus berbingkai portal hitam ke halaman dalam keemasan dengan tulisan OPEN SPACE.', None, None, None),
 ]
 
 
@@ -1217,12 +1688,15 @@ def write_manifest():
         })
     result = {
         'schema': 'sbs-landing-archive/1',
-        'version': '2.6.0',
-        'scope': '40 unapproved landing studies across 8 visual families: two preserved runtime pilots plus thirty-eight explicitly requested photo-and-poster studies. Not an approved brand feed.',
+        'version': '2.8.0',
+        'scope': '60 unapproved landing studies across 12 visual families: two preserved runtime pilots plus fifty-eight explicitly requested photo-and-poster studies. Not an approved brand feed.',
         'approval': False,
         'writes_to_brand_vault': False,
-        'count': 40,
-        'families': {'bold': 5, 'warm': 5, 'emerald': 5, 'kinetic': 5, 'studio': 5, 'swiss': 5, 'atelier': 5, 'riso': 5},
+        'count': 60,
+        'families': {
+            'bold': 5, 'warm': 5, 'emerald': 5, 'kinetic': 5, 'studio': 5,
+            'swiss': 5, 'atelier': 5, 'riso': 5, 'quiet': 5, 'organic': 5, 'y2k': 5, 'bauhaus': 5,
+        },
         'works': works,
     }
     (OUT / 'manifest.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
@@ -1238,11 +1712,15 @@ def main():
         swiss01, swiss02, swiss03, swiss04, swiss05,
         atelier01, atelier02, atelier03, atelier04, atelier05,
         riso01, riso02, riso03, riso04, riso05,
+        quiet01, quiet02, quiet03, quiet04, quiet05,
+        organic01, organic02, organic03, organic04, organic05,
+        y2k01, y2k02, y2k03, y2k04, y2k05,
+        bauhaus01, bauhaus02, bauhaus03, bauhaus04, bauhaus05,
     ]
     for fn in builders:
         fn()
     write_manifest()
-    print('40-work manifest written. No runtime, calibration pilot, approval or brand-vault changes.')
+    print('60-work manifest written. No runtime, calibration pilot, approval or brand-vault changes.')
 
 
 if __name__ == '__main__':

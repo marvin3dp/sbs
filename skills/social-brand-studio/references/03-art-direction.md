@@ -85,9 +85,13 @@ Grid preview runtime menempatkan `p01` di kiri atas secara urutan desain. Feed n
 - `editorial-swiss-grid`: kertas/kobalt/karbon dengan modul garis tegas, display geometris, dan katalog monospasi.
 - `editorial-atelier-plum`: burgundy plum dalam dengan hairline emas, serif Didone kontras tinggi, dan ruang editorial tenang.
 - `editorial-riso-lilac`: kertas lilac bertekstur dengan bingkai offset ink-violet/coral, display Syne lebar, dan titik halftone.
+- `editorial-quiet-luxe`: batu limestone hangat dengan siku bracket perunggu tipis, serif Cormorant tenang, dan ruang galeri lapang.
+- `editorial-organic-form`: linen oat dengan jendela foto melengkung bertema keramik/botani, serif Fraunces lembut, dan palet hijau lumut.
+- `editorial-y2k-pop`: indigo siber beraksen cyan elektrik dan perak es, display Chakra Petch bersudut 45°, dan bingkai dialog/starburst ala tahun 2000-an.
+- `editorial-bauhaus-mod`: oker Bauhaus hangat dan krem arsitektur, display Bricolage Grotesque geometris ekspresif, serta modul lingkaran target.
 - `editorial-type`: headline sangat besar + kontras italic serif.
 
-Tujuh grammar editorial hanya mendukung portrait 3:4/4:5. `detail_crop` adalah koordinat relatif 0..1, bukan crop piksel hardcoded untuk semua foto. Annotation adalah copy yang perlu disetujui, bukan slogan dekoratif bawaan.
+Tiga belas grammar editorial hanya mendukung portrait 3:4/4:5. `detail_crop` adalah koordinat relatif 0..1, bukan crop piksel hardcoded untuk semua foto. Annotation adalah copy yang perlu disetujui, bukan slogan dekoratif bawaan.
 
 Ukuran teks tidak boleh turun di bawah batas renderer untuk memaksa copy panjang. Explicit line breaks dipertahankan; teks tanpa line break boleh di-wrap tanpa mengubah kata. Bawa desain custom (collage kompleks, torn-paper, photo retouch, multi-asset mockup) ke compositor tambahan yang tersedia; runtime tidak mengklaim semua gaya referensi sudah diprogram.
 

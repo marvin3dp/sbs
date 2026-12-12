@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "organic-01",
+  "title": "Living clay & form.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#F4EFE4",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/organic-01.jpg",
+  "photo_sha256": "cbdddeb0962434013cc74692b98fdcd9a8e42addfa79d5308e92f408692a4d63",
+  "photos": [
+    {
+      "box": [
+        64,
+        446,
+        952,
+        740
+      ],
+      "source_crop": [
+        0.0,
+        127.6988,
+        1024.0,
+        795.9664
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "reka // living craft",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        64,
+        54,
+        161.5,
+        19.5
+      ],
+      "fill": "#232B1E",
+      "contrast_samples": 36,
+      "sampled_contrast_p05": 12.303
+    },
+    {
+      "text": "01 / CLAY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        932.0,
+        54,
+        84.0,
+        15.0
+      ],
+      "fill": "#5B7048",
+      "contrast_samples": 16,
+      "sampled_contrast_p05": 4.665
+    },
+    {
+      "text": "Living Clay",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        64,
+        118,
+        687.0,
+        131.5
+      ],
+      "fill": "#232B1E",
+      "contrast_samples": 2249,
+      "sampled_contrast_p05": 12.303
+    },
+    {
+      "text": "& Form.",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 132,
+      "box": [
+        64,
+        260,
+        521.5,
+        106.5
+      ],
+      "fill": "#5B7048",
+      "contrast_samples": 1672,
+      "sampled_contrast_p05": 4.581
+    },
+    {
+      "text": "Shaped by hand.",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 52,
+      "box": [
+        64,
+        1226,
+        312.0,
+        50.0
+      ],
+      "fill": "#232B1E",
+      "contrast_samples": 227,
+      "sampled_contrast_p05": 12.303
+    },
+    {
+      "text": "SPECKLED STONEWARE & OAT LINEN",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1352,
+        294.5,
+        13.0
+      ],
+      "fill": "#232B1E",
+      "contrast_samples": 80,
+      "sampled_contrast_p05": 12.303
+    },
+    {
+      "text": "OF-01 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        905.0,
+        1352,
+        111.0,
+        13.0
+      ],
+      "fill": "#5B7048",
+      "contrast_samples": 26,
+      "sampled_contrast_p05": 4.531
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

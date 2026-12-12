@@ -1,0 +1,189 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "organic-04",
+  "title": "Wild grain & gold.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#F4EFE4",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/organic-04.jpg",
+  "photo_sha256": "0417754b4fbf0e46c705e03cc55faae7a5228dc3ef9e9988372ea0a27ebf2044",
+  "photos": [
+    {
+      "box": [
+        360,
+        136,
+        656,
+        860
+      ],
+      "source_crop": [
+        116.5931,
+        0.0,
+        781.0977,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "reka // pantry",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        64,
+        54,
+        124.0,
+        19.5
+      ],
+      "fill": "#232B1E",
+      "contrast_samples": 31,
+      "sampled_contrast_p05": 12.303
+    },
+    {
+      "text": "04 / GRAIN",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        917.0,
+        54,
+        99.0,
+        15.0
+      ],
+      "fill": "#5B7048",
+      "contrast_samples": 25,
+      "sampled_contrast_p05": 4.614
+    },
+    {
+      "text": "Wild",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 91,
+      "box": [
+        92,
+        224,
+        202.5,
+        69.5
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 547,
+      "sampled_contrast_p05": 12.755
+    },
+    {
+      "text": "Grain",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 76,
+      "box": [
+        92,
+        324,
+        203.0,
+        55.5
+      ],
+      "fill": "#B7C99E",
+      "contrast_samples": 380,
+      "sampled_contrast_p05": 8.262
+    },
+    {
+      "text": "& Gold.",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 56,
+      "box": [
+        92,
+        424,
+        203.5,
+        45.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 309,
+      "sampled_contrast_p05": 12.755
+    },
+    {
+      "text": "Dappled",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 38,
+      "box": [
+        92,
+        850,
+        115.0,
+        35.5
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 69,
+      "sampled_contrast_p05": 12.755
+    },
+    {
+      "text": "oak light.",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 38,
+      "box": [
+        92,
+        896,
+        128.5,
+        36.0
+      ],
+      "fill": "#B7C99E",
+      "contrast_samples": 68,
+      "sampled_contrast_p05": 8.262
+    },
+    {
+      "text": "Fermented loaf & raw honey.",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 70,
+      "box": [
+        64,
+        1068,
+        945.5,
+        71.5
+      ],
+      "fill": "#232B1E",
+      "contrast_samples": 1550,
+      "sampled_contrast_p05": 12.303
+    },
+    {
+      "text": "RUSTIC OAK & LEAF SHADOW",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1350,
+        231.5,
+        13.0
+      ],
+      "fill": "#232B1E",
+      "contrast_samples": 63,
+      "sampled_contrast_p05": 12.303
+    },
+    {
+      "text": "OF-04 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        900.5,
+        1350,
+        115.5,
+        13.0
+      ],
+      "fill": "#5B7048",
+      "contrast_samples": 24,
+      "sampled_contrast_p05": 4.623
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

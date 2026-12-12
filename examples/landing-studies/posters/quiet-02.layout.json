@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "quiet-02",
+  "title": "Less noise.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#F4F1EA",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/quiet-02.jpg",
+  "photo_sha256": "b2a604f7cb423307bedae5c3c80d0e03c70bb621e858106f513a97a7bb389d15",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        140.8,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // ATELIER",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        52,
+        178.834,
+        13.5
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 39,
+      "sampled_contrast_p05": 12.739
+    },
+    {
+      "text": "CASHMERE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 19,
+      "box": [
+        902.591,
+        52,
+        113.409,
+        13.5
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 16,
+      "sampled_contrast_p05": 13.327
+    },
+    {
+      "text": "LESS NOISE.",
+      "role": "headline",
+      "font": "CormorantGaramond-SemiBold.ttf",
+      "font_size": 118,
+      "box": [
+        64,
+        132,
+        641.0,
+        77.5
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 931,
+      "sampled_contrast_p05": 9.543
+    },
+    {
+      "text": "MORE PRESENCE.",
+      "role": "headline",
+      "font": "CormorantGaramond-SemiBold.ttf",
+      "font_size": 106,
+      "box": [
+        64,
+        246,
+        857.5,
+        70.0
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 1205,
+      "sampled_contrast_p05": 7.616
+    },
+    {
+      "text": "Tailored calm on limestone.",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 44,
+      "box": [
+        64,
+        368,
+        436.5,
+        33.5
+      ],
+      "fill": "#5C544B",
+      "contrast_samples": 249,
+      "sampled_contrast_p05": 2.608
+    },
+    {
+      "text": "CALFSKIN & WOOL ARCHIVE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1350,
+        254.328,
+        13.0
+      ],
+      "fill": "#F4F1EA",
+      "contrast_samples": 57,
+      "sampled_contrast_p05": 7.792
+    },
+    {
+      "text": "QL-02 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        901.0,
+        1350,
+        115.0,
+        15.0
+      ],
+      "fill": "#F4F1EA",
+      "contrast_samples": 31,
+      "sampled_contrast_p05": 9.964
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

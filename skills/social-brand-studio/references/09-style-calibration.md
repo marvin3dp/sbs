@@ -52,11 +52,15 @@ Jangan mengganti analisis ini dengan lima kata sifat seperti “modern, premium,
 | `editorial-swiss-grid` | Grid modular beraturan + display geometris & telemetry monospasi |
 | `editorial-atelier-plum` | Bingkai hairline emas + serif Didone kontras tinggi pada latar burgundy plum |
 | `editorial-riso-lilac` | Kertas lilac bertekstur + bingkai offset coral & display Syne lebar |
+| `editorial-quiet-luxe` | Batu limestone hangat + siku bracket perunggu & serif Cormorant tenang |
+| `editorial-organic-form` | Linen oat + bukaan foto melengkung & serif Fraunces pada nuansa lumut/zaitun |
+| `editorial-y2k-pop` | Layar indigo/perak es + display Chakra Petch bersudut & bingkai dialog/starburst krom |
+| `editorial-bauhaus-mod` | Blok oker Bauhaus & krem hangat + display Bricolage Grotesque & geometri lingkaran |
 | `editorial-type` | Display sangat besar + italic serif, kontras bidang warna, signature yang mengikuti brand |
 
-Ketujuh grammar mendukung 1080×1440 dan 1080×1350 saja. Layout standar tetap tersedia untuk square/story. Jika crop, jumlah aset, logo, atau isi tidak cocok, buat komposisi custom menggunakan tool yang tersedia; jangan memaksanya masuk template.
+Tiga belas grammar mendukung 1080×1440 dan 1080×1350 saja. Layout standar tetap tersedia untuk square/story. Jika crop, jumlah aset, logo, atau isi tidak cocok, buat komposisi custom menggunakan tool yang tersedia; jangan memaksanya masuk template.
 
-Typography tokens baru: `bundled:impact` = Anton; `bundled:ui` = Geist; `bundled:serif` = Instrument Serif Italic; `bundled:slab` = Arvo Bold; `bundled:script` = Kaushan Script; `bundled:brush` = Knewave; `bundled:marker` = Caveat Brush; `bundled:tight` = Inter Tight Bold; `bundled:swiss` = Space Grotesk Bold; `bundled:mono` = Space Mono Bold. Semua font punya OFL yang dibundel. Token Barlow lama tetap berlaku untuk profile yang sudah memilihnya; update skill tidak mengganti font brand yang disetujui.
+Typography tokens: `bundled:impact` = Anton; `bundled:ui` = Geist; `bundled:serif` = Instrument Serif Italic; `bundled:slab` = Arvo Bold; `bundled:script` = Kaushan Script; `bundled:brush` = Knewave; `bundled:marker` = Caveat Brush; `bundled:tight` = Inter Tight Bold; `bundled:swiss` = Space Grotesk Bold; `bundled:mono` = Space Mono Bold; `bundled:didone` = Bodoni Moda Bold; `bundled:syne` = Syne ExtraBold; `bundled:cormorant` = Cormorant Garamond SemiBold; `bundled:fraunces` = Fraunces Bold; `bundled:chakra` = Chakra Petch Bold; `bundled:bricolage` = Bricolage Grotesque ExtraBold. Semua font punya OFL yang dibundel. Token Barlow lama tetap berlaku untuk profile yang sudah memilihnya; update skill tidak mengganti font brand yang disetujui.
 
 `detail_crop` pada direction adalah `[left, top, right, bottom]` relatif 0..1. Lihat foto aktual, pilih detail bermakna, dan pastikan right>left/bottom>top. Jika tidak ada detail yang bagus, abaikan/null; thumbnail dekoratif acak lebih buruk daripada tidak ada.
 

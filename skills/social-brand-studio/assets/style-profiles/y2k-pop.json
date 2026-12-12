@@ -1,0 +1,47 @@
+{
+  "id": "y2k-pop",
+  "title": "Y2K / Digital Pop",
+  "reference": "eleventh visual grammar (neo-Y2K cyber-pop, electric cyan chrome & chamfered Chakra Petch display)",
+  "family": "y2k-pop",
+  "reference_palette_not_brand_default": {
+    "indigo": "#0B0F2E",
+    "cyan": "#00D4FF",
+    "ice": "#EEF4FF",
+    "hyperpink": "#FF2E93"
+  },
+  "typography": {
+    "display": "bundled:chakra",
+    "body": "bundled:mono",
+    "serif": "bundled:serif",
+    "case": "45-degree chamfered Chakra Petch headlines layered with crisp cyber monospace status bars",
+    "cap_height_leading_ratio": [
+      0.95,
+      1.06
+    ],
+    "headline_coverage": "high-voltage cyber pop headings balanced by icy chrome window rails and starbursts"
+  },
+  "photo": [
+    "translucent cobalt gadgets, wired earbuds, and brushed aluminum",
+    "metallic chrome sculpted footwear under cyan and magenta gel light",
+    "iridescent holographic beauty compacts and wraparound visors",
+    "retro ice-blue CRT monitors and glossy studio acrylic surfaces"
+  ],
+  "signature": [
+    "four-point chrome starburst marks and cyber window rules",
+    "electric cyan bevel pills and bracket ticks",
+    "high-gloss specular contrast over deep midnight indigo"
+  ],
+  "layout_grammar": [
+    "deep indigo full-bleed gadget photograph with top cyan rail and Chakra Petch headline",
+    "chrome footwear studio cover with electric cyan pill and hyper-pink tag",
+    "icy silver dialog frame cradling holographic beauty reflection",
+    "retro CRT window layout with crisp monospace telemetry bar"
+  ],
+  "avoid": [
+    "aged warm parchment, rust sepia, or muted rustic grain",
+    "traditional luxury gold hairlines",
+    "low-contrast neon-on-ice text",
+    "handwritten brush doodles"
+  ],
+  "pilot_layout": "editorial-y2k-pop"
+}

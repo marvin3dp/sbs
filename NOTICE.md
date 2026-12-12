@@ -24,6 +24,10 @@ Downloaded from the Google Fonts repository on 2026-12-08. Full corresponding li
 | SpaceMono-Bold.ttf | Space Mono Bold / `bundled:mono` | https://github.com/google/fonts/tree/main/ofl/spacemono · `spacemono-OFL.txt` |
 | BodoniModa-Bold.ttf | Bodoni Moda Bold (static `opsz=36, wght=700`) / `bundled:didone` | https://github.com/google/fonts/tree/main/ofl/bodonimoda · `bodonimoda-OFL.txt` |
 | Syne-ExtraBold.ttf | Syne ExtraBold (static `wght=800`) / `bundled:syne` | https://github.com/google/fonts/tree/main/ofl/syne · `syne-OFL.txt` |
+| CormorantGaramond-SemiBold.ttf | Cormorant Garamond SemiBold / `bundled:cormorant` | https://github.com/google/fonts/tree/main/ofl/cormorantgaramond · `cormorantgaramond-OFL.txt` |
+| Fraunces-Bold.ttf | Fraunces Bold / `bundled:fraunces` | https://github.com/google/fonts/tree/main/ofl/fraunces · `fraunces-OFL.txt` |
+| ChakraPetch-Bold.ttf | Chakra Petch Bold / `bundled:chakra` | https://github.com/google/fonts/tree/main/ofl/chakrapetch · `chakrapetch-OFL.txt` |
+| BricolageGrotesque-ExtraBold.ttf | Bricolage Grotesque ExtraBold (static `opsz=96, wdth=100, wght=800`) / `bundled:bricolage` | https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque · `bricolagegrotesque-OFL.txt` |
 
 Font files remain under SIL Open Font License 1.1, not code MIT. Respect reserved font names and redistribution requirements. The compiled offline HTML includes the relevant full font notices in its CSS source. Custom font/logo/stock rights require separate review.
 
@@ -34,7 +38,7 @@ Font files remain under SIL Open Font License 1.1, not code MIT. Respect reserve
 - `bold-neon.jpg`: fictional adult woman in a dark car, hard warm light, fashion/editorial mood.
 - `warm-editorial.jpg`: fictional adult designer using a laptop in a warm studio.
 
-Thirty-eight additional native-tool photographic layers for the explicitly requested landing studies are included in `examples/landing-studies/photos/` across eight visual families (`bold`, `warm`, `emerald`, `kinetic`, `studio`, `swiss`, `atelier`, `riso`). The actual tool outputs were 1024×1024. This package includes high-quality, uncropped sRGB JPEG source layers; native PNG hashes and actual dimensions are recorded in `photo-provenance.json`. Each new poster has a separate original local composition and 1080×1440 PNG/JPEG/editable SVG/layout exports. The original calibration pilots are unchanged.
+Fifty-eight additional native-tool photographic layers for the explicitly requested landing studies are included in `examples/landing-studies/photos/` across twelve visual families (`bold`, `warm`, `emerald`, `kinetic`, `studio`, `swiss`, `atelier`, `riso`, `quiet`, `organic`, `y2k`, `bauhaus`). The actual tool outputs were 1024×1024. This package includes high-quality, uncropped sRGB JPEG source layers; native PNG hashes and actual dimensions are recorded in `photo-provenance.json`. Each new poster has a separate original local composition and 1080×1440 PNG/JPEG/editable SVG/layout exports. The original calibration pilots are unchanged.
 
 The corresponding original user-uploaded reference was supplied to the native tool for **style/mood context**, with instructions not to reproduce its grid, logo, copy, exact people, or composition. Typography, gestures, cropping and final layouts were composed locally. The tool did not expose its underlying model name; none is invented here. Portrait design masters are rendered independently, not one generated multi-panel feed.
 

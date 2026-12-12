@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "alternatives": [
+    {
+      "id": "a",
+      "title": "Quiet / Luxe",
+      "summary": "Limestone hangat, Cormorant Garamond tenang, dan siku hairline perunggu."
+    },
+    {
+      "id": "b",
+      "title": "Atelier / Plum",
+      "summary": "Burgundy plum dalam dengan garis emas dan serif Didone kontras tinggi."
+    }
+  ],
+  "selected_id": "a",
+  "rationale": "Synthetic reference-profile demonstration, not a user preference or approval.",
+  "palette_strategy": "Use the dedicated quiet-luxe palette; never merge visual families.",
+  "photo_direction": "Restrained limestone architectural interior with afternoon light and calm margins.",
+  "posts": [
+    {
+      "id": "p01",
+      "layout": "editorial-quiet-luxe",
+      "variant": "light",
+      "heading_style": "display",
+      "signature": true,
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "photo_intent": "Cream boucle lounge chair beside travertine plinth in calm afternoon gallery light."
+    },
+    {
+      "id": "p02",
+      "layout": "editorial-type",
+      "variant": "light",
+      "heading_style": "display",
+      "signature": false,
+      "focal_point": [
+        0.5,
+        0.5
+      ],
+      "photo_intent": "Type-led companion in limestone and espresso."
+    }
+  ]
+}

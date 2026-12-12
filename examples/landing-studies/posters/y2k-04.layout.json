@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "y2k-04",
+  "title": "Future online.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#EEF4FF",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/y2k-04.jpg",
+  "photo_sha256": "b32a2ce5d65614cf4d54df815e9f6174c463cebf068ea6c53b3a7fb0933e18f6",
+  "photos": [
+    {
+      "box": [
+        64,
+        110,
+        952,
+        740
+      ],
+      "source_crop": [
+        0.0,
+        109.4561,
+        1024.0,
+        795.9664
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // CRT-04",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        54,
+        171.5,
+        19.0
+      ],
+      "fill": "#0B0F2E",
+      "contrast_samples": 72,
+      "sampled_contrast_p05": 16.951
+    },
+    {
+      "text": "60 HZ / ICE",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        881.5,
+        54,
+        134.5,
+        19.0
+      ],
+      "fill": "#0B0F2E",
+      "contrast_samples": 53,
+      "sampled_contrast_p05": 16.951
+    },
+    {
+      "text": "FUTURE",
+      "role": "headline",
+      "font": "ChakraPetch-Bold.ttf",
+      "font_size": 152,
+      "box": [
+        96,
+        928,
+        584.0,
+        107.0
+      ],
+      "fill": "#EEF4FF",
+      "contrast_samples": 2287,
+      "sampled_contrast_p05": 16.951
+    },
+    {
+      "text": "ONLINE.",
+      "role": "headline",
+      "font": "ChakraPetch-Bold.ttf",
+      "font_size": 152,
+      "box": [
+        96,
+        1082,
+        574.0,
+        107.0
+      ],
+      "fill": "#00D4FF",
+      "contrast_samples": 2297,
+      "sampled_contrast_p05": 10.572
+    },
+    {
+      "text": "TRANSLUCENT CRT & CYBER AUDIO",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        96,
+        1304,
+        337.0,
+        14.5
+      ],
+      "fill": "#EEF4FF",
+      "contrast_samples": 161,
+      "sampled_contrast_p05": 16.951
+    },
+    {
+      "text": "YK-04 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        841.0,
+        1304,
+        143.0,
+        17.5
+      ],
+      "fill": "#00D4FF",
+      "contrast_samples": 30,
+      "sampled_contrast_p05": 10.572
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

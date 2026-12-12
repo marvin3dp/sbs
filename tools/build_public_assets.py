@@ -109,6 +109,10 @@ def study_index(works):
         ('swiss', 'F / SWISS—SYSTEM', '#EAECEF', '#111317', '#0B3B91'),
         ('atelier', 'G / ATELIER—PLUM', '#3A1026', '#FBF6EE', '#D9B26F'),
         ('riso', 'H / RISO—LILAC', '#E5DBF7', '#24163D', '#FF407D'),
+        ('quiet', 'I / QUIET—LUXE', '#F4F1EA', '#1D1B18', '#8C6D46'),
+        ('organic', 'J / ORGANIC—FORM', '#232B1E', '#F4EFE4', '#B7C99E'),
+        ('y2k', 'K / Y2K—DIGITAL POP', '#0B0F2E', '#EEF4FF', '#00D4FF'),
+        ('bauhaus', 'L / BAUHAUS—MOD', '#F2B705', '#161412', '#FBF6EA'),
     ]
     im = Image.new('RGB', (1600, 580 * len(families)), PAPER); d = ImageDraw.Draw(im)
     ui = font('Geist[wght].ttf', 20); big = font('Anton-Regular.ttf', 38)

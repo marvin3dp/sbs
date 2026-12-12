@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "bauhaus-01",
+  "title": "Form plays bold.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#FBF6EA",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/bauhaus-01.jpg",
+  "photo_sha256": "117bb91ac68f6f3b300267b3a2843f25b766dbfa8d4c79ef6f890994a1c9a0a5",
+  "photos": [
+    {
+      "box": [
+        64,
+        554,
+        952,
+        720
+      ],
+      "source_crop": [
+        0.0,
+        129.764,
+        1024.0,
+        774.4538
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // MOD 12",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        52,
+        154.097,
+        14.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 22,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "BAUHAUS ARCHIVE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        829.138,
+        52,
+        186.862,
+        14.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 40,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "FORM",
+      "role": "headline",
+      "font": "BricolageGrotesque-ExtraBold.ttf",
+      "font_size": 138,
+      "box": [
+        64,
+        128,
+        347.549,
+        95.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 1604,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "PLAYS BOLD.",
+      "role": "headline",
+      "font": "BricolageGrotesque-ExtraBold.ttf",
+      "font_size": 132,
+      "box": [
+        64,
+        266,
+        710.705,
+        91.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 2651,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "Geometry in warm daylight.",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 44,
+      "box": [
+        64,
+        424,
+        448.0,
+        42.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 250,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "BM-01 / TUBULAR STEEL",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1344,
+        224.097,
+        13.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 52,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "STYLE STUDY · UNAPPROVED",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        751.685,
+        1344,
+        264.315,
+        13.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 58,
+      "sampled_contrast_p05": 17.037
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

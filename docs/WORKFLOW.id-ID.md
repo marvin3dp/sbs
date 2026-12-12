@@ -68,4 +68,4 @@ Berikan file nyata bila tool memungkinkan. Tandai pekerjaan prompt-only sebagai 
 
 ## Tentang contoh
 
-Dua pilot REKA dan tiga puluh delapan studi landing memperagakan delapan keluarga visual yang terpisah. Approval setup adalah fixture fiktif; approval estetika/gaya/final pengguna masih pending. Contoh bukan campaign klien yang disetujui. [Provenance dan hak](../NOTICE.md)
+Dua pilot REKA dan lima puluh delapan studi landing memperagakan dua belas keluarga visual yang terpisah. Approval setup adalah fixture fiktif; approval estetika/gaya/final pengguna masih pending. Contoh bukan campaign klien yang disetujui. [Provenance dan hak](../NOTICE.md)

@@ -38,7 +38,7 @@ async function headingsInsideViewport(page,label){
  const page=await context.newPage();monitor(page);await page.goto(GUIDE);await ready(page);await page.mouse.move(2,2);
  check('page title retained',(await page.title())===COPY.metadata.title);
  check('26 adaptive questions',(await page.locator('.q-group li').count())===26);
- check('three real archive slots and forty uniquely identified artworks',(await page.locator('.poster-card').count())===3&&JSON.parse(await page.locator('#archiveData').textContent()).length===40);
+ check('three real archive slots and sixty uniquely identified artworks',(await page.locator('.poster-card').count())===3&&JSON.parse(await page.locator('#archiveData').textContent()).length===60);
  check('hero note uses a centered asterisk, not the old arrow',(await page.locator('.hero-note use').getAttribute('href'))==='#i-star');
  await noOverflow(page,'desktop');await centeredIcons(page,'1440');await headingsInsideViewport(page,'1440');
  check('03/04 legacy wizard, sidebar and Mac terminal shells removed',(await page.locator('.qa-layout,.wizard,.side-panel,.terminal').count())===0);
@@ -57,7 +57,7 @@ async function headingsInsideViewport(page,label){
 
  await page.screenshot({path:path.join(SHOTS,'01-hero-desktop.png')});
  const embedded=await page.locator('#artData').textContent();const images=JSON.parse(embedded);
- for(const [family,folder] of [['bold','bold-neon'],['warm','warm-editorial'],['emerald','urban-emerald'],['kinetic','kinetic-run'],['studio','studio-ad'],['swiss','swiss-system'],['atelier','atelier-plum'],['riso','riso-lilac']]){
+ for(const [family,folder] of [['bold','bold-neon'],['warm','warm-editorial'],['emerald','urban-emerald'],['kinetic','kinetic-run'],['studio','studio-ad'],['swiss','swiss-system'],['atelier','atelier-plum'],['riso','riso-lilac'],['quiet','quiet-luxe'],['organic','organic-form'],['y2k','y2k-pop'],['bauhaus','bauhaus-mod']]){
   if(family==='bold'||family==='warm'){
    check(family+' shows the original pilot, unfiltered',Buffer.from(images[family+'-01'].split(',')[1],'base64').equals(fs.readFileSync(path.join(ROOT,'examples/calibration',folder,'p01.jpg'))));
   }else{
@@ -67,24 +67,26 @@ async function headingsInsideViewport(page,label){
   const board=page.locator('[data-study="'+family+'"]');
   const rgb=await board.evaluate(e=>getComputedStyle(e).backgroundColor);
   const hex='#'+rgb.match(/\d+/g).slice(0,3).map(n=>(+n).toString(16).padStart(2,'0')).join('').toUpperCase();
-  const expectedBg=(family==='warm'||family==='riso')?palette.background:((family==='emerald')?palette.secondary:((family==='kinetic'||family==='swiss')?palette.primary:palette.text));
+  const expectedBg=(family==='warm'||family==='riso'||family==='quiet')?palette.background:((family==='emerald')?palette.secondary:((family==='kinetic'||family==='swiss'||family==='bauhaus')?palette.primary:palette.text));
   check(family+' board uses its own exact pilot background',hex===expectedBg);
   const swatches=await board.locator('.palette-chip').evaluateAll(es=>es.map(e=>e.dataset.color));
-  check(family+' palette contains only the three used pilot tokens',JSON.stringify([...swatches].sort())===JSON.stringify([palette.text,palette.background,palette.primary].sort()));
+  check(family+' palette contains all five family tokens',swatches.length===5&&JSON.stringify([...swatches].sort())===JSON.stringify([palette.text,palette.background,palette.primary,palette.secondary,palette.accent].sort()));
   check(family+' poster is never recolored',(await board.locator('.art-button img').evaluate(e=>getComputedStyle(e).filter))==='none');
  }
  await page.locator('#deckNext').click();check('deck advances to the second distinct artwork',(await page.locator('#workDeck').getAttribute('data-active'))==='bold-02');
- for(const [family,title] of [['warm','WARM / EDITORIAL'],['emerald','URBAN / EMERALD'],['kinetic','KINETIC / RUN'],['studio','STUDIO / AD'],['swiss','SWISS / SYSTEM'],['atelier','ATELIER / PLUM'],['riso','RISO / LILAC']]){
+ for(const [family,title] of [['warm','WARM / EDITORIAL'],['emerald','URBAN / EMERALD'],['kinetic','KINETIC / RUN'],['studio','STUDIO / AD'],['swiss','SWISS / SYSTEM'],['atelier','ATELIER / PLUM'],['riso','RISO / LILAC'],['quiet','QUIET / LUXE'],['organic','ORGANIC / FORM'],['y2k','Y2K / DIGITAL POP'],['bauhaus','BAUHAUS / MOD']]){
   await page.locator('[data-deck-family="'+family+'"]').click();
   check('family control switches to '+family,(await page.locator('#deckTitle').innerText())===title&&(await page.locator('#workDeck').getAttribute('data-active'))===family+'-01');
   check('carousel family pressed state tracks active '+family,(await page.locator('[data-deck-family="'+family+'"]').getAttribute('aria-pressed'))==='true');
+  const btnBg=await page.waitForFunction((f)=>{const el=document.querySelector('[data-deck-family="'+f+'"]');const bg=getComputedStyle(el).backgroundColor;return(bg!=='rgb(244, 243, 236)'&&bg!=='rgba(0, 0, 0, 0)'&&bg!=='rgb(244, 241, 234)')?bg:false;},family,{timeout:1500}).then(h=>h.jsonValue());
+  check('active '+family+' selector button has visible contrast against page paper',Boolean(btnBg));
  }
  await page.locator('[data-deck-family="bold"]').click();await page.locator('[data-deck-slot="current"]').focus();await page.keyboard.press('ArrowRight');
- check('keyboard left/right controls the forty-work deck',(await page.locator('#workDeck').getAttribute('data-active'))==='bold-03');
- for(const family of ['warm','bold','emerald','kinetic','studio','swiss','atelier','riso']){
+ check('keyboard left/right controls the sixty-work deck',(await page.locator('#workDeck').getAttribute('data-active'))==='bold-03');
+ for(const family of ['warm','bold','emerald','kinetic','studio','swiss','atelier','riso','quiet','organic','y2k','bauhaus']){
   await page.locator('[data-zoom="'+family+'"]').click();check(family+' preview opens',await page.locator('#artDialog').isVisible());
   check(family+' preview uses matching profile',(await page.locator('#artDialog').getAttribute('data-family'))===family);
-  check(family+' preview repeats all three actual color tokens',(await page.locator('#dialogPalette li').count())===3);
+  check(family+' preview repeats all five actual color tokens',(await page.locator('#dialogPalette li').count())===5);
   await centeredIcons(page,'1440 / '+family+' dialog');
   await page.screenshot({path:path.join(SHOTS,'03-dialog-'+family+'-desktop.png')});
   if(family==='warm'){await page.keyboard.press('Escape');}else{await page.locator('#closeDialog').click();}

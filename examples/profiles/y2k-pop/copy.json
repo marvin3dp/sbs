@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "posts": [
+    {
+      "id": "p01",
+      "headline": "CYBER\nPOP // 01",
+      "emphasis_lines": [
+        1
+      ],
+      "subhead": "CHROME SIGNAL ONLINE",
+      "cta": "DIGITAL ARCHIVE // 2000+",
+      "caption": "DEMO BRAND FIKTIF — style-calibration draft, not an approved client campaign.",
+      "alt_text": "Poster 3:4 bergaya Y2K Digital Pop dengan ponsel lipat biru transparan dan earbud krom, headline Chakra Petch CYBER POP // 01 dan cyan elektrik.",
+      "list_items": [],
+      "annotation": ""
+    },
+    {
+      "id": "p02",
+      "headline": "REKA",
+      "emphasis_lines": [],
+      "subhead": "Future\nin chrome.",
+      "cta": "GIVE YOUR IDEAS A POINT OF VIEW.",
+      "caption": "DEMO BRAND FIKTIF. Type-led companion planned after the visual pilot is approved.",
+      "alt_text": "Poster tipografi REKA dalam palet Y2K Digital Pop.",
+      "list_items": []
+    }
+  ]
+}

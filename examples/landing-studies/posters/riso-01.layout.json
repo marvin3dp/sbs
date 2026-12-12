@@ -47,7 +47,7 @@
       ],
       "fill": "#24163D",
       "contrast_samples": 63,
-      "sampled_contrast_p05": 11.988
+      "sampled_contrast_p05": 12.068
     },
     {
       "text": "ISSUE 01",
@@ -62,7 +62,7 @@
       ],
       "fill": "#24163D",
       "contrast_samples": 48,
-      "sampled_contrast_p05": 12.094
+      "sampled_contrast_p05": 11.988
     },
     {
       "text": "LOUD",

@@ -88,7 +88,7 @@ class StyleProbeTests(unittest.TestCase):
     def test_single_post_can_still_render_without_batch_gate(self):
         self.ready_job();r=render_job(self.s,'alpha','job');self.assertTrue(r['automatic_passed']);self.assertIsNone(self.s.get_job('alpha','job').get('style_probe'))
 
-    def test_all_eight_editorial_profiles_reproduce_as_unapproved_probes(self):
+    def test_all_twelve_editorial_profiles_reproduce_as_unapproved_probes(self):
         photo_map = {
             'bold-neon': ROOT/'examples/assets/bold-neon.jpg',
             'warm-editorial': ROOT/'examples/assets/warm-editorial.jpg',
@@ -98,8 +98,12 @@ class StyleProbeTests(unittest.TestCase):
             'swiss-system': ROOT/'examples/landing-studies/photos/swiss-01.jpg',
             'atelier-plum': ROOT/'examples/landing-studies/photos/atelier-01.jpg',
             'riso-lilac': ROOT/'examples/landing-studies/photos/riso-01.jpg',
+            'quiet-luxe': ROOT/'examples/landing-studies/photos/quiet-01.jpg',
+            'organic-form': ROOT/'examples/landing-studies/photos/organic-01.jpg',
+            'y2k-pop': ROOT/'examples/landing-studies/photos/y2k-01.jpg',
+            'bauhaus-mod': ROOT/'examples/landing-studies/photos/bauhaus-01.jpg',
         }
-        for family,bad in [('bold-neon',False),('warm-editorial',False),('warm-editorial',True),('urban-emerald',False),('kinetic-run',False),('studio-ad',False),('swiss-system',False),('atelier-plum',False),('riso-lilac',False)]:
+        for family,bad in [('bold-neon',False),('warm-editorial',False),('warm-editorial',True),('urban-emerald',False),('kinetic-run',False),('studio-ad',False),('swiss-system',False),('atelier-plum',False),('riso-lilac',False),('quiet-luxe',False),('organic-form',False),('y2k-pop',False),('bauhaus-mod',False)]:
             with self.subTest(family=family,bad_contrast=bad),tempfile.TemporaryDirectory() as t:
                 s=Studio(Path(t)/'vault');src=ROOT/'examples/profiles'/family;bid='demo';job='pilot'
                 b=read_json(src/'brand.json');brief=read_json(src/'brief.json')
