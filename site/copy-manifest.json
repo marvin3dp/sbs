@@ -1229,18 +1229,6 @@
     "archive.register.aria": {
       "format": "text"
     },
-    "palette.INK": {
-      "format": "text"
-    },
-    "palette.PAPER": {
-      "format": "text"
-    },
-    "palette.LIME": {
-      "format": "text"
-    },
-    "palette.VERMILION": {
-      "format": "text"
-    },
     "questions.brand": {
       "format": "text"
     },
@@ -1490,18 +1478,6 @@
     "form.135": {
       "format": "html"
     },
-    "palette.EMERALD": {
-      "format": "text"
-    },
-    "palette.TRACK": {
-      "format": "text"
-    },
-    "palette.TERRACOTTA": {
-      "format": "text"
-    },
-    "palette.COBALT": {
-      "format": "text"
-    },
     "page.169": {
       "format": "html"
     },
@@ -1574,23 +1550,287 @@
     "form.139": {
       "format": "html"
     },
+    "hero.022": {
+      "format": "html"
+    },
+    "hero.023": {
+      "format": "html"
+    },
+    "hero.024": {
+      "format": "html"
+    },
+    "form.140": {
+      "format": "html"
+    },
+    "form.141": {
+      "format": "html"
+    },
+    "form.142": {
+      "format": "html"
+    },
+    "form.143": {
+      "format": "html"
+    },
+    "form.144": {
+      "format": "html"
+    },
+    "form.145": {
+      "format": "html"
+    },
+    "hero.025": {
+      "format": "html"
+    },
+    "form.146": {
+      "format": "html"
+    },
+    "form.147": {
+      "format": "html"
+    },
+    "page.187": {
+      "format": "html"
+    },
+    "page.188": {
+      "format": "html"
+    },
+    "page.189": {
+      "format": "html"
+    },
+    "page.190": {
+      "format": "html"
+    },
+    "page.191": {
+      "format": "html"
+    },
+    "page.192": {
+      "format": "html"
+    },
+    "page.193": {
+      "format": "attr"
+    },
+    "page.194": {
+      "format": "attr"
+    },
+    "page.195": {
+      "format": "attr"
+    },
+    "page.196": {
+      "format": "html"
+    },
+    "page.197": {
+      "format": "html"
+    },
+    "page.198": {
+      "format": "html"
+    },
+    "page.199": {
+      "format": "html"
+    },
+    "page.200": {
+      "format": "html"
+    },
+    "page.201": {
+      "format": "html"
+    },
+    "page.202": {
+      "format": "attr"
+    },
+    "page.203": {
+      "format": "attr"
+    },
+    "page.204": {
+      "format": "attr"
+    },
+    "page.205": {
+      "format": "html"
+    },
+    "page.206": {
+      "format": "html"
+    },
+    "page.207": {
+      "format": "html"
+    },
+    "page.208": {
+      "format": "html"
+    },
+    "page.209": {
+      "format": "html"
+    },
+    "page.210": {
+      "format": "html"
+    },
+    "page.211": {
+      "format": "attr"
+    },
+    "page.212": {
+      "format": "attr"
+    },
+    "page.213": {
+      "format": "attr"
+    },
+    "page.214": {
+      "format": "html"
+    },
+    "page.215": {
+      "format": "html"
+    },
+    "page.216": {
+      "format": "html"
+    },
+    "page.217": {
+      "format": "html"
+    },
+    "page.218": {
+      "format": "html"
+    },
+    "page.219": {
+      "format": "html"
+    },
+    "page.220": {
+      "format": "attr"
+    },
+    "page.221": {
+      "format": "attr"
+    },
+    "page.222": {
+      "format": "attr"
+    },
+    "palette.OBSIDIAN": {
+      "format": "plain"
+    },
+    "palette.LIME": {
+      "format": "plain"
+    },
+    "palette.CHALK": {
+      "format": "plain"
+    },
+    "palette.CHARCOAL": {
+      "format": "plain"
+    },
+    "palette.OLIVE": {
+      "format": "plain"
+    },
+    "palette.CREAM": {
+      "format": "plain"
+    },
+    "palette.CARBON": {
+      "format": "plain"
+    },
+    "palette.VERMILION": {
+      "format": "plain"
+    },
+    "palette.TAUPE": {
+      "format": "plain"
+    },
+    "palette.WALNUT": {
+      "format": "plain"
+    },
+    "palette.ONYX": {
+      "format": "plain"
+    },
+    "palette.EMERALD": {
+      "format": "plain"
+    },
+    "palette.ALABASTER": {
+      "format": "plain"
+    },
+    "palette.SLATE": {
+      "format": "plain"
+    },
+    "palette.SAGE": {
+      "format": "plain"
+    },
+    "palette.TERRACOTTA": {
+      "format": "plain"
+    },
+    "palette.ASPHALT": {
+      "format": "plain"
+    },
+    "palette.SAND": {
+      "format": "plain"
+    },
+    "palette.LINEN": {
+      "format": "plain"
+    },
+    "palette.ESPRESSO": {
+      "format": "plain"
+    },
+    "palette.COBALT": {
+      "format": "plain"
+    },
+    "palette.CLAY": {
+      "format": "plain"
+    },
+    "palette.MIST": {
+      "format": "plain"
+    },
+    "palette.JET": {
+      "format": "plain"
+    },
+    "palette.SKY": {
+      "format": "plain"
+    },
+    "palette.GRAPHITE": {
+      "format": "plain"
+    },
     "palette.PLUM": {
-      "format": "text"
+      "format": "plain"
     },
     "palette.GOLD": {
-      "format": "text"
+      "format": "plain"
     },
     "palette.IVORY": {
-      "format": "text"
+      "format": "plain"
+    },
+    "palette.BURGUNDY": {
+      "format": "plain"
+    },
+    "palette.VELVET": {
+      "format": "plain"
     },
     "palette.LILAC": {
-      "format": "text"
+      "format": "plain"
     },
     "palette.VIOLET": {
-      "format": "text"
+      "format": "plain"
     },
     "palette.CORAL": {
-      "format": "text"
+      "format": "plain"
+    },
+    "palette.LAVENDER": {
+      "format": "plain"
+    },
+    "palette.ORCHID": {
+      "format": "plain"
+    },
+    "palette.LIMESTONE": {
+      "format": "plain"
+    },
+    "palette.BRONZE": {
+      "format": "plain"
+    },
+    "palette.TRAVERTINE": {
+      "format": "plain"
+    },
+    "palette.OAT": {
+      "format": "plain"
+    },
+    "palette.MOSS": {
+      "format": "plain"
+    },
+    "palette.INDIGO": {
+      "format": "plain"
+    },
+    "palette.CYAN": {
+      "format": "plain"
+    },
+    "palette.ICE": {
+      "format": "plain"
+    },
+    "palette.MAGENTA": {
+      "format": "plain"
+    },
+    "palette.OCHRE": {
+      "format": "plain"
     }
   }
 }

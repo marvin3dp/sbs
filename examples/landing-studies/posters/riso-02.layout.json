@@ -47,7 +47,7 @@
       ],
       "fill": "#E5DBF7",
       "contrast_samples": 73,
-      "sampled_contrast_p05": 11.945
+      "sampled_contrast_p05": 11.805
     },
     {
       "text": "MORNING EDITION",
@@ -107,7 +107,7 @@
       ],
       "fill": "#E5DBF7",
       "contrast_samples": 130,
-      "sampled_contrast_p05": 11.945
+      "sampled_contrast_p05": 11.909
     },
     {
       "text": "RL-02 / STUDY",

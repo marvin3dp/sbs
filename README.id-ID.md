@@ -56,17 +56,17 @@ Instalasi menambahkan instruksi dan resource bawaan—bukan vision, generator ga
 | **Tinjau** | Gerbang brand → brief → direction → copy → **pilot gaya aktual** → batch → QA → final. Perubahan input membatalkan approval terkait. |
 | **Ekspor** | PNG/JPEG, SVG dengan teks editable, layout JSON, preview, caption/alt, serta ZIP yang menunggu approval final. Tanpa publikasi sosial otomatis. |
 
-Grammar layout bawaan mencakup **delapan keluarga visual editorial** (portrait **3:4 / 4:5**) ditambah empat layout dasar yang juga mendukung square/story. Komposisi custom yang kompleks membutuhkan tool atau ekstensi yang sesuai.
+Grammar layout bawaan mencakup **dua belas keluarga visual editorial** (portrait **3:4 / 4:5**) ditambah empat layout dasar yang juga mendukung square/story. Komposisi custom yang kompleks membutuhkan tool atau ekstensi yang sesuai.
 
 [Baca alur kerja lengkap →](docs/WORKFLOW.id-ID.md) · [CLI runtime →](skills/social-brand-studio/references/06-runtime-cli.md)
 
-## Delapan keluarga visual. Empat puluh studi konsep.
+## Dua belas keluarga visual. Enam puluh studi konsep.
 
-Delapan keluarga visual terpisah—bukan palet bawaan yang dicampur: **Bold / Neon**, **Warm / Editorial**, **Urban / Emerald**, **Kinetic / Run**, **Studio / Ad**, **Swiss / System**, **Atelier / Plum**, dan **Riso / Lilac**.
+Dua belas keluarga visual terpisah—bukan palet bawaan yang dicampur: **Bold / Neon**, **Warm / Editorial**, **Urban / Emerald**, **Kinetic / Run**, **Studio / Ad**, **Swiss / System**, **Atelier / Plum**, **Riso / Lilac**, **Quiet / Luxe**, **Organic / Form**, **Y2K / Digital Pop**, dan **Bauhaus / Mod**.
 
-<img src="assets/readme/study-index.jpg" alt="Empat puluh studi REKA fiktif dalam delapan keluarga visual: Bold–Neon, Warm–Editorial, Urban–Emerald, Kinetic–Run, Studio–Ad, Swiss–System, Atelier–Plum, dan Riso–Lilac, masing-masing lima karya berbeda." width="1600">
+<img src="assets/readme/study-index.jpg" alt="Enam puluh studi REKA fiktif dalam dua belas keluarga visual: Bold–Neon, Warm–Editorial, Urban–Emerald, Kinetic–Run, Studio–Ad, Swiss–System, Atelier–Plum, Riso–Lilac, Quiet–Luxe, Organic–Form, Y2K–Digital Pop, dan Bauhaus–Mod, masing-masing lima karya berbeda." width="1600">
 
-Isinya **dua pilot runtime yang dipertahankan ditambah tiga puluh delapan studi landing**. REKA dan figur dewasa pada foto bersifat fiktif; fotonya dihasilkan AI. Ini bukan karya pesanan klien, campaign yang disetujui, atau bukti approval estetika. Teks dalam poster dipertahankan dalam bahasa aslinya; website menerjemahkan deskripsi dan alt text di sekelilingnya. Unggahan referensi mood tidak didistribusikan.
+Isinya **dua pilot runtime yang dipertahankan ditambah lima puluh delapan studi landing**. REKA dan figur dewasa pada foto bersifat fiktif; fotonya dihasilkan AI. Ini bukan karya pesanan klien, campaign yang disetujui, atau bukti approval estetika. Teks dalam poster dipertahankan dalam bahasa aslinya; website menerjemahkan deskripsi dan alt text di sekelilingnya. Unggahan referensi mood tidak didistribusikan.
 
 [File studi dan provenance →](examples/landing-studies/README.md) · [Hak dan batasan →](NOTICE.md)
 

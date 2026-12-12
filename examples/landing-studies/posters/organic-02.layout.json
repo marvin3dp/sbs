@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "organic-02",
+  "title": "Slow ritual.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#232B1E",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/organic-02.jpg",
+  "photo_sha256": "6ffc12f03991bf01ee3e2df7be9057ef3e0575f01f88c895cdffb8bc22b6a982",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        140.8,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "reka // tea studio",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        64,
+        54,
+        155.5,
+        15.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 42,
+      "sampled_contrast_p05": 15.329
+    },
+    {
+      "text": "02 / MATCHA",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        899.5,
+        54,
+        116.5,
+        15.0
+      ],
+      "fill": "#B7C99E",
+      "contrast_samples": 20,
+      "sampled_contrast_p05": 5.187
+    },
+    {
+      "text": "Slow",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 152,
+      "box": [
+        64,
+        830,
+        348.5,
+        116.5
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 1379,
+      "sampled_contrast_p05": 9.647
+    },
+    {
+      "text": "Ritual.",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 152,
+      "box": [
+        64,
+        976,
+        480.5,
+        116.0
+      ],
+      "fill": "#B7C99E",
+      "contrast_samples": 1936,
+      "sampled_contrast_p05": 7.38
+    },
+    {
+      "text": "STONEWARE & BAMBOO",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        96,
+        1188,
+        209.0,
+        14.5
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 37,
+      "sampled_contrast_p05": 4.749
+    },
+    {
+      "text": "HANDMADE CHAWAN & WHISK",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1348,
+        238.0,
+        13.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 62,
+      "sampled_contrast_p05": 11.864
+    },
+    {
+      "text": "OF-02 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        901.0,
+        1348,
+        115.0,
+        13.0
+      ],
+      "fill": "#B7C99E",
+      "contrast_samples": 31,
+      "sampled_contrast_p05": 8.149
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

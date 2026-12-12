@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "posts": [
+    {
+      "id": "p01",
+      "headline": "FORM\nPLAYS\nBOLD.",
+      "emphasis_lines": [
+        1
+      ],
+      "subhead": "Geometry in daylight.",
+      "cta": "BAUHAUS ARCHIVE SERIES",
+      "caption": "DEMO BRAND FIKTIF — style-calibration draft, not an approved client campaign.",
+      "alt_text": "Poster 3:4 bergaya Bauhaus modernis berbidang ochre keemasan dan kertas tulang dengan foto kursi besi tubular hitam serta headline FORM PLAYS BOLD.",
+      "list_items": [],
+      "annotation": ""
+    },
+    {
+      "id": "p02",
+      "headline": "REKA",
+      "emphasis_lines": [],
+      "subhead": "Creative\nby nature.",
+      "cta": "GIVE YOUR IDEAS A POINT OF VIEW.",
+      "caption": "DEMO BRAND FIKTIF. Type-led companion planned after the visual pilot is approved.",
+      "alt_text": "Poster tipografi REKA dan Creative by nature. dalam palet profil yang dipilih.",
+      "list_items": []
+    }
+  ]
+}

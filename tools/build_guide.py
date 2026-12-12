@@ -26,32 +26,54 @@ def safe_json(value):
 
 
 FAMILY_DEFS = [
-    ('bold', 'bold-neon', 'Bold / Neon', [('ink', 'INK'), ('accent', 'LIME'), ('paper', 'PAPER')], {'ink'}),
-    ('warm', 'warm-editorial', 'Warm / Editorial', [('paper', 'PAPER'), ('ink', 'INK'), ('accent', 'VERMILION')], {'ink', 'accent'}),
-    ('emerald', 'urban-emerald', 'Urban / Emerald', [('ink', 'INK'), ('accent', 'EMERALD'), ('paper', 'PAPER')], {'ink'}),
-    ('kinetic', 'kinetic-run', 'Kinetic / Run', [('paper', 'PAPER'), ('ink', 'INK'), ('accent', 'TRACK')], {'ink', 'accent'}),
-    ('studio', 'studio-ad', 'Studio / Ad', [('paper', 'PAPER'), ('ink', 'INK'), ('accent', 'TERRACOTTA')], {'ink', 'accent'}),
-    ('swiss', 'swiss-system', 'Swiss / System', [('paper', 'PAPER'), ('ink', 'INK'), ('accent', 'COBALT')], {'ink', 'accent'}),
-    ('atelier', 'atelier-plum', 'Atelier / Plum', [('ink', 'PLUM'), ('accent', 'GOLD'), ('paper', 'IVORY')], {'ink'}),
-    ('riso', 'riso-lilac', 'Riso / Lilac', [('paper', 'LILAC'), ('ink', 'VIOLET'), ('accent', 'CORAL')], {'ink'}),
+    ('bold', 'bold-neon', 'Bold / Neon', [('ink', 'OBSIDIAN'), ('accent', 'LIME'), ('paper', 'CHALK'), ('secondary', 'CHARCOAL'), ('highlight', 'OLIVE')]),
+    ('warm', 'warm-editorial', 'Warm / Editorial', [('paper', 'CREAM'), ('ink', 'CARBON'), ('accent', 'VERMILION'), ('secondary', 'TAUPE'), ('highlight', 'WALNUT')]),
+    ('emerald', 'urban-emerald', 'Urban / Emerald', [('ink', 'ONYX'), ('accent', 'EMERALD'), ('paper', 'ALABASTER'), ('secondary', 'SLATE'), ('highlight', 'SAGE')]),
+    ('kinetic', 'kinetic-run', 'Kinetic / Run', [('paper', 'CHALK'), ('ink', 'CARBON'), ('accent', 'TERRACOTTA'), ('secondary', 'ASPHALT'), ('highlight', 'SAND')]),
+    ('studio', 'studio-ad', 'Studio / Ad', [('paper', 'LINEN'), ('ink', 'ESPRESSO'), ('accent', 'TERRACOTTA'), ('secondary', 'COBALT'), ('highlight', 'CLAY')]),
+    ('swiss', 'swiss-system', 'Swiss / System', [('paper', 'MIST'), ('ink', 'JET'), ('accent', 'COBALT'), ('secondary', 'SKY'), ('highlight', 'GRAPHITE')]),
+    ('atelier', 'atelier-plum', 'Atelier / Plum', [('ink', 'PLUM'), ('accent', 'GOLD'), ('paper', 'IVORY'), ('secondary', 'BURGUNDY'), ('highlight', 'VELVET')]),
+    ('riso', 'riso-lilac', 'Riso / Lilac', [('paper', 'LILAC'), ('ink', 'VIOLET'), ('accent', 'CORAL'), ('secondary', 'LAVENDER'), ('highlight', 'ORCHID')]),
+    ('quiet', 'quiet-luxe', 'Quiet / Luxe', [('paper', 'LIMESTONE'), ('ink', 'ESPRESSO'), ('accent', 'BRONZE'), ('secondary', 'TAUPE'), ('highlight', 'TRAVERTINE')]),
+    ('organic', 'organic-form', 'Organic / Form', [('paper', 'OAT'), ('ink', 'MOSS'), ('accent', 'OLIVE'), ('secondary', 'CLAY'), ('highlight', 'SAGE')]),
+    ('y2k', 'y2k-pop', 'Y2K / Digital Pop', [('ink', 'INDIGO'), ('accent', 'CYAN'), ('paper', 'ICE'), ('secondary', 'MAGENTA'), ('highlight', 'COBALT')]),
+    ('bauhaus', 'bauhaus-mod', 'Bauhaus / Mod', [('accent', 'OCHRE'), ('ink', 'CARBON'), ('paper', 'CREAM'), ('secondary', 'VERMILION'), ('highlight', 'COBALT')]),
 ]
 FAMILIES = [f[0] for f in FAMILY_DEFS]
 FAMILY_NAMES = {f[0]: f[2] for f in FAMILY_DEFS}
 
 
+def _hex_lum(hex_value):
+    rgb = [int(hex_value[i:i + 2], 16) / 255.0 for i in (1, 3, 5)]
+    lin = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb]
+    return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+
+
+def _contrast(a, b):
+    la, lb = _hex_lum(a), _hex_lum(b)
+    return (max(la, lb) + 0.05) / (min(la, lb) + 0.05)
+
+
 def study_data():
     result = {}
-    for key, family, _, order, dark_swatches in FAMILY_DEFS:
+    for key, family, _, order in FAMILY_DEFS:
         palette = json.loads((ROOT / 'examples/profiles' / family / 'brand.json').read_text())['visual']['palette']
-        colors = {'ink': palette['text'], 'paper': palette['background'], 'accent': palette['primary']}
-        if not all(re.fullmatch(r'#[0-9a-fA-F]{6}', value) for value in colors.values()):
+        tokens = {
+            'ink': palette['text'],
+            'paper': palette['background'],
+            'accent': palette['primary'],
+            'secondary': palette['secondary'],
+            'highlight': palette['accent'],
+        }
+        if not all(re.fullmatch(r'#[0-9a-fA-F]{6}', value) for value in tokens.values()):
             raise ValueError('Invalid pilot color: ' + family)
-        colors = {name: value.upper() for name, value in colors.items()}
+        tokens = {name: value.upper() for name, value in tokens.items()}
+        colors = {'ink': tokens['ink'], 'paper': tokens['paper'], 'accent': tokens['accent']}
         result[key] = {
             'family': family,
             'colors': colors,
-            'swatches': [{'token': token, 'label': label, 'hex': colors[token],
-                          'text': colors['paper'] if token in dark_swatches else colors['ink']}
+            'swatches': [{'token': token, 'label': label, 'hex': tokens[token],
+                          'text': colors['paper'] if _contrast(tokens[token], colors['paper']) > _contrast(tokens[token], colors['ink']) else colors['ink']}
                          for token, label in order],
         }
     return result
@@ -82,7 +104,7 @@ def archive_data():
     works = manifest['works']
     wanted = [f'{family}-{i:02d}' for family in FAMILIES for i in range(1, 6)]
     if [w.get('id') for w in works] != wanted:
-        raise ValueError('Archive must contain forty ordered, unique artwork IDs')
+        raise ValueError('Archive must contain sixty ordered, unique artwork IDs')
     if manifest.get('approval') is not False or manifest.get('writes_to_brand_vault') is not False:
         raise ValueError('Landing studies are never brand approval or vault writes')
     for w in works:
@@ -210,7 +232,7 @@ def localized_register(works, family, catalog):
             continue
         label = html.escape(translate(catalog, 'archive.enlarge', code=w['code'], title=w['title']), quote=True)
         prints.append('<li><button type="button" class="study-print" data-zoom="' + w['id'] + '" aria-label="' + label + '"><img data-photo="' + w['id'] + '" width="1080" height="1440" loading="lazy" alt=""><span>' + html.escape(w['code']) + '</span></button></li>')
-    name = 'Bold / Neon' if family == 'bold' else 'Warm / Editorial'
+    name = FAMILY_NAMES[family]
     label = html.escape(translate(catalog, 'archive.register.aria', name=name), quote=True)
     return '<div class="study-register"><p class="study-register-label"><span data-i18n-html="archive.register">' + translate(catalog, 'archive.register') + '</span><span data-i18n-html="archive.register.hint">' + translate(catalog, 'archive.register.hint') + '</span></p><ol class="study-print-list" aria-label="' + label + '">' + ''.join(prints) + '</ol></div>'
 
@@ -348,6 +370,8 @@ def render_page(locale='id-ID', mode='portable'):
         '__EMERALD_REGISTER__': localized_register(works, 'emerald', catalog), '__KINETIC_REGISTER__': localized_register(works, 'kinetic', catalog),
         '__STUDIO_REGISTER__': localized_register(works, 'studio', catalog), '__SWISS_REGISTER__': localized_register(works, 'swiss', catalog),
         '__ATELIER_REGISTER__': localized_register(works, 'atelier', catalog), '__RISO_REGISTER__': localized_register(works, 'riso', catalog),
+        '__QUIET_REGISTER__': localized_register(works, 'quiet', catalog), '__ORGANIC_REGISTER__': localized_register(works, 'organic', catalog),
+        '__Y2K_REGISTER__': localized_register(works, 'y2k', catalog), '__BAUHAUS_REGISTER__': localized_register(works, 'bauhaus', catalog),
         '__FONTS__': font_css(mode, config), '__STUDY_TOKENS__': tokens,
         '__CSS__': (SITE / 'site.css').read_text(), '__DESK_CSS__': (SITE / 'desk.css').read_text(),
         '__ARCHIVE_CSS__': (SITE / 'archive.css').read_text(), '__PUBLICATION_CSS__': (SITE / 'publication.css').read_text(), '__FORM__': (SITE / 'brand-form.html').read_text(),
@@ -358,6 +382,8 @@ def render_page(locale='id-ID', mode='portable'):
         '__EMERALD_SWATCHES__': swatches(studies['emerald']), '__KINETIC_SWATCHES__': swatches(studies['kinetic']),
         '__STUDIO_SWATCHES__': swatches(studies['studio']), '__SWISS_SWATCHES__': swatches(studies['swiss']),
         '__ATELIER_SWATCHES__': swatches(studies['atelier']), '__RISO_SWATCHES__': swatches(studies['riso']),
+        '__QUIET_SWATCHES__': swatches(studies['quiet']), '__ORGANIC_SWATCHES__': swatches(studies['organic']),
+        '__Y2K_SWATCHES__': swatches(studies['y2k']), '__BAUHAUS_SWATCHES__': swatches(studies['bauhaus']),
         '__BRAND__': safe_json(json.loads((ROOT / 'examples/profiles/bold-neon/brand.json').read_text())),
         '__COPY_DATA__': safe_json(payload),
     }
@@ -377,7 +403,7 @@ def main():
     page = render_page()
     out = ROOT / 'MULAI-DI-SINI.html'
     out.write_text(page)
-    print(str(out.relative_to(ROOT)) + ' / ' + format(out.stat().st_size, ',') + ' bytes / en-US + id-ID / 40 artworks / 26 questions / zero remote runtime assets')
+    print(str(out.relative_to(ROOT)) + ' / ' + format(out.stat().st_size, ',') + ' bytes / en-US + id-ID / 60 artworks / 26 questions / zero remote runtime assets')
 
 
 if __name__ == '__main__':

@@ -682,5 +682,365 @@
     "photo_sha256": "d0e2b692e442e42e27d9acc1c821e832ce9b0b592625a5cd568de24f75fb430f",
     "new_photo": true,
     "approved": false
+  },
+  {
+    "id": "quiet-01",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "d928b58366c1ab2f1a2eca643039cefd869cd2967f81d3ad5768e4f7cbf663d0",
+    "included_photo": "examples/landing-studies/photos/quiet-01.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "6602e5a87c9004ae8b3aea990bc11fa4332ad74ceeba1d9a440a260380ab4c52",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "quiet-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "00ff5c2b3bddfedafc23cb5e6fc4f58162d8ce61b34e6e5b47ad197f9c8882d4",
+    "included_photo": "examples/landing-studies/photos/quiet-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "b2a604f7cb423307bedae5c3c80d0e03c70bb621e858106f513a97a7bb389d15",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "quiet-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "f90258830d24750a3f5488360d88f0a66fdcc38e303ebdfe71f4a3c9a9eda809",
+    "included_photo": "examples/landing-studies/photos/quiet-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "c47ee0c5f295d136b0cc363451788a561c048fca86ebf88fd8eafbb16c851b71",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "quiet-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "729238a4f0a2316db7b85011b32d2058d5fe0b8f7f593693cd064da634e4e0cd",
+    "included_photo": "examples/landing-studies/photos/quiet-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "6d03a14b8999da9dce917c43c49bb090c76b9e5f0a5a6d89bb5d16dd350e3ccf",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "quiet-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "6364f2028b6a8ec592281ed60acc1907ddc4dde8c6f0178d7cdad1c3919e335a",
+    "included_photo": "examples/landing-studies/photos/quiet-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "1ffcfe5f4fc171b3890fa4456a0f0d916a04220cb7ca89ca9560687c411d628b",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "organic-01",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "2c4c10e857b9b4a69b5d94de44de5ae81d41f70fd72547938acab7d459c0b01d",
+    "included_photo": "examples/landing-studies/photos/organic-01.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "cbdddeb0962434013cc74692b98fdcd9a8e42addfa79d5308e92f408692a4d63",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "organic-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "54f7f3b511f71a892f69ff496ce0f944449981b87d9a7d3bdd3a0753117d8794",
+    "included_photo": "examples/landing-studies/photos/organic-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "6ffc12f03991bf01ee3e2df7be9057ef3e0575f01f88c895cdffb8bc22b6a982",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "organic-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "c969ec033bbf45ff976545f19d1f8b7429b19554e3d1d86d68a000bf2274a10a",
+    "included_photo": "examples/landing-studies/photos/organic-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "944746dd189a860c4217fa483801f78a4d3f352b0ce6d2db15418fbdab262aa1",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "organic-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "2805dbff5f24483e19c61b2ada0fbf5312f4513dff6bfcb6c80e0041dd714d5c",
+    "included_photo": "examples/landing-studies/photos/organic-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "0417754b4fbf0e46c705e03cc55faae7a5228dc3ef9e9988372ea0a27ebf2044",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "organic-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "e64e8ec8f87dbf55323eb86430a79ce3fb9887efd867d6b1e6bae4fca99ebfc5",
+    "included_photo": "examples/landing-studies/photos/organic-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "5f13720403c6620fac79d486f11ee81777006eb78b95494d96cb0699009e29ca",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "y2k-01",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "81774013c53fbbd33fa7f9463ce14961f7ef34ac82f9b22c916a8933eec97f28",
+    "included_photo": "examples/landing-studies/photos/y2k-01.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "2502d5d0fad46d87661fbef9aa95555b4944d4804458b069497241dd9837240e",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "y2k-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "400ab2516cd01d9313825858f0f3f0aa27cdd3a26a7fb2407c339d4d58099d32",
+    "included_photo": "examples/landing-studies/photos/y2k-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "99ab55cf3712254a4fc1c28469e8f6e603eae1c6f2e40f191243a8c32e5ca267",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "y2k-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "24cd25048c3fef75af5e3cd8abeee29f0f8640755c70a30dc8a5a13af3334b1a",
+    "included_photo": "examples/landing-studies/photos/y2k-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "4c73e34d07bd9c86c5ef991486ba6c35b3c160ce7d905945a02c5e565699a854",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "y2k-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "30cacdfaba23a8b705d7c6a69451743ca66164ec9d7ae27e0dfb0800454e4a6a",
+    "included_photo": "examples/landing-studies/photos/y2k-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "b32a2ce5d65614cf4d54df815e9f6174c463cebf068ea6c53b3a7fb0933e18f6",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "y2k-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "0cc34091de8cd1985261fee5cc6cb6d20fd2ef7b68fdabe3bb0e3db82e4dc6d0",
+    "included_photo": "examples/landing-studies/photos/y2k-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "a16304a641d29a27716bb73682e06ba61b2a840d80090bacbf00a719dc64e424",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "bauhaus-01",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "d336a0133aacd1ea5c2e84775067baa10f2a045f5ce045cde1bc4fdbe2c508ff",
+    "included_photo": "examples/landing-studies/photos/bauhaus-01.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "117bb91ac68f6f3b300267b3a2843f25b766dbfa8d4c79ef6f890994a1c9a0a5",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "bauhaus-02",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "e9b8340b7634709ad5909bcaa20f0885bfcbfc4a63e468c0b7bc09eb59f0641f",
+    "included_photo": "examples/landing-studies/photos/bauhaus-02.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "664c1bf48271da5904d0a1a6a8032adf49466986ee90094b7366b4b29d2554d9",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "bauhaus-03",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "e8af5e2f1a24d9607c256fa958cf3e2848fb8ed5c1b8e216409e8b28005028d2",
+    "included_photo": "examples/landing-studies/photos/bauhaus-03.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "e4dd076e8ab1e453f3455bb3df17791b7ef99f1f30c6c824e2dbaac76ae78082",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "bauhaus-04",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "ffc1f11fd9ca02ea833e2893f254fd5e591c1a850776be58c45820e2e0fdb137",
+    "included_photo": "examples/landing-studies/photos/bauhaus-04.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "035c43db5cdd8f5fb0b1912445010498fb5ef2abc8cf0e06ed94949ec456fee9",
+    "new_photo": true,
+    "approved": false
+  },
+  {
+    "id": "bauhaus-05",
+    "generation_tool": "native image generation",
+    "reference_use": "photographic mood from design direction only; no external artwork or copied identities",
+    "native_dimensions": [
+      1024,
+      1024
+    ],
+    "native_png_sha256": "6188ddb540eb37bd5156b583aedea99182f89c2b8f6e7b96149e9861cc320af5",
+    "included_photo": "examples/landing-studies/photos/bauhaus-05.jpg",
+    "included_dimensions": [
+      1024,
+      1024
+    ],
+    "photo_sha256": "b5075d21cbf2fa5bb68bdcfedd627ccbf83abccc841f304cbf0527b92be8907f",
+    "new_photo": true,
+    "approved": false
   }
 ]

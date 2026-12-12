@@ -219,6 +219,10 @@
                 "swiss-system",
                 "atelier-plum",
                 "riso-lilac",
+                "quiet-luxe",
+                "organic-form",
+                "y2k-pop",
+                "bauhaus-mod",
                 "custom"
               ]
             },
@@ -238,6 +242,10 @@
                 "grid",
                 "hairline",
                 "halftone",
+                "bracket",
+                "organic",
+                "chrome",
+                "bauhaus",
                 "none"
               ]
             },
@@ -272,15 +280,15 @@
           "properties": {
             "display": {
               "type": "string",
-              "pattern": "^(bundled:(condensed|sans|serif|impact|ui|slab|script|brush|marker|tight|swiss|mono|didone|syne)|asset:asset-[a-f0-9]{12})$"
+              "pattern": "^(bundled:(condensed|sans|serif|impact|ui|slab|script|brush|marker|tight|swiss|mono|didone|syne|cormorant|fraunces|chakra|bricolage)|asset:asset-[a-f0-9]{12})$"
             },
             "body": {
               "type": "string",
-              "pattern": "^(bundled:(condensed|sans|serif|impact|ui|slab|script|brush|marker|tight|swiss|mono|didone|syne)|asset:asset-[a-f0-9]{12})$"
+              "pattern": "^(bundled:(condensed|sans|serif|impact|ui|slab|script|brush|marker|tight|swiss|mono|didone|syne|cormorant|fraunces|chakra|bricolage)|asset:asset-[a-f0-9]{12})$"
             },
             "serif": {
               "type": "string",
-              "pattern": "^(bundled:(condensed|sans|serif|impact|ui|slab|script|brush|marker|tight|swiss|mono|didone|syne)|asset:asset-[a-f0-9]{12})$"
+              "pattern": "^(bundled:(condensed|sans|serif|impact|ui|slab|script|brush|marker|tight|swiss|mono|didone|syne|cormorant|fraunces|chakra|bricolage)|asset:asset-[a-f0-9]{12})$"
             },
             "license_confirmed": {
               "type": "boolean"

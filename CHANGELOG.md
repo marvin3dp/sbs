@@ -1,5 +1,19 @@
 # Changelog
 
+## Landing 2.8.0 / twelve visual families — 2026-12-09
+
+- Added the 12th visual family **Bauhaus / Mod** (`bauhaus-mod`: `#FBF6EA` / `#161412` / `#F2B705`, secondary `#D63B27`) to balance the 4×3 hero selector grid and 6+6 gallery wall (**60 concept studies**, 5 per family).
+- Bundled static OFL display font `BricolageGrotesque-ExtraBold.ttf` (`bundled:bricolage`) with full OFL notice (`bricolagegrotesque-OFL.txt`, 18 bundled OFL fonts total) and added `editorial-bauhaus-mod` composition plus `bauhaus` circle signature across `render.py`, `editorial.py`, schemas, style profiles, and example bundles.
+- Generated 5 new `1024×1024` RGB photos (`bauhaus-01..05.jpg`, 58 provenance entries total), composed 5 new `1080×1440` posters, updated `build_public_assets.py` (133 derived files + 12-row `study-index.jpg`), `MULAI-DI-SINI.html` (60 artworks), `_site/` (195 files), and bilingual EN/ID locale catalogs (`587` keys each).
+- Fixed the hero Style Pack I (`quiet` / `Quiet / Luxe`) active selector contrast in `archive.css` (`--quiet-ink` background with `--quiet-paper` text and `--quiet-accent` bottom rule) and the fallback hero/dialog counts.
+
+## Landing 2.7.0 / eleven visual families — 2026-12-09
+
+- Expanded visual families from 8 to **11** (**55 concept studies**, 5 per family) by adding **Quiet / Luxe** (`quiet-luxe`: `#F4F1EA` / `#1D1B18` / `#B59461`), **Organic / Form** (`organic-form`: `#F4EFE4` / `#232B1E` / `#5B7048`), and **Y2K / Digital Pop** (`y2k-pop`: `#EEF4FF` / `#0B0F2E` / `#00D4FF`).
+- Bundled OFL display fonts `CormorantGaramond-SemiBold.ttf` (`bundled:cormorant`), `Fraunces-Bold.ttf` (`bundled:fraunces`), and `ChakraPetch-Bold.ttf` (`bundled:chakra`) with full OFL notices (17 bundled OFL fonts total) and added `editorial-quiet-luxe`, `editorial-organic-form`, and `editorial-y2k-pop` compositions plus `bracket`, `organic`, and `chrome` signatures across `render.py`, `editorial.py`, schemas, style profiles, and example bundles.
+- Generated 15 new `1024×1024` RGB photos (`quiet-01..05.jpg`, `organic-01..05.jpg`, `y2k-01..05.jpg`, 53 provenance entries total), composed 15 new `1080×1440` posters, updated `build_public_assets.py` (123 derived files + 11-row `study-index.jpg`), `MULAI-DI-SINI.html` (55 artworks), `_site/` (170 files), `.deck-files` selector grid, and bilingual EN/ID locale catalogs (`574` keys each).
+- Verified with all Python `unittest` cases, `examples/demo_run.py`, and all three Playwright Chromium harnesses (`test_guide.cjs`, `test_archive.cjs`, `test_publication.cjs`).
+
 ## Landing 2.6.0 / eight visual families — 2026-12-09
 
 - Expanded visual families from 6 to **8** (**40 concept studies**, 5 per family) by adding **Atelier / Plum** (`atelier-plum`: `#3A1026` / `#D9B26F` / `#FBF6EE`) and **Riso / Lilac** (`riso-lilac`: `#E5DBF7` / `#24163D` / `#FF407D`).

@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "organic-05",
+  "title": "Woven stillness.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#F4EFE4",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/organic-05.jpg",
+  "photo_sha256": "5f13720403c6620fac79d486f11ee81777006eb78b95494d96cb0699009e29ca",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        940
+      ],
+      "source_crop": [
+        0.0,
+        66.3704,
+        1024.0,
+        891.2593
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "reka // textiles",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        64,
+        54,
+        132.0,
+        15.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 45,
+      "sampled_contrast_p05": 8.12
+    },
+    {
+      "text": "05 / FIBER",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 21,
+      "box": [
+        920.5,
+        54,
+        95.5,
+        15.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 18,
+      "sampled_contrast_p05": 2.452
+    },
+    {
+      "text": "Woven",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 136,
+      "box": [
+        78,
+        892,
+        438.0,
+        97.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 1460,
+      "sampled_contrast_p05": 12.755
+    },
+    {
+      "text": "Stillness.",
+      "role": "headline",
+      "font": "Fraunces-Bold.ttf",
+      "font_size": 136,
+      "box": [
+        78,
+        1032,
+        577.0,
+        104.5
+      ],
+      "fill": "#B7C99E",
+      "contrast_samples": 1983,
+      "sampled_contrast_p05": 8.262
+    },
+    {
+      "text": "Undyed hemp & woven raffia.",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 48,
+      "box": [
+        78,
+        1214,
+        504.0,
+        46.5
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 300,
+      "sampled_contrast_p05": 12.755
+    },
+    {
+      "text": "SLOW CRAFT ARCHIVE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        78,
+        1334,
+        179.5,
+        13.0
+      ],
+      "fill": "#F4EFE4",
+      "contrast_samples": 48,
+      "sampled_contrast_p05": 12.755
+    },
+    {
+      "text": "OF-05 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        887.5,
+        1334,
+        114.5,
+        13.0
+      ],
+      "fill": "#B7C99E",
+      "contrast_samples": 30,
+      "sampled_contrast_p05": 8.262
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

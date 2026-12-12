@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "quiet-03",
+  "title": "Taste in silence.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#1D1B18",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/quiet-03.jpg",
+  "photo_sha256": "c47ee0c5f295d136b0cc363451788a561c048fca86ebf88fd8eafbb16c851b71",
+  "photos": [
+    {
+      "box": [
+        64,
+        434,
+        952,
+        836
+      ],
+      "source_crop": [
+        0.0,
+        68.6252,
+        1024.0,
+        899.2269
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // TABLE",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        56,
+        157.522,
+        13.5
+      ],
+      "fill": "#F4F1EA",
+      "contrast_samples": 32,
+      "sampled_contrast_p05": 14.906
+    },
+    {
+      "text": "MORNING LIGHT",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 19,
+      "box": [
+        850.205,
+        56,
+        165.795,
+        13.5
+      ],
+      "fill": "#B59461",
+      "contrast_samples": 46,
+      "sampled_contrast_p05": 5.838
+    },
+    {
+      "text": "TASTE IN",
+      "role": "headline",
+      "font": "CormorantGaramond-SemiBold.ttf",
+      "font_size": 128,
+      "box": [
+        64,
+        134,
+        548.0,
+        86.0
+      ],
+      "fill": "#F4F1EA",
+      "contrast_samples": 868,
+      "sampled_contrast_p05": 14.741
+    },
+    {
+      "text": "SILENCE.",
+      "role": "headline",
+      "font": "CormorantGaramond-SemiBold.ttf",
+      "font_size": 128,
+      "box": [
+        64,
+        260,
+        525.0,
+        84.0
+      ],
+      "fill": "#B59461",
+      "contrast_samples": 805,
+      "sampled_contrast_p05": 5.838
+    },
+    {
+      "text": "MATTE STONEWARE & BELGIAN LINEN",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1350,
+        349.434,
+        13.0
+      ],
+      "fill": "#F4F1EA",
+      "contrast_samples": 76,
+      "sampled_contrast_p05": 14.741
+    },
+    {
+      "text": "QL-03 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        901.5,
+        1350,
+        114.5,
+        15.0
+      ],
+      "fill": "#F4F1EA",
+      "contrast_samples": 28,
+      "sampled_contrast_p05": 14.906
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

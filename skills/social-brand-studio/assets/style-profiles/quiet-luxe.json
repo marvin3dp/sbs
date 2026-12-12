@@ -1,0 +1,47 @@
+{
+  "id": "quiet-luxe",
+  "title": "Quiet / Luxe",
+  "reference": "ninth visual grammar (restrained architectural limestone, Cormorant serif & burnished bronze discipline)",
+  "family": "quiet-luxe",
+  "reference_palette_not_brand_default": {
+    "limestone": "#F4F1EA",
+    "espresso": "#1D1B18",
+    "bronze": "#B59461",
+    "taupe": "#5C544B"
+  },
+  "typography": {
+    "display": "bundled:cormorant",
+    "body": "bundled:ui",
+    "serif": "bundled:serif",
+    "case": "refined old-style Cormorant Garamond headlines paired with crisp architectural micro-tracking",
+    "cap_height_leading_ratio": [
+      1.04,
+      1.16
+    ],
+    "headline_coverage": "unhurried editorial stillness anchored by generous limestone negative space"
+  },
+  "photo": [
+    "travertine plinths, boucle wool, and camel cashmere drapery",
+    "matte stoneware carafes, Belgian linen, and smoked oak surfaces",
+    "brushed titanium horology and frosted amber glass objects",
+    "soft directional afternoon sunlight with long calm shadows"
+  ],
+  "signature": [
+    "whisper-thin bronze corner crop brackets and hairline rules",
+    "balanced gallery frames inside limestone paper margins",
+    "minimal uppercase micro-headers without loud badges"
+  ],
+  "layout_grammar": [
+    "limestone gallery paper with inset travertine photograph and Cormorant headline below",
+    "tailored cashmere still-life anchored by vertical bronze rule and quiet italic caption",
+    "smoked oak hospitality frame beneath unhurried serif header",
+    "deep basalt horology study with clean bottom typography band"
+  ],
+  "avoid": [
+    "neon highlights, stickers, or thick brutalist borders",
+    "heavy drop shadows or loud comic brush markers",
+    "crowded multi-badge tags",
+    "saturated RGB gradients"
+  ],
+  "pilot_layout": "editorial-quiet-luxe"
+}

@@ -1,0 +1,129 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "bauhaus-05",
+  "title": "Open space.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#F2B705",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/bauhaus-05.jpg",
+  "photo_sha256": "b5075d21cbf2fa5bb68bdcfedd627ccbf83abccc841f304cbf0527b92be8907f",
+  "photos": [
+    {
+      "box": [
+        64,
+        64,
+        952,
+        738
+      ],
+      "source_crop": [
+        0.0,
+        119.6961,
+        1024.0,
+        793.8151
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // PORTAL",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        846,
+        165.05,
+        14.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 22,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "BM-05 / 2026",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        882.869,
+        846,
+        133.131,
+        14.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 29,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "OPEN",
+      "role": "headline",
+      "font": "BricolageGrotesque-ExtraBold.ttf",
+      "font_size": 152,
+      "box": [
+        64,
+        916,
+        363.437,
+        104.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 1836,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "SPACE.",
+      "role": "headline",
+      "font": "BricolageGrotesque-ExtraBold.ttf",
+      "font_size": 152,
+      "box": [
+        64,
+        1066,
+        470.856,
+        104.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 2167,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "MODERNIST COURTYARD",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 22,
+      "box": [
+        88,
+        1249,
+        263.94,
+        16.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 77,
+      "sampled_contrast_p05": 17.037
+    },
+    {
+      "text": "GEOMETRY IN STILLNESS",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        784.872,
+        1344,
+        231.128,
+        13.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 61,
+      "sampled_contrast_p05": 10.107
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

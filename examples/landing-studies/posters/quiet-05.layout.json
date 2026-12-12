@@ -1,0 +1,204 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "quiet-05",
+  "title": "Pure essence.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#F4F1EA",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/quiet-05.jpg",
+  "photo_sha256": "1ffcfe5f4fc171b3890fa4456a0f0d916a04220cb7ca89ca9560687c411d628b",
+  "photos": [
+    {
+      "box": [
+        328,
+        138,
+        688,
+        760
+      ],
+      "source_crop": [
+        48.5053,
+        0.0,
+        926.9895,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // BOTANIC",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        56,
+        176.318,
+        13.5
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 37,
+      "sampled_contrast_p05": 14.829
+    },
+    {
+      "text": "05 / ESSENCE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 19,
+      "box": [
+        874.178,
+        56,
+        141.822,
+        13.5
+      ],
+      "fill": "#5C544B",
+      "contrast_samples": 16,
+      "sampled_contrast_p05": 6.416
+    },
+    {
+      "text": "AMBER",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        146,
+        64.177,
+        13.0
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 20,
+      "sampled_contrast_p05": 14.963
+    },
+    {
+      "text": "GLASS",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        182,
+        60.403,
+        13.0
+      ],
+      "fill": "#5C544B",
+      "contrast_samples": 20,
+      "sampled_contrast_p05": 6.474
+    },
+    {
+      "text": "TRAVERTINE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        218,
+        118.973,
+        13.0
+      ],
+      "fill": "#5C544B",
+      "contrast_samples": 31,
+      "sampled_contrast_p05": 6.416
+    },
+    {
+      "text": "QUIET",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        720,
+        56.226,
+        15.0
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 12,
+      "sampled_contrast_p05": 14.829
+    },
+    {
+      "text": "BOTANICAL",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        756,
+        109.632,
+        13.0
+      ],
+      "fill": "#5C544B",
+      "contrast_samples": 23,
+      "sampled_contrast_p05": 6.416
+    },
+    {
+      "text": "PURE ESSENCE.",
+      "role": "headline",
+      "font": "CormorantGaramond-SemiBold.ttf",
+      "font_size": 118,
+      "box": [
+        64,
+        962,
+        825.5,
+        77.5
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 1234,
+      "sampled_contrast_p05": 14.829
+    },
+    {
+      "text": "Warm light on unlabelled glass.",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 48,
+      "box": [
+        64,
+        1122,
+        538.5,
+        46.5
+      ],
+      "fill": "#5C544B",
+      "contrast_samples": 364,
+      "sampled_contrast_p05": 6.416
+    },
+    {
+      "text": "LIMESTONE MONOGRAPH",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        64,
+        1350,
+        226.248,
+        13.0
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 45,
+      "sampled_contrast_p05": 14.963
+    },
+    {
+      "text": "QL-05 / STUDY",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        901.5,
+        1350,
+        114.5,
+        15.0
+      ],
+      "fill": "#1D1B18",
+      "contrast_samples": 30,
+      "sampled_contrast_p05": 14.829
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

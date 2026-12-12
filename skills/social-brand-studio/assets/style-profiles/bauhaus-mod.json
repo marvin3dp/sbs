@@ -1,0 +1,48 @@
+{
+  "id": "bauhaus-mod",
+  "title": "Bauhaus / Mod",
+  "reference": "twelfth visual grammar (modernist geometric color-blocking & constructivist print)",
+  "family": "bauhaus-mod",
+  "reference_palette_not_brand_default": {
+    "paper": "#FBF6EA",
+    "ink": "#161412",
+    "ochre": "#F2B705",
+    "vermilion": "#D63B27"
+  },
+  "typography": {
+    "display": "bundled:bricolage",
+    "body": "bundled:ui",
+    "serif": "bundled:serif",
+    "case": "bold geometric Bricolage Grotesque display anchored by clean modernist rules and italic subhead",
+    "cap_height_leading_ratio": [
+      0.96,
+      1.06
+    ],
+    "headline_coverage": "strong horizontal or asymmetrical geometric blocks against bone paper and ochre planes"
+  },
+  "photo": [
+    "tubular steel furniture, geometric wood spheres/cylinders, and sunlit plaster curves",
+    "crisp architectural morning shadows and sculptural modernism",
+    "analog hi-fi turntables and clean mid-century studio objects",
+    "warm ochre, bone limestone, and matte charcoal daylight balance"
+  ],
+  "signature": [
+    "solid geometric circle badge",
+    "bold Bauhaus color-block rule dividers",
+    "primary ochre, vermilion, and charcoal spatial geometry"
+  ],
+  "layout_grammar": [
+    "ochre geometric top header + architectural chair study + bone footer",
+    "bold black ink frame + 45-degree shadow geometric still life",
+    "vertical spiral stair split with stacked ochre display column",
+    "mid-century vinyl turntable card with bold Bauhaus disc mark",
+    "charcoal courtyard portal with geometric ochre/bone diptych"
+  ],
+  "avoid": [
+    "neon cyber gradients or pixelated glitch effects",
+    "handwritten brush doodles or soft botanical curves",
+    "ornate vintage flourishes",
+    "low-contrast pastel washes"
+  ],
+  "pilot_layout": "editorial-bauhaus-mod"
+}

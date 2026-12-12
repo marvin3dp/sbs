@@ -11,9 +11,13 @@
   'studio-ad':{sig:'pill',name:'Studio / Ad'},
   'swiss-system':{sig:'grid',name:'Swiss / System'},
   'atelier-plum':{sig:'hairline',name:'Atelier / Plum'},
-  'riso-lilac':{sig:'halftone',name:'Riso / Lilac'}
+  'riso-lilac':{sig:'halftone',name:'Riso / Lilac'},
+  'quiet-luxe':{sig:'bracket',name:'Quiet / Luxe'},
+  'organic-form':{sig:'organic',name:'Organic / Form'},
+  'y2k-pop':{sig:'chrome',name:'Y2K / Digital Pop'},
+  'bauhaus-mod':{sig:'bauhaus',name:'Bauhaus / Mod'}
  };
- const familyToRoute={bold:'editorial-bold',warm:'warm-editorial',emerald:'urban-emerald',kinetic:'kinetic-run',studio:'studio-ad',swiss:'swiss-system',atelier:'atelier-plum',riso:'riso-lilac'};
+ const familyToRoute={bold:'editorial-bold',warm:'warm-editorial',emerald:'urban-emerald',kinetic:'kinetic-run',studio:'studio-ad',swiss:'swiss-system',atelier:'atelier-plum',riso:'riso-lilac',quiet:'quiet-luxe',organic:'organic-form',y2k:'y2k-pop',bauhaus:'bauhaus-mod'};
  function useRoute(route){
   const meta=routeMeta[route]||routeMeta['editorial-bold'];
   document.getElementById('f-route').value=route;

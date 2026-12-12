@@ -47,7 +47,7 @@
       ],
       "fill": "#24163D",
       "contrast_samples": 85,
-      "sampled_contrast_p05": 12.068
+      "sampled_contrast_p05": 11.988
     },
     {
       "text": "44.1 KHZ / MONO",
@@ -62,7 +62,7 @@
       ],
       "fill": "#24163D",
       "contrast_samples": 85,
-      "sampled_contrast_p05": 12.103
+      "sampled_contrast_p05": 12.068
     },
     {
       "text": "OPEN",
@@ -137,7 +137,7 @@
       ],
       "fill": "#24163D",
       "contrast_samples": 25,
-      "sampled_contrast_p05": 11.988
+      "sampled_contrast_p05": 12.094
     }
   ],
   "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."

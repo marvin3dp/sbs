@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "bauhaus-03",
+  "title": "Solar curve.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#FBF6EA",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/bauhaus-03.jpg",
+  "photo_sha256": "e4dd076e8ab1e453f3455bb3df17791b7ef99f1f30c6c824e2dbaac76ae78082",
+  "photos": [
+    {
+      "box": [
+        490,
+        0,
+        590,
+        1440
+      ],
+      "source_crop": [
+        278.0444,
+        0.0,
+        419.5556,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA // MOD",
+      "role": "brand",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 20,
+      "box": [
+        48,
+        56,
+        127.937,
+        14.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 19,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "SOLAR",
+      "role": "headline",
+      "font": "BricolageGrotesque-ExtraBold.ttf",
+      "font_size": 108,
+      "box": [
+        48,
+        360,
+        308.962,
+        74.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 1033,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "CURVE.",
+      "role": "headline",
+      "font": "BricolageGrotesque-ExtraBold.ttf",
+      "font_size": 108,
+      "box": [
+        48,
+        474,
+        339.167,
+        74.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 1071,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "Ascent in warm",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 42,
+      "box": [
+        48,
+        634,
+        238.5,
+        31.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 117,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "ochre concrete.",
+      "role": "support",
+      "font": "InstrumentSerif-Italic.ttf",
+      "font_size": 42,
+      "box": [
+        48,
+        682,
+        221.5,
+        31.5
+      ],
+      "fill": "#161412",
+      "contrast_samples": 112,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "SPIRAL STAIR STUDY",
+      "role": "support",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 22,
+      "box": [
+        72,
+        1098,
+        225.706,
+        16.0
+      ],
+      "fill": "#F2B705",
+      "contrast_samples": 51,
+      "sampled_contrast_p05": 10.107
+    },
+    {
+      "text": "BM-03 / ARCHITECTURE",
+      "role": "metadata",
+      "font": "Barlow-Regular.ttf",
+      "font_size": 18,
+      "box": [
+        48,
+        1344,
+        210.918,
+        13.0
+      ],
+      "fill": "#161412",
+      "contrast_samples": 39,
+      "sampled_contrast_p05": 10.107
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

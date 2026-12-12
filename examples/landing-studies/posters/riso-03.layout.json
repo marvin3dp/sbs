@@ -47,7 +47,7 @@
       ],
       "fill": "#24163D",
       "contrast_samples": 67,
-      "sampled_contrast_p05": 11.988
+      "sampled_contrast_p05": 12.21
     },
     {
       "text": "FREQ. 03",
@@ -62,7 +62,7 @@
       ],
       "fill": "#24163D",
       "contrast_samples": 42,
-      "sampled_contrast_p05": 12.22
+      "sampled_contrast_p05": 12.103
     },
     {
       "text": "TACTILE",

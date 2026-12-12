@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "posts": [
+    {
+      "id": "p01",
+      "headline": "QUIET\nFORM.",
+      "emphasis_lines": [],
+      "subhead": "Stillness speaks.",
+      "cta": "ARCHITECTURAL STILLNESS",
+      "caption": "DEMO BRAND FIKTIF — style-calibration draft, not an approved client campaign.",
+      "alt_text": "Poster 3:4 bergaya Quiet Luxe dengan kursi boucle krem dan batu travertine, headline Cormorant QUIET FORM. dan siku tipis perunggu.",
+      "list_items": [],
+      "annotation": ""
+    },
+    {
+      "id": "p02",
+      "headline": "REKA",
+      "emphasis_lines": [],
+      "subhead": "Less noise.\nMore presence.",
+      "cta": "GIVE YOUR IDEAS A POINT OF VIEW.",
+      "caption": "DEMO BRAND FIKTIF. Type-led companion planned after the visual pilot is approved.",
+      "alt_text": "Poster tipografi REKA dalam palet Quiet Luxe.",
+      "list_items": []
+    }
+  ]
+}

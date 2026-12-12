@@ -23,7 +23,9 @@ BUNDLED = {'bundled:condensed': 'BarlowCondensed-Bold.ttf', 'bundled:sans': 'Bar
            'bundled:brush': 'Knewave-Regular.ttf', 'bundled:marker': 'CaveatBrush-Regular.ttf',
            'bundled:tight': 'InterTight-Bold.ttf', 'bundled:swiss': 'SpaceGrotesk-Bold.ttf',
            'bundled:mono': 'SpaceMono-Bold.ttf', 'bundled:didone': 'BodoniModa-Bold.ttf',
-           'bundled:syne': 'Syne-ExtraBold.ttf'}
+           'bundled:syne': 'Syne-ExtraBold.ttf', 'bundled:cormorant': 'CormorantGaramond-SemiBold.ttf',
+           'bundled:fraunces': 'Fraunces-Bold.ttf', 'bundled:chakra': 'ChakraPetch-Bold.ttf',
+           'bundled:bricolage': 'BricolageGrotesque-ExtraBold.ttf'}
 SRGB = ImageCms.ImageCmsProfile(ImageCms.createProfile('sRGB')).tobytes()
 
 
@@ -124,6 +126,29 @@ class Scene:
                     px, py = cx + col * 20, cy + row * 20
                     draw.ellipse((px - 5, py - 5, px + 5, py + 5), fill=color)
                     self.svg_ops.append(f'<circle cx="{px}" cy="{py}" r="5" fill="{color}"/>')
+        elif kind == 'bracket':
+            x1, y1, x2, y2, arm = round(self.w * .85), round(y - 22), round(self.w * .94), round(y + 22), 20
+            for pts in (((x1, y1 + arm), (x1, y1), (x1 + arm, y1)), ((x2 - arm, y2), (x2, y2), (x2, y2 - arm))):
+                draw.line(pts, fill=color, width=3)
+                self.svg_ops.append(f'<polyline points="{" ".join(f"{px},{py}" for px, py in pts)}" fill="none" stroke="{color}" stroke-width="3"/>')
+        elif kind == 'organic':
+            p = [(self.w * .78, y + 12), (self.w * .84, y - 24), (self.w * .90, y + 20), (self.w * .94, y - 8)]
+            pts = []
+            for i in range(61):
+                t = i / 60; q = 1 - t
+                pts.append((q**3*p[0][0]+3*q*q*t*p[1][0]+3*q*t*t*p[2][0]+t**3*p[3][0], q**3*p[0][1]+3*q*q*t*p[1][1]+3*q*t*t*p[2][1]+t**3*p[3][1]))
+            draw.line(pts, fill=color, width=7, joint='curve')
+            d = f'M {p[0][0]:.1f} {p[0][1]:.1f} C {p[1][0]:.1f} {p[1][1]:.1f}, {p[2][0]:.1f} {p[2][1]:.1f}, {p[3][0]:.1f} {p[3][1]:.1f}'
+            self.svg_ops.append(f'<path d="{d}" fill="none" stroke="{color}" stroke-width="7" stroke-linecap="round"/>')
+        elif kind == 'chrome':
+            cx, cy, r, ri = round(self.w * .89), round(y), 26, 7
+            poly = [(cx, cy - r), (cx + ri, cy - ri), (cx + r, cy), (cx + ri, cy + ri), (cx, cy + r), (cx - ri, cy + ri), (cx - r, cy), (cx - ri, cy - ri)]
+            draw.polygon(poly, fill=color)
+            self.svg_ops.append(f'<polygon points="{" ".join(f"{px},{py}" for px, py in poly)}" fill="{color}"/>')
+        elif kind == 'bauhaus':
+            cx, cy, r = round(self.w * .88), round(y), 22
+            draw.ellipse((cx - r, cy - r, cx + r, cy + r), fill=color)
+            self.svg_ops.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{color}"/>')
         self.operations.append({'op': 'signature', 'kind': kind, 'color': color, 'y': y})
 
     def font(self, token, size):

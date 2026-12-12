@@ -1,0 +1,114 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "y2k-03",
+  "title": "Mirror gloss.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#EEF4FF",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/y2k-03.jpg",
+  "photo_sha256": "4c73e34d07bd9c86c5ef991486ba6c35b3c160ce7d905945a02c5e565699a854",
+  "photos": [
+    {
+      "box": [
+        82,
+        474,
+        916,
+        680
+      ],
+      "source_crop": [
+        0.0,
+        145.1039,
+        1024.0,
+        760.1747
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA_POP.SYS",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        80,
+        74,
+        147.0,
+        18.5
+      ],
+      "fill": "#00D4FF",
+      "contrast_samples": 72,
+      "sampled_contrast_p05": 10.572
+    },
+    {
+      "text": "MIRROR",
+      "role": "headline",
+      "font": "ChakraPetch-Bold.ttf",
+      "font_size": 148,
+      "box": [
+        82,
+        152,
+        562.5,
+        104.0
+      ],
+      "fill": "#0B0F2E",
+      "contrast_samples": 2427,
+      "sampled_contrast_p05": 16.951
+    },
+    {
+      "text": "GLOSS.",
+      "role": "headline",
+      "font": "ChakraPetch-Bold.ttf",
+      "font_size": 148,
+      "box": [
+        82,
+        298,
+        506.0,
+        104.0
+      ],
+      "fill": "#0B0F2E",
+      "contrast_samples": 1996,
+      "sampled_contrast_p05": 16.951
+    },
+    {
+      "text": "HOLOGRAPHIC FOIL & NEON VISOR",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 21,
+      "box": [
+        108,
+        1222,
+        372.5,
+        16.0
+      ],
+      "fill": "#00D4FF",
+      "contrast_samples": 175,
+      "sampled_contrast_p05": 10.572
+    },
+    {
+      "text": "YK-03 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        829.0,
+        1222,
+        143.0,
+        17.5
+      ],
+      "fill": "#EEF4FF",
+      "contrast_samples": 25,
+      "sampled_contrast_p05": 16.951
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}

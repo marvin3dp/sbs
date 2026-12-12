@@ -1,0 +1,144 @@
+{
+  "schema": "sbs-landing-study-layout/1",
+  "id": "y2k-01",
+  "title": "Cyber pop 01.",
+  "canvas": [
+    1080,
+    1440
+  ],
+  "scale_for_raster": 2,
+  "background": "#0B0F2E",
+  "status": "UNAPPROVED_LANDING_STUDY",
+  "runtime_batch": false,
+  "photo": "examples/landing-studies/photos/y2k-01.jpg",
+  "photo_sha256": "2502d5d0fad46d87661fbef9aa95555b4944d4804458b069497241dd9837240e",
+  "photos": [
+    {
+      "box": [
+        0,
+        0,
+        1080,
+        1440
+      ],
+      "source_crop": [
+        128.0,
+        0.0,
+        768.0,
+        1024.0
+      ],
+      "source_size": [
+        1024,
+        1024
+      ],
+      "aspect_preserved": true
+    }
+  ],
+  "text": [
+    {
+      "text": "REKA.OS // 01",
+      "role": "brand",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        64,
+        70,
+        159.0,
+        19.0
+      ],
+      "fill": "#00D4FF",
+      "contrast_samples": 60,
+      "sampled_contrast_p05": 10.894
+    },
+    {
+      "text": "NODE: 2000+",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 20,
+      "box": [
+        881.5,
+        70,
+        134.5,
+        15.5
+      ],
+      "fill": "#EEF4FF",
+      "contrast_samples": 61,
+      "sampled_contrast_p05": 17.469
+    },
+    {
+      "text": "CYBER",
+      "role": "headline",
+      "font": "ChakraPetch-Bold.ttf",
+      "font_size": 168,
+      "box": [
+        64,
+        142,
+        541.0,
+        117.5
+      ],
+      "fill": "#EEF4FF",
+      "contrast_samples": 2569,
+      "sampled_contrast_p05": 17.716
+    },
+    {
+      "text": "POP // 01",
+      "role": "headline",
+      "font": "ChakraPetch-Bold.ttf",
+      "font_size": 152,
+      "box": [
+        64,
+        312,
+        701.5,
+        107.0
+      ],
+      "fill": "#00D4FF",
+      "contrast_samples": 2253,
+      "sampled_contrast_p05": 3.098
+    },
+    {
+      "text": "CHROME SIGNAL ONLINE",
+      "role": "support",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 24,
+      "box": [
+        92,
+        1200,
+        294.0,
+        18.0
+      ],
+      "fill": "#0B0F2E",
+      "contrast_samples": 192,
+      "sampled_contrast_p05": 10.572
+    },
+    {
+      "text": "FROSTED COBALT & CHROME BUDS",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 19,
+      "box": [
+        64,
+        1340,
+        325.5,
+        14.5
+      ],
+      "fill": "#EEF4FF",
+      "contrast_samples": 144,
+      "sampled_contrast_p05": 17.49
+    },
+    {
+      "text": "YK-01 / STUDY",
+      "role": "metadata",
+      "font": "SpaceMono-Bold.ttf",
+      "font_size": 18,
+      "box": [
+        873.0,
+        1340,
+        143.0,
+        17.5
+      ],
+      "fill": "#00D4FF",
+      "contrast_samples": 27,
+      "sampled_contrast_p05": 10.907
+    }
+  ],
+  "note": "Geometry and sampled contrast are QA evidence, not aesthetic approval. SVG retains editable text and an embedded original photo."
+}
